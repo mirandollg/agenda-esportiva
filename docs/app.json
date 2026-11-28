@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-28T04:03:33-03:00",
+  "gerado_em": "2026-11-28T14:23:08-03:00",
   "primeiro_dia": "2026-11-28",
   "fontes": [
     "Esportes na TV",
@@ -24,8 +24,7 @@
           "evento": "GP de Valencia - classificação",
           "canais": "ESPN4",
           "icone": "01020003000033100310003100033",
-          "fonte": "esportesnatv",
-          "dura": 45
+          "fonte": "esportesnatv"
         },
         {
           "hora": "08:00",
@@ -49,8 +48,7 @@
           "evento": "Grand Prix de Astana - finais",
           "canais": "SPORTV2, CAZÉTV",
           "icone": "0013fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 150
+          "fonte": "esportesnatv"
         },
         {
           "hora": "08:00",
@@ -58,8 +56,7 @@
           "evento": "Sail GP - etapa Abu Dhabi",
           "canais": "SPORTV, BANDSPORTS",
           "icone": "",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "08:45",
@@ -67,8 +64,7 @@
           "evento": "GP de Valencia - classificação",
           "canais": "ESPN4",
           "icone": "01024000040001300043000360000",
-          "fonte": "esportesnatv",
-          "dura": 50
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:00",
@@ -100,8 +96,7 @@
           "evento": "Al Hazem x AlNassr",
           "canais": "XSPORTS, BANDSPORTS, YOUTUBE Canal GOAT",
           "icone": "0613fffffffffafffdbffffafffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:30",
@@ -109,8 +104,7 @@
           "evento": "Preston x Norwich",
           "canais": "ESPN",
           "icone": "0613fffaaff598ff8c6ff9a5fffde",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "10:00",
@@ -126,8 +120,7 @@
           "evento": "Santos F x Internacional F",
           "canais": "RECORD NEWS",
           "icone": "0613ffff9fff75fffbafffa7ffffa",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -135,8 +128,7 @@
           "evento": "GP de Valencia - sprint race",
           "canais": "ESPN4",
           "icone": "02021000030004600094000460000",
-          "fonte": "esportesnatv",
-          "dura": 55
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -144,8 +136,7 @@
           "evento": "Frosinone x Parma",
           "canais": "ESPN2",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:20",
@@ -153,8 +144,7 @@
           "evento": "Al Ettifag x Al Hilal",
           "canais": "SPORTV, GOAT",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:30",
@@ -178,8 +168,7 @@
           "evento": "GP do Qatar - treino livre 3",
           "canais": "SPORTV3",
           "icone": "17026000360006300063000600003",
-          "fonte": "esportesnatv",
-          "dura": 35
+          "fonte": "esportesnatv"
         },
         {
           "hora": "12:00",
@@ -187,8 +176,7 @@
           "evento": "West Bromwich x Bristol City",
           "canais": "ESPN4",
           "icone": "0613fffb8ff667ff8a5ffa95fffde",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "12:00",
@@ -204,8 +192,7 @@
           "evento": "Leeds x Coventry",
           "canais": "ESPN",
           "icone": "0613fffffffffdffff9ffffefffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "12:15",
@@ -222,7 +209,7 @@
           "canais": "SPORTV3",
           "icone": "01020000630006300060000600006",
           "fonte": "esportesnatv",
-          "dura": 45
+          "dura": 75
         },
         {
           "hora": "14:00",
@@ -249,7 +236,7 @@
           "canais": "BANDSPORTS, YOUTUBE",
           "icone": "0e020300443004230140300003000",
           "fonte": "esportesnatv",
-          "dura": 270
+          "dura": 120
         },
         {
           "hora": "14:00",
@@ -397,7 +384,7 @@
           "canais": "REDETV!, DISNEY+, SportyNet, YOUTUBE",
           "icone": "0613fffffff9cdfbb89feabdfffff",
           "fonte": "esportesnatv",
-          "dura": 30
+          "dura": 120
         },
         {
           "hora": "20:00",
@@ -406,7 +393,7 @@
           "canais": "ESPN4",
           "icone": "0613fffffffff7ffffbffffafffff",
           "fonte": "esportesnatv",
-          "dura": 120
+          "dura": 115
         },
         {
           "hora": "20:00",
@@ -456,7 +443,7 @@
           "canais": "ESPN4",
           "icone": "0613fffffffff5ffffaffff8fffff",
           "fonte": "esportesnatv",
-          "dura": 150
+          "dura": 120
         },
         {
           "hora": "22:00",
