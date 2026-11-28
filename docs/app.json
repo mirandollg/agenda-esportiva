@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-28T14:23:08-03:00",
+  "gerado_em": "2026-11-28T19:55:02-03:00",
   "primeiro_dia": "2026-11-28",
   "fontes": [
     "Esportes na TV",
@@ -208,8 +208,7 @@
           "evento": "GP do Qatar - sprint race",
           "canais": "SPORTV3",
           "icone": "01020000630006300060000600006",
-          "fonte": "esportesnatv",
-          "dura": 75
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -217,8 +216,7 @@
           "evento": "Espanha F x Chile F",
           "canais": "ESPN3",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -226,8 +224,7 @@
           "evento": "Glory Rivals 6",
           "canais": "COMBATE",
           "icone": "1713fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -235,8 +232,7 @@
           "evento": "Etapa de Interlagos - endurance",
           "canais": "BANDSPORTS, YOUTUBE",
           "icone": "0e020300443004230140300003000",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -244,8 +240,7 @@
           "evento": "Torino x Lazio",
           "canais": "ESPN2",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:30",
@@ -261,8 +256,7 @@
           "evento": "ALAhli x AlTaawon",
           "canais": "BAND, Canal GOAT",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:30",
@@ -278,8 +272,7 @@
           "evento": "Ilpswich x Aston Villa",
           "canais": "ESPN4",
           "icone": "0613fffffffffeffffbffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -287,8 +280,7 @@
           "evento": "Corinthians F x Atlético-MG F",
           "canais": "TV BRASIL, YOUTUBE",
           "icone": "0613ffffafff85fffaafffa8ffffa",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -296,8 +288,7 @@
           "evento": "GP do Qatar - classificação",
           "canais": "SPORTV3",
           "icone": "10020000360004600061000600006",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:00",
@@ -305,8 +296,7 @@
           "evento": "Montes Claros x Monte Carmelo",
           "canais": "SPORTV2",
           "icone": "0313ffdbdffefeffcceffcdfffe9c",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:45",
@@ -322,8 +312,7 @@
           "evento": "Interx Genoa",
           "canais": "ESPN4",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:00",
@@ -331,8 +320,7 @@
           "evento": "Final - Palmeiras x Estudiantes",
           "canais": "GLOBO, ESPN, YOUTUBE GETV",
           "icone": "0613ffffffffffffffcffffefffff",
-          "fonte": "esportesnatv",
-          "dura": 155
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:00",
@@ -348,8 +336,7 @@
           "evento": "Georgia x Georgia Tech",
           "canais": "ESPN3",
           "icone": "01022005011050600013002143101",
-          "fonte": "esportesnatv",
-          "dura": 10
+          "fonte": "esportesnatv"
         },
         {
           "hora": "18:30",
