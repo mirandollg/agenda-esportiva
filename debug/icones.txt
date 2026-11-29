@@ -1,27 +1,29 @@
-01020003000033100310003100033  MotoGP
-0013fffffffffffffffffffffffff  Taekwondo
-0e020000502102023034139251602  Copa Davis
-0e13fffffffffcffffeffffbfffff  Surf Brasil Pro
-01024000040001300043000360000  Moto3 e Moto?
-0d030318408215076515723101135  Espanholde Futsal
-0613ffffafffb3fffc9fffc5ffffd  Bundesliga 22 Div
-0613ffffbfffb1fffa9fffc6ffffd  Bundesliga 22 Div
-0613fffffffffafffdbffffafffff  Camp. Saudita
-0613fffaaff598ff8c6ff9a5fffde  Camp. Inglês 22 Div
+0613fffffffaaffda6cffabdfffff  Amistoso Feminino
+0013fffffffffffffffffffffffff  Boxe
+1713fffffffffffffffffffffffff  Taekwondo
+01021000430009600046000040000  Moto3 e Moto?
+01020100902208040290000610000  Vela
+0d13fffffffffdffffeffffafffff  Surf Brasil Pro
+0202f005880054800048500485008  cus Nascar Brasil
+0a020000630006300040000300003  Fórmula 2
+0613fffffffffeffffaffffffffff  Premier League
+0613fffaaffa4aff9abffc5afffcc  Campeonato Russo
+0613ffffbfffb3fffb5fffc7ffffc  Bundesliga 22 Div
+02020000300003000030000610004  MotoGP
 0613fffffffffffffffffffffffff  Liga
-02021000030004600094000460000  MotoGP
+0613ffffeffff7ffff9ffff9fffff  Camp. Holandês
+0d020000400000000040003000020  Copa Davis
 0613fffffffffffffffffffffffff  Serie A Italiana
-0613ffff9fff75fffbafffa7ffffa  Copinha Feminina
-0613fffffffffffffffffffffffff  Camp. Saudita
-17026000360006300063000600003  Fórmula 1
-0613fffffffffffffffffffffffff  Bundesliga
-0613fffffffffffffffffffffffff  Bundesliga
+0613ffffeffff7fffe8ffff5fffff  Ligue 1 Francesa
+0613fffffffffeffffaffffffffff  Premier League
+0613fffffffffeffffbffffffffff  Premier League
 0613fffffffffeffff9ffffffffff  Premier League
-0613fffffffffdffff9ffffefffff  Premier League
-0613fffb8ff667ff8a5ffa95fffde  Camp. Inglês 22 Div
+0613fffffffffffffffffffffffff  Bundesliga
+0613fffa9ffb5aff9a9ffc77fffac  Campeonato Russo
+0d024000083000930145001400003  Copa Truck
 0613fffffffffffffffffffffffff  Liga
-01020000630006300060000600006  Fórmula 2
-0e020300443004230140300003000  Porsche Cup Brasil
-1713fffffffffffffffffffffffff  Kickboxing
-0613fffffffffffffffffffffffff  Amistoso Fem
-0613fffffffffffffffffffffffff  Serie A Italiana
+0613ffffeffff2fffeaffff7fffff  Ligue 1 Francesa
+0613fffffffffffffffffffffffff  Serie B Italiana
+0613fffffffffeffff9ffffffffff  Premier League
+0613fffffffffffffffffffffffff  Bundesliga
+17020023000106500058000840004  Rugby Nations
