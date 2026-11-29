@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-29T03:34:21-03:00",
+  "gerado_em": "2026-11-29T14:27:19-03:00",
   "primeiro_dia": "2026-11-29",
   "fontes": [
     "Esportes na TV",
@@ -24,8 +24,7 @@
           "evento": "Japão F x Brasil F",
           "canais": "GLOBO, SPORTV, YOUTUBE GETV",
           "icone": "0613fffffffaaffda6cffabdfffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "05:15",
@@ -33,8 +32,7 @@
           "evento": "Riku Masuda x Seiya Tsutsumi",
           "canais": "ESPN2",
           "icone": "0013fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "06:00",
@@ -42,8 +40,7 @@
           "evento": "Grand Prix de Astana - finais",
           "canais": "SPORTV2, CAZÉTV",
           "icone": "1713fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 90
+          "fonte": "esportesnatv"
         },
         {
           "hora": "07:00",
@@ -51,8 +48,7 @@
           "evento": "GP de Valencia",
           "canais": "ESPN4",
           "icone": "01021000430009600046000040000",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "08:00",
@@ -68,8 +64,7 @@
           "evento": "Sail GP - etapa de Abu Dhabi",
           "canais": "SPORTV, BANDSPORTS",
           "icone": "01020100902208040290000610000",
-          "fonte": "esportesnatv",
-          "dura": 90
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:00",
@@ -77,8 +72,7 @@
           "evento": "Etapa de Brasília - corrida 1",
           "canais": "SBT, YOUTUBE",
           "icone": "0202f005880054800048500485008",
-          "fonte": "esportesnatv",
-          "dura": 30
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:00",
@@ -86,8 +80,7 @@
           "evento": "GP do Qatar",
           "canais": "SPORTV3",
           "icone": "0a020000630006300040000300003",
-          "fonte": "esportesnatv",
-          "dura": 65
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:00",
@@ -95,8 +88,7 @@
           "evento": "Everton x Liverpool",
           "canais": "ESPN",
           "icone": "0613fffffffffeffffaffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:15",
@@ -104,8 +96,7 @@
           "evento": "Rostov x Krasnodar",
           "canais": "XSPORTS, BANDSPORTS",
           "icone": "0613fffaaffa4aff9abffc5afffcc",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:30",
@@ -129,8 +120,7 @@
           "evento": "GP de Valencia",
           "canais": "ESPN4",
           "icone": "02020000300003000030000610004",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "10:30",
@@ -138,8 +128,7 @@
           "evento": "Feyenoord x Ajax",
           "canais": "ESPN2",
           "icone": "0613ffffeffff7ffff9ffff9fffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -171,8 +160,7 @@
           "evento": "Sunderland x Tottenham",
           "canais": "ESPN",
           "icone": "0613fffffffffeffffaffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 115
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:05",
@@ -180,8 +168,7 @@
           "evento": "Fulham x Bournemouth",
           "canais": "ESPN4",
           "icone": "0613fffffffffeffffbffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 115
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:05",
@@ -197,8 +184,7 @@
           "evento": "Freiburg x RB Leipzig",
           "canais": "XSPORTS, SPORTV, GOAT, Romário TV",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:30",
@@ -206,8 +192,7 @@
           "evento": "Krylya Sovetov x Dynamo Moscow",
           "canais": "BANDSPORTS",
           "icone": "0613fffa9ffb5aff9a9ffc77fffac",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "12:00",
@@ -215,8 +200,7 @@
           "evento": "Etapa de Brasília",
           "canais": "BAND, YOUTUBE",
           "icone": "0d024000083000930145001400003",
-          "fonte": "esportesnatv",
-          "dura": 90
+          "fonte": "esportesnatv"
         },
         {
           "hora": "12:15",
