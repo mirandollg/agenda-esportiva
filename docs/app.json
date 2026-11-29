@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-29T14:27:19-03:00",
+  "gerado_em": "2026-11-29T20:17:49-03:00",
   "primeiro_dia": "2026-11-29",
   "fontes": [
     "Esportes na TV",
@@ -216,8 +216,7 @@
           "evento": "GP do Qatar",
           "canais": "SPORTV3",
           "icone": "",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:15",
@@ -249,8 +248,7 @@
           "evento": "Arsenal x Manchester City",
           "canais": "ESPN",
           "icone": "0613fffffffffeffff9ffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:40",
@@ -258,8 +256,7 @@
           "evento": "Final - França x África do Sul",
           "canais": "ESPN3",
           "icone": "17020023000106500058000840004",
-          "fonte": "esportesnatv",
-          "dura": 110
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:50",
@@ -267,8 +264,7 @@
           "evento": "Etapa de Brasília - corrida 2",
           "canais": "ESPN4, YOUTUBE",
           "icone": "0e02c00048000c800088200405004",
-          "fonte": "esportesnatv",
-          "dura": 40
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -300,8 +296,7 @@
           "evento": "STU Salvador - finais",
           "canais": "XSPORTS, BANDSPORTS, YOUTUBE CazéTV",
           "icone": "02020300002000200041000240000",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -325,8 +320,7 @@
           "evento": "Canal Redzone",
           "canais": "ESPN4, GLOBOPLAY",
           "icone": "0b021001000071000670003500025",
-          "fonte": "esportesnatv",
-          "dura": 195
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -334,8 +328,7 @@
           "evento": "Minn. Vikings x Atlanta Falcons",
           "canais": "ESPN2",
           "icone": "0c0200150401732003a0004a10404",
-          "fonte": "esportesnatv",
-          "dura": 180
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -343,8 +336,7 @@
           "evento": "Cincinnati Bengals x NO Saints",
           "canais": "SPORTV2",
           "icone": "0b020016020063000350002520001",
-          "fonte": "esportesnatv",
-          "dura": 30
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:30",
@@ -352,8 +344,7 @@
           "evento": "B. Dortmund x B. Leverkusen",
           "canais": "SPORTV, CAZÉTV",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:00",
@@ -361,8 +352,7 @@
           "evento": "Coritiba x Flamengo",
           "canais": "GLOBO, PREMIERE",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 130
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:00",
@@ -394,8 +384,7 @@
           "evento": "Como x Juventus",
           "canais": "ESPN3",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:00",
@@ -419,8 +408,7 @@
           "evento": "Ariz. Cardinals x W. Commanders",
           "canais": "SPORTV2, GE TV",
           "icone": "0c021004020054100381000910008",
-          "fonte": "esportesnatv",
-          "dura": 35
+          "fonte": "esportesnatv"
         },
         {
           "hora": "18:25",
@@ -428,8 +416,7 @@
           "evento": "S Franc. 49ers x Seattle Seahawks",
           "canais": "ESPN2",
           "icone": "05020005000074100063001602002",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "18:30",
