@@ -1,29 +1,24 @@
-0613fffffffaaffda6cffabdfffff  Amistoso Feminino
-0013fffffffffffffffffffffffff  Boxe
-1713fffffffffffffffffffffffff  Taekwondo
-01021000430009600046000040000  Moto3 e Moto?
-01020100902208040290000610000  Vela
-0d13fffffffffdffffeffffafffff  Surf Brasil Pro
-0202f005880054800048500485008  cus Nascar Brasil
-0a020000630006300040000300003  Fórmula 2
-0613fffffffffeffffaffffffffff  Premier League
-0613fffaaffa4aff9abffc5afffcc  Campeonato Russo
-0613ffffbfffb3fffb5fffc7ffffc  Bundesliga 22 Div
-02020000300003000030000610004  MotoGP
-0613fffffffffffffffffffffffff  Liga
-0613ffffeffff7ffff9ffff9fffff  Camp. Holandês
-0d020000400000000040003000020  Copa Davis
+0313ffdfff8cbdfbcaafedfffffff  Libertadores Fut. Areia
+0613fffffffffffffffffffffffff  Mundial sub-17
+0613fffffffffffffffffffffffff  Mundial sub-17
+0613fffffffffffffffffffffffff  Camp. Turco
+0613fff9cffa3aff9aaffc88fffde  Campeonato Russo
 0613fffffffffffffffffffffffff  Serie A Italiana
-0613ffffeffff7fffe8ffff5fffff  Ligue 1 Francesa
-0613fffffffffeffffaffffffffff  Premier League
-0613fffffffffeffffbffffffffff  Premier League
-0613fffffffffeffff9ffffffffff  Premier League
-0613fffffffffffffffffffffffff  Bundesliga
-0613fffa9ffb5aff9a9ffc77fffac  Campeonato Russo
-0d024000083000930145001400003  Copa Truck
+0613fffffffffffffffffffffffff  Camp. Turco
+0613ffffbfffb3fffd9fffd5ffffd  Carioca Feminino
+0613ffffafffb7fffbbfff98ffffc  Copinha Feminina
+0313ffdfff8cbdfbcaafedfffffff  Libertadores Fut. Areia
+0613fffffffffffffffffffffffff  Serie A Italiana
 0613fffffffffffffffffffffffff  Liga
-0613ffffeffff2fffeaffff7fffff  Ligue 1 Francesa
-0613fffffffffffffffffffffffff  Serie B Italiana
-0613fffffffffeffff9ffffffffff  Premier League
-0613fffffffffffffffffffffffff  Bundesliga
-17020023000106500058000840004  Rugby Nations
+0613ffffefffe4fffd8fffe4ffffc  Camp. Português
+0613ffffdfffe2fffd9ffff5ffffe  Camp. Português
+0313fffbeffefeffcddffcdfffeb9  Superliga Vôlei Fem
+0313ffe67ffc2ffff9dff8adffe2a  Libertadores Fut. Areia
+0613fffffffff7ffffbffffafffff  Paulistão sub-20
+0d03150610b166080482415200280  Paulista de Futsal
+0113fffffffffffffffffffffffff  Elim. Mundial FIBA '27
+0613ffffcfff95fffb8fff98ffffb  Copinha Feminina
+0113fffffffffffffffffffffffff  NBA
+0113fffffffffffffffffffffffff  NBA
+0d020202000053000460000a1000a  NFL
+0113fffffffffffffffffffffffff  NBA
