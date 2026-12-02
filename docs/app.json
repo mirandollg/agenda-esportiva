@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T05:30:36-03:00",
+  "gerado_em": "2026-12-02T17:53:32-03:00",
   "primeiro_dia": "2026-12-02",
   "fontes": [
     "Esportes na TV",
@@ -16,8 +16,7 @@
           "evento": "Camp. Mundial - finais",
           "canais": "SPORTV2",
           "icone": "0e13ffffffb7eff57bcf513cfecef",
-          "fonte": "esportesnatv",
-          "dura": 160
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -25,8 +24,7 @@
           "evento": "OF - B. Leverkusen x RB Leipzig",
           "canais": "ESPN2",
           "icone": "0613fffdaffe3cffca9fff6efffec",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -75,8 +73,7 @@
           "evento": "Camp. Brasileiro - Final",
           "canais": "SPORTV3",
           "icone": "0323ffffeffffbffffcffffbffffe",
-          "fonte": "esportesnatv",
-          "dura": 80
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:45",
