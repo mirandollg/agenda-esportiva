@@ -1,27 +1,19 @@
-11020000400002000004000440004  Copa do Mundo T. Mesa
-0e13ffffffb7fff5bacf535dfdccf  Natação Piscina Curta
-0313ffdfff9cbcfbcbbfedfffffff  Libertadores Fut. Areia
-02023000330004600006000060000  MotoGP
-0613fffffffffffffffffffffffff  Mundial sub-17
-0613fffd9ffe3affc8afff4bfffea  Copa da Alemanha
-0613ffffbfffa5fff99fff97ffffc  Copinha Feminina
-0413ffcccffefefbfcfffcefffcac  Copa CEV Vôlei Fem
-0313ffdfff9bbdfccbafedfffffff  Libertadores Fut. Areia
-0613fffd8ffe2affdbbffe5bfffed  Copa da Alemanha
+0e13ffffffb7eff57bcf513cfecef  Natação Piscina Curta
+0613fffdaffe3cffca9fff6efffec  Copa da Alemanha
+0613fffffffffffffffffffffffff  Liga
+0413ffaebfddfffbffffdcffffbbb  Champions Vôlei Fem
+0323ffffeffffbffffcffffbffffe  Vôlei Sentado Masc
+0613fffffffffeffff9ffffffffff  Premier League
+0613fffffffffdffff9ffffffffff  Premier League
+0613fffffffffdffffaffffffffff  Premier League
+0613fffd9ffe3cffc65fff5cfffeb  Copa da Alemanha
 0613fffffffffffffffffffffffff  Copa ltália
-0613fffffffffffffffffffffffff  Copa do Rei
-0613fffffffffeffffaffffffffff  Premier League
-0413ffebdffefeffeceffddfffeab  Superliga Vôlei Masc
-0313fffbeffefeffcddffcdfffeb9  Superliga Vôlei Fem
-0613fffffffffffffffffffffffff  Concacaf Fem
-0d030021614260002614012400182  Brasileiro de Futsal
-0313ffdfff9bbdfccbafedfffffff  Libertadores Fut. Areia
-0313ffebdffdfeffddeffcdfffeab  Superliga Vôlei Masc
-0613ffff9fff86fffc8fffa5ffffc  Copinha Feminina
-0d0306161090125414a2254200092  Brasileiro de Futsal
-01020000600054000641000160000  NHL
-0113fffffffffffffffffffffffff  NCAA Basquete
-0113fffffffffffffffffffffffff  NBA
-0613fffffffffffffffffffffffff  Concacaf Fem
-0113fffffffffffffffffffffffff  NCAA Basquete
-0113fffffffffffffffffffffffff  NBA
+0613fffffffffeffff9ffffffffff  Premier League
+0613fffffffffeffffbffffffffff  Premier League
+0613fffffffffeffff9ffffffffff  Premier League
+0613fffffffffffffffffffffffff  Liga
+070280008a4044880406406244000  Premiação
+0313ffdbdffdfeffdefffcdfffeab  Superliga Vôlei Masc
+0313ffebdffdfeffeceffddfffe9b  Superliga Vôlei Masc
+0113fffffffffffffffffffffffff  NBB
+0113fffffffffffffffffffffffff  NBB
