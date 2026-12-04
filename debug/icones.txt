@@ -1,24 +1,15 @@
-0e13ffffffc7dff57bcf513cfdcff  Natação Piscina Curta
-0613fffffffffffffffffffffffff  Mundial sub-17
+08020003300003202136011130040  Fórmula 2
+0d13ffffffb7dff57bbf504dfeecf  Natação Piscina Curta
 0613fffffffffffffffffffffffff  Camp. Saudita
-0613fffffffffffffffffffffffff  Mundial sub-17
-0613fffffffffffffffffffffffff  Premiação
-0603fffffffffffffffffffffffff  Golfe
-0613fffffffffafffdaffffafffff  Camp. Saudita
-0613fffffffffffffffffffffffff  Copa do Rei
-0113fffffffffffffffffffffffff  Euroliga
-0613fffffffffeffff9ffffffffff  Premier League
-0613fffffffffffffffffffffffff  Copa do Rei
-0613fffffffffffffffffffffffff  Copa Itália
-0313fffbdffffeffccdffcdfffeba  Superliga Vôlei Fem
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0613ffecffc198feab6fc59affedf  Amistoso Beneficente
-0613fffffffffffffffffffffffff  Premiação
-0313ffebdffefeffecfffcdfffeab  Superliga Vôlei Masc
-0113fffefffffffffffffffffffff  NCAA Basquete Fem
-0113fffffffffffffffffffffffff  NBA
-03020000400044000440000210020  NHL
-0c020211000064000371000920004  NFL
-0113fffefffffffffffffffffffff  NCAA Basquete Fem
-0613fffffffff7ffffaffffafffff  Camp. Mexicano
+0d020000640004300030000400003  Fórmula 1
+0323ffedfffdfcfcfffffdfcffecf  GDeirc. Brasil Vôlei Praia
+000200c2002c20800000000000004  Skate Park e Street
+0613fffffffffffffffffffffffff  Camp. Saudita
+0603ffffefffffffffffffffccfdf  Golfe
+0613fffcaffc4cffa8bffe3afffee  Campeonato Turco
+0613fffffffffafffdaffff8fffff  Camp. Saudita
+0613ffffcfffa3fffc8fffd5ffffd  Bundesliga 22 Div
+0313ffe27ff84ffff9effa8dffe2a  Libertadores Fut. Areia
+0613fffffffffffffffffffffffff  Bundesliga
+0613fffffffffffffffffffffffff  Serie B Italiana
+0613ffffeffff5fffe9ffff7ffffe  Ligue 1 Francesa
