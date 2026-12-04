@@ -1,32 +1,32 @@
 {
-  "gerado_em": "2026-12-04T04:19:16-03:00",
+  "gerado_em": "2026-12-04T14:43:55-03:00",
   "primeiro_dia": "2026-12-04",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 35,
+  "total": 75,
   "dias": [
     {
       "data": "2026-12-04",
       "eventos": [
         {
           "hora": "04:05",
-          "competicao": "Fórmula 2",
-          "evento": "GP de Abu Dhabi - treino livre",
-          "canais": "SPORTV3",
-          "icone": "08020003300003202136011130040",
-          "fonte": "esportesnatv",
-          "dura": 55
+          "competicao": "FÓRMULA 2",
+          "evento": "Abu Dhabi - Treino Livre",
+          "canais": "SPORTV3, GLOBOPLAY",
+          "etapa": "Abu Dhabi",
+          "sessao": "Treino Livre",
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "06:30",
-          "competicao": "Fórmula 1",
-          "evento": "GP de Abu Dhabi - treino livre 1",
-          "canais": "SPORTV3",
-          "icone": "",
-          "fonte": "esportesnatv",
-          "dura": 80
+          "competicao": "FÓRMULA 1",
+          "evento": "GP de Abu Dhabi - Treino Livre 1",
+          "canais": "SPORTV3, GLOBOPLAY",
+          "etapa": "GP de Abu Dhabi",
+          "sessao": "Treino Livre 1",
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "07:45",
@@ -34,17 +34,16 @@
           "evento": "Camp. Mundial - finais",
           "canais": "SPORTV2",
           "icone": "0d13ffffffb7dff57bbf504dfeecf",
-          "fonte": "esportesnatv",
-          "dura": 180
+          "fonte": "esportesnatv"
         },
         {
           "hora": "08:00",
-          "competicao": "Fórmula 2",
-          "evento": "GP de Abu Dhabi - classificação",
-          "canais": "SPORTV3",
-          "icone": "",
-          "fonte": "esportesnatv",
-          "dura": 30
+          "competicao": "FÓRMULA 2",
+          "evento": "Abu Dhabi - Classificação",
+          "canais": "SPORTV3, GLOBOPLAY",
+          "etapa": "Abu Dhabi",
+          "sessao": "Classificação",
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "09:55",
@@ -52,17 +51,16 @@
           "evento": "Al Khaleej x Allttihad",
           "canais": "BANDSPORTS, GOAT",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 125
+          "fonte": "esportesnatv"
         },
         {
           "hora": "10:00",
-          "competicao": "Fórmula 1",
-          "evento": "GP de Abu Dhabi - treino livre 2",
-          "canais": "SPORTV3",
-          "icone": "0d020000640004300030000400003",
-          "fonte": "esportesnatv",
-          "dura": 90
+          "competicao": "FÓRMULA 1",
+          "evento": "GP de Abu Dhabi - Treino Livre 2",
+          "canais": "SPORTV3, GLOBOPLAY",
+          "etapa": "GP de Abu Dhabi",
+          "sessao": "Treino Livre 2",
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "10:00",
@@ -81,13 +79,21 @@
           "fonte": "esportesnatv"
         },
         {
+          "hora": "10:50",
+          "competicao": "MBR",
+          "evento": "Chapecó/SC - Classificação",
+          "canais": "YOUTUBE",
+          "etapa": "Chapecó/SC",
+          "sessao": "Classificação",
+          "fonte": "tomadadetempo"
+        },
+        {
           "hora": "12:15",
           "competicao": "Camp. Saudita",
           "evento": "ALAhli x Al Faysaly",
           "canais": "SPORTV2",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -132,6 +138,15 @@
           "icone": "0313ffe27ff84ffff9effa8dffe2a",
           "fonte": "esportesnatv",
           "dura": 45
+        },
+        {
+          "hora": "16:20",
+          "competicao": "MBR",
+          "evento": "Chapecó/SC - Corrida 2 (Remarcada)",
+          "canais": "YOUTUBE",
+          "etapa": "Chapecó/SC",
+          "sessao": "Corrida 2 (Remarcada)",
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "16:30",
@@ -311,6 +326,369 @@
           "canais": "PRIME VIDEO",
           "icone": "0113fffffffffffffffffffffffff",
           "fonte": "esportesnatv"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-05",
+      "eventos": [
+        {
+          "hora": "07:30",
+          "competicao": "FÓRMULA 1",
+          "evento": "GP de Abu Dhabi - Treino Livre 3",
+          "canais": "SPORTV3, GLOBOPLAY",
+          "etapa": "GP de Abu Dhabi",
+          "sessao": "Treino Livre 3",
+          "fonte": "tomadadetempo",
+          "dura": 90
+        },
+        {
+          "hora": "09:00",
+          "competicao": "BMW M2 CUP BRASIL",
+          "evento": "Brasília - Corrida 1",
+          "canais": "YOUTUBE",
+          "etapa": "Brasília",
+          "sessao": "Corrida 1",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "09:15",
+          "competicao": "FÓRMULA 2",
+          "evento": "Abu Dhabi - Corrida Sprint",
+          "canais": "SPORTV3, GLOBOPLAY",
+          "etapa": "Abu Dhabi",
+          "sessao": "Corrida Sprint",
+          "fonte": "tomadadetempo",
+          "dura": 50
+        },
+        {
+          "hora": "11:00",
+          "competicao": "FÓRMULA 1",
+          "evento": "GP de Abu Dhabi - Classificação",
+          "canais": "SPORTV3, GLOBOPLAY",
+          "etapa": "GP de Abu Dhabi",
+          "sessao": "Classificação",
+          "fonte": "tomadadetempo",
+          "dura": 60
+        },
+        {
+          "hora": "11:30",
+          "competicao": "ENDURANCE BRASIL",
+          "evento": "Brasília - Corrida",
+          "canais": "YOUTUBE",
+          "etapa": "Brasília",
+          "sessao": "Corrida",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "11:35",
+          "competicao": "TURISMO 1.4 BR",
+          "evento": "Chapecó/5SC - Corrida 1",
+          "canais": "YOUTUBE",
+          "etapa": "Chapecó/5SC",
+          "sessao": "Corrida 1",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "12:25",
+          "competicao": "MOTO 1000GP",
+          "evento": "Goiânia/GO - SuperPole",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "SuperPole",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "13:00",
+          "competicao": "",
+          "evento": "Chapecó/5SC - Corrida Endurance",
+          "canais": "YOUTUBE",
+          "etapa": "Chapecó/5SC",
+          "sessao": "Corrida Endurance",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "13:40",
+          "competicao": "FÓRMULA TRUCK",
+          "evento": "Santa Cruz do Sul - Classificação",
+          "canais": "YOUTUBE",
+          "etapa": "Santa Cruz do Sul",
+          "sessao": "Classificação",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "14:15",
+          "competicao": "MOTOS LATIN CUP",
+          "evento": "Goiânia/GO - Corrida 1",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 1",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "15:00",
+          "competicao": "BMW M2 CUP BRASIL",
+          "evento": "Brasília - Corrica 2",
+          "canais": "YOUTUBE",
+          "etapa": "Brasília",
+          "sessao": "Corrica 2",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "15:00",
+          "competicao": "MOTO 1000GP",
+          "evento": "Goiânia/GO - Corrida Sprint (GP1000)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida Sprint (GP1000)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "15:40",
+          "competicao": "FÓRMULA FUSCA",
+          "evento": "Santa Cruz do Sul - Corrida 1",
+          "canais": "YOUTUBE",
+          "etapa": "Santa Cruz do Sul",
+          "sessao": "Corrida 1",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "15:45",
+          "competicao": "YAMAHA R-SERIES",
+          "evento": "Goiânia/GO - Corrida (R15)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida (R15)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "16:25",
+          "competicao": "YAMAHA R-SERIES",
+          "evento": "Goiânia/GO - Corrida 1 (R3 TALENT)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 1 (R3 TALENT)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "16:35",
+          "competicao": "TURISMO 1.4 BR",
+          "evento": "Chapecó/SC - Corrida 2",
+          "canais": "YOUTUBE",
+          "etapa": "Chapecó/SC",
+          "sessao": "Corrida 2",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "17:00",
+          "competicao": "TCR SOUTH AMERICA",
+          "evento": "El Pinar (URU) - Classificação",
+          "canais": "YOUTUBE",
+          "etapa": "El Pinar (URU)",
+          "sessao": "Classificação",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "17:00",
+          "competicao": "YAMAHA R-SERIES",
+          "evento": "Goiânia/GO - Corrida 1 (R3 CUP)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 1 (R3 CUP)",
+          "fonte": "tomadadetempo"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-06",
+      "eventos": [
+        {
+          "hora": "06:15",
+          "competicao": "FÓRMULA 2",
+          "evento": "Abu Dhabi - Corrida Principal",
+          "canais": "SPORTV3, GLOBOPLAY",
+          "etapa": "Abu Dhabi",
+          "sessao": "Corrida Principal",
+          "fonte": "tomadadetempo",
+          "dura": 75
+        },
+        {
+          "hora": "09:20",
+          "competicao": "",
+          "evento": "Chapecó/SC - Corrida (Elite/Master)",
+          "canais": "YOUTUBE",
+          "etapa": "Chapecó/SC",
+          "sessao": "Corrida (Elite/Master)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "09:30",
+          "competicao": "YAMAHA R-SERIES",
+          "evento": "Goiânia/GO - Corrida 2 (R3 TALENT)",
+          "canais": "YOUTUBE, BANDSPORTS",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 2 (R3 TALENT)",
+          "fonte": "tomadadetempo",
+          "dura": 90
+        },
+        {
+          "hora": "10:00",
+          "competicao": "FÓRMULA 1",
+          "evento": "GP de Abu Dhabi - Corrida",
+          "canais": "GLOBO, SPORTV3, CLOBCPLAY PR",
+          "etapa": "GP de Abu Dhabi",
+          "sessao": "Corrida",
+          "fonte": "tomadadetempo",
+          "dura": 120
+        },
+        {
+          "hora": "10:00",
+          "competicao": "TCR SOUTH AMERICA",
+          "evento": "El Pinar (URU) - Corrida 1",
+          "canais": "YOUTUBE",
+          "etapa": "El Pinar (URU)",
+          "sessao": "Corrida 1",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "10:15",
+          "competicao": "YAMAHA R-SERIES",
+          "evento": "Goiânia/GO - Corrida 2 (R3 CUP)",
+          "canais": "YOUTUBE, BANDSPORTS",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 2 (R3 CUP)",
+          "fonte": "tomadadetempo",
+          "dura": 45
+        },
+        {
+          "hora": "11:00",
+          "competicao": "MBR",
+          "evento": "Chapecó/SC - Corrida (Super)",
+          "canais": "YOUTUBE",
+          "etapa": "Chapecó/SC",
+          "sessao": "Corrida (Super)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "11:05",
+          "competicao": "MOTO1000GP",
+          "evento": "Goiânia/GO - Corrida (660 CUP)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida (660 CUP)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "11:50",
+          "competicao": "MOTOS LATIN CUP",
+          "evento": "Goiânia/GO - Corrida 2",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 2",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "12:00",
+          "competicao": "FÓRMULA TRUCK",
+          "evento": "Santa Cruz do Sul - Corrida (FT)",
+          "canais": "YOUTUBE",
+          "etapa": "Santa Cruz do Sul",
+          "sessao": "Corrida (FT)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "13:00",
+          "competicao": "TCR SOUTH AMERICA",
+          "evento": "El Pinar (URU) - Corrida 2",
+          "canais": "YOUTUBE",
+          "etapa": "El Pinar (URU)",
+          "sessao": "Corrida 2",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "13:20",
+          "competicao": "FÓRMULA TRUCK",
+          "evento": "Santa Cruz do Sul - Corrida (GT)",
+          "canais": "YOUTUBE",
+          "etapa": "Santa Cruz do Sul",
+          "sessao": "Corrida (GT)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "13:20",
+          "competicao": "MOTO1000GP",
+          "evento": "Goiânia/GO - Corrida (GP600)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida (GP600)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "14:10",
+          "competicao": "MOTO 1000GP",
+          "evento": "Goiânia/GO - Corrida Principal (GP1000)",
+          "canais": "YOUTUBE, BANDSPORTS",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida Principal (GP1000)",
+          "fonte": "tomadadetempo",
+          "dura": 50
+        },
+        {
+          "hora": "14:55",
+          "competicao": "FÓRMULA FUSCA",
+          "evento": "Santa Cruz do Sul - Corrida 2",
+          "canais": "YOUTUBE",
+          "etapa": "Santa Cruz do Sul",
+          "sessao": "Corrida 2",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "15:00",
+          "competicao": "TCR SOUTH AMERICA",
+          "evento": "El Pinar (URU) - Corrida 1 (VT)",
+          "canais": "BANDSPORTS",
+          "etapa": "El Pinar (URU)",
+          "sessao": "Corrida 1 (VT)",
+          "fonte": "tomadadetempo",
+          "dura": 60
+        },
+        {
+          "hora": "15:05",
+          "competicao": "MOTO 1000GP",
+          "evento": "Goiânia/GO - Corrida (GP LIGHT)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida (GP LIGHT)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "16:00",
+          "competicao": "FÓRMULA TRUCK",
+          "evento": "Santa Cruz do Sul - Corrida (Speediviax)",
+          "canais": "YOUTUBE",
+          "etapa": "Santa Cruz do Sul",
+          "sessao": "Corrida (Speediviax)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "20:30",
+          "competicao": "FÓRMULA TRUCK",
+          "evento": "Santa Cruz do Sul - Corridas (VT)",
+          "canais": "BANDSPORTS",
+          "etapa": "Santa Cruz do Sul",
+          "sessao": "Corridas (VT)",
+          "fonte": "tomadadetempo",
+          "dura": 60
+        },
+        {
+          "hora": "21:30",
+          "competicao": "TCR SOUTH AMERICA",
+          "evento": "El Pinar (URU) - Corrida 2 (VT)",
+          "canais": "BANDSPORTS",
+          "etapa": "El Pinar (URU)",
+          "sessao": "Corrida 2 (VT)",
+          "fonte": "tomadadetempo",
+          "dura": 60
         }
       ]
     }
