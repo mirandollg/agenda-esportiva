@@ -1,15 +1,28 @@
-08020003300003202136011130040  Fórmula 2
-0d13ffffffb7dff57bbf504dfeecf  Natação Piscina Curta
-0613fffffffffffffffffffffffff  Camp. Saudita
-0d020000640004300030000400003  Fórmula 1
-0323ffedfffdfcfcfffffdfcffecf  GDeirc. Brasil Vôlei Praia
-000200c2002c20800000000000004  Skate Park e Street
-0613fffffffffffffffffffffffff  Camp. Saudita
-0603ffffefffffffffffffffccfdf  Golfe
-0613fffcaffc4cffa8bffe3afffee  Campeonato Turco
-0613fffffffffafffdaffff8fffff  Camp. Saudita
-0613ffffcfffa3fffc8fffd5ffffd  Bundesliga 22 Div
-0313ffe27ff84ffff9effa8dffe2a  Libertadores Fut. Areia
+0613fffffffbaffda6cffacdfffff  Amistoso Feminino
+1713fffffffffffffffffffffffff  Judô
+14020004500045000455004050040  Fórmula 1
+0d13ffffffb7dff58bcf503cfddff  Natação Piscina Curta
+0613fffbaff85affb9bffb77fffdc  Campeonato Russo
+0613fffffffffeffffbffffffffff  Premier League
+0613fffffffffffffffffffffffff  Liga
+0a020000630006300033000300003  Fórmula 1
+0113fffffffffffffffffffffffff  NBB
+0613fffffffffffffffffffffffff  Serie A Italiana
 0613fffffffffffffffffffffffff  Bundesliga
-0613fffffffffffffffffffffffff  Serie B Italiana
-0613ffffeffff5fffe9ffff7ffffe  Ligue 1 Francesa
+0613fffffffffffffffffffffffff  Bundesliga
+0613fffb9ffa7affa8bffb77fffdc  Campeonato Russo
+0613fffffffffeffffbffffffffff  Premier League
+0613fffffffffeffffbffffffffff  Premier League
+0613fffffffffeffffaffffffffff  Premier League
+0613fffacffa67ff9c4ff9a5fff9e  Elim. Copa Fem. '27
+0013ffffeffeffffefffff99ffffe  UFC Arábia Saudita
+0613fffffffffffffffffffffffff  Liga
+0613ffffbfffe2fffd9ffff7ffffe  Camp. Português
+0613fffffffff4fffe9ffff5fffff  Ligue 1 Francesa
+1713fffffffffffffffffffffffff  MMA
+0613fffffffffffffffffffffffff  Serie A Italiana
+0613fffffffffeffffbffffffffff  Premier League
+0613fffffffffffffffffffffffff  Bundesliga
+0613fffffffffffffffffffffffff  Liga
+0613fffaaff888ff9c8ff884fffdc  Elim. Copa Fem. '27
+0013fffeeffeffffefffffaafffff  UFC Arábia Saudita
