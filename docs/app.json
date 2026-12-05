@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-05T06:39:29-03:00",
+  "gerado_em": "2026-12-05T14:45:50-03:00",
   "primeiro_dia": "2026-12-05",
   "fontes": [
     "Esportes na TV",
@@ -49,8 +49,7 @@
           "canais": "SPORTV3, GLOBOPLAY",
           "etapa": "GP de Abu Dhabi",
           "sessao": "Treino Livre 3",
-          "fonte": "tomadadetempo",
-          "dura": 90
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "08:00",
@@ -58,8 +57,7 @@
           "evento": "Camp. Mundial - finais",
           "canais": "SPORTV",
           "icone": "0d13ffffffb7dff58bcf503cfddff",
-          "fonte": "esportesnatv",
-          "dura": 145
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:00",
@@ -85,8 +83,7 @@
           "canais": "SPORTV3, GLOBOPLAY",
           "etapa": "Abu Dhabi",
           "sessao": "Corrida Sprint",
-          "fonte": "tomadadetempo",
-          "dura": 50
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "09:30",
@@ -94,8 +91,7 @@
           "evento": "Chelsea x Liverpool",
           "canais": "ESPN",
           "icone": "0613fffffffffeffffbffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "10:00",
@@ -112,8 +108,7 @@
           "canais": "SPORTV3, GLOBOPLAY",
           "etapa": "GP de Abu Dhabi",
           "sessao": "Classificação",
-          "fonte": "tomadadetempo",
-          "dura": 60
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "11:00",
@@ -129,8 +124,7 @@
           "evento": "Monza x Como",
           "canais": "ESPN2",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -162,8 +156,7 @@
           "evento": "Zenit x Baltika",
           "canais": "BANDSPORTS",
           "icone": "0613fffb9ffa7affa8bffb77fffdc",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:30",
@@ -189,8 +182,7 @@
           "evento": "Rep. - Suécia F x Escócia F (2x0)",
           "canais": "ESPN3",
           "icone": "0613fffacffa67ff9c4ff9a5fff9e",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "12:00",
@@ -206,8 +198,7 @@
           "evento": "Bournemouth x Hull City",
           "canais": "ESPN",
           "icone": "0613fffffffffeffffbffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "12:00",
@@ -248,8 +239,7 @@
           "evento": "Nacionalx Benfica",
           "canais": "ESPN4",
           "icone": "0613ffffbfffe2fffd9ffff7ffffe",
-          "fonte": "esportesnatv",
-          "dura": 115
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:00",
@@ -284,7 +274,7 @@
           "canais": "COMBATE",
           "icone": "1713fffffffffffffffffffffffff",
           "fonte": "esportesnatv",
-          "dura": 220
+          "dura": 155
         },
         {
           "hora": "14:00",
@@ -578,7 +568,7 @@
           "canais": "COMBATE",
           "icone": "1713fffffffffffffffffffffffff",
           "fonte": "esportesnatv",
-          "dura": 240
+          "dura": 235
         },
         {
           "hora": "19:00",
