@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-06T03:42:54-03:00",
+  "gerado_em": "2026-12-06T14:40:47-03:00",
   "primeiro_dia": "2026-12-06",
   "fontes": [
     "Esportes na TV",
@@ -16,8 +16,7 @@
           "evento": "Maratona de Valencia",
           "canais": "BANDSPORTS",
           "icone": "0e021000000020000600000400020",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "05:00",
@@ -25,8 +24,7 @@
           "evento": "Grand Slam de Tóquio - finais",
           "canais": "COMBATE, CAZÉTV",
           "icone": "1713fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "06:15",
@@ -35,8 +33,7 @@
           "canais": "SPORTV3, GLOBOPLAY",
           "etapa": "Abu Dhabi",
           "sessao": "Corrida Principal",
-          "fonte": "tomadadetempo",
-          "dura": 75
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "07:00",
@@ -44,8 +41,7 @@
           "evento": "Camp. Mundial - finais",
           "canais": "SPORTV",
           "icone": "0e13ffffffcafff59cbf535cfdccf",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "08:30",
@@ -53,8 +49,7 @@
           "evento": "Genoa x Torino",
           "canais": "ESPN",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:00",
@@ -96,8 +91,7 @@
           "canais": "YOUTUBE, BANDSPORTS",
           "etapa": "Goiânia/GO",
           "sessao": "Corrida 2 (R3 TALENT)",
-          "fonte": "tomadadetempo",
-          "dura": 90
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "10:00",
@@ -106,8 +100,7 @@
           "canais": "GLOBO, SPORTV3, CLOBCPLAY PR",
           "etapa": "GP de Abu Dhabi",
           "sessao": "Corrida",
-          "fonte": "tomadadetempo",
-          "dura": 120
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "10:00",
@@ -133,8 +126,7 @@
           "canais": "YOUTUBE, BANDSPORTS",
           "etapa": "Goiânia/GO",
           "sessao": "Corrida 2 (R3 CUP)",
-          "fonte": "tomadadetempo",
-          "dura": 45
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "10:20",
@@ -142,8 +134,7 @@
           "evento": "Etapa de Itapema - finais",
           "canais": "XSPORTS, SPORTV2, YOUTUBE Vôlei Brasil",
           "icone": "0323ffffffeefefefeffeefefffff",
-          "fonte": "esportesnatv",
-          "dura": 50
+          "fonte": "esportesnatv"
         },
         {
           "hora": "10:45",
@@ -151,8 +142,7 @@
           "evento": "Etapa da Cidade do Cabo - finais",
           "canais": "ESPN3",
           "icone": "17020003210106600069000740005",
-          "fonte": "esportesnatv",
-          "dura": 135
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -160,8 +150,7 @@
           "evento": "Spartak x Dynamo Moscow",
           "canais": "BANDSPORTS",
           "icone": "0613fffbbffa5aff9aaffc5afffcc",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -186,8 +175,7 @@
           "evento": "Newcastle x Sunderland",
           "canais": "ESPN",
           "icone": "0613fffffffffeffffaffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -195,8 +183,7 @@
           "evento": "Everton x Fulham",
           "canais": "ESPN2",
           "icone": "0613fffffffffeffff9ffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -204,8 +191,7 @@
           "evento": "Lazio x Atalanta",
           "canais": "ESPN4",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 115
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -256,8 +242,7 @@
           "evento": "Final - Vasco x Sportivo Luqueno",
           "canais": "SPORTV, Canal GolBR",
           "icone": "0313fff88ffe9afffccffebdfff95",
-          "fonte": "esportesnatv",
-          "dura": 30
+          "fonte": "esportesnatv"
         },
         {
           "hora": "12:15",
@@ -432,7 +417,7 @@
           "etapa": "El Pinar (URU)",
           "sessao": "Corrida 1 (VT)",
           "fonte": "tomadadetempo",
-          "dura": 60
+          "dura": 50
         },
         {
           "hora": "15:05",
