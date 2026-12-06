@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-06T14:40:47-03:00",
+  "gerado_em": "2026-12-06T20:57:14-03:00",
   "primeiro_dia": "2026-12-06",
   "fontes": [
     "Esportes na TV",
@@ -258,8 +258,7 @@
           "evento": "Trabzonspor x Corum",
           "canais": "ESPN4",
           "icone": "0613fffccffd3cffaacffe6cfffdd",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:00",
@@ -310,8 +309,7 @@
           "evento": "Etapa de Goiânia",
           "canais": "BANDSPORTS, YOUTUBE",
           "icone": "0d020004000260000800004240040",
-          "fonte": "esportesnatv",
-          "dura": 90
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:30",
@@ -319,8 +317,7 @@
           "evento": "Tottenham x Arsenal",
           "canais": "ESPN",
           "icone": "0613fffffffffeffffbffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -353,8 +350,7 @@
           "canais": "YOUTUBE, BANDSPORTS",
           "etapa": "Goiânia/GO",
           "sessao": "Corrida Principal (GP1000)",
-          "fonte": "tomadadetempo",
-          "dura": 50
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "14:30",
@@ -379,8 +375,7 @@
           "evento": "World Champions Cup - dia 3",
           "canais": "ESPN3",
           "icone": "0603fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 180
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -397,8 +392,7 @@
           "evento": "Chicago Bears x Jacks. Jaguars",
           "canais": "ESPN2",
           "icone": "0c020016020063100340003610003",
-          "fonte": "esportesnatv",
-          "dura": 180
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -406,8 +400,7 @@
           "evento": "Clev. Browns x Cincinn. Bengals",
           "canais": "SPORTV3",
           "icone": "0c020125020073100141002520046",
-          "fonte": "esportesnatv",
-          "dura": 30
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -416,8 +409,7 @@
           "canais": "BANDSPORTS",
           "etapa": "El Pinar (URU)",
           "sessao": "Corrida 1 (VT)",
-          "fonte": "tomadadetempo",
-          "dura": 50
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "15:05",
@@ -434,8 +426,7 @@
           "evento": "Final - Grêmio x Palmeiras",
           "canais": "GLOBO, SPORTV-PFC, GE TV, PRIME VIDEO",
           "icone": "0613fffffffffafffd8ffff9fffff",
-          "fonte": "esportesnatv",
-          "dura": 130
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:00",
@@ -452,8 +443,7 @@
           "evento": "SESI-Bauru x Goiás",
           "canais": "SPORTV2",
           "icone": "0313ffdbdffefeffedfffcdfffeab",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:10",
@@ -461,8 +451,7 @@
           "evento": "3º Lugar - Brasília x Flamengo",
           "canais": "ESPN, BasqueteTV",
           "icone": "0113ffffeffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 20
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:45",
@@ -478,8 +467,7 @@
           "evento": "Milan x Parma",
           "canais": "ESPN",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:00",
@@ -511,8 +499,7 @@
           "evento": "NE Patriots x Buffalo Bills",
           "canais": "SPORTV2, GE TV",
           "icone": "0c020225020074100161002910138",
-          "fonte": "esportesnatv",
-          "dura": 35
+          "fonte": "esportesnatv"
         },
         {
           "hora": "18:25",
@@ -520,8 +507,7 @@
           "evento": "Minn. Vikings x Carol. Panthers",
           "canais": "ESPN2",
           "icone": "0c020004020055100181000910008",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "19:00",
@@ -529,8 +515,7 @@
           "evento": "Final (ida)- Traipu-AL x Atlético-PI",
           "canais": "BANDSPORTS, CBFS TV",
           "icone": "0d030011914280033511582400152",
-          "fonte": "esportesnatv",
-          "dura": 90
+          "fonte": "esportesnatv"
         },
         {
           "hora": "19:00",
