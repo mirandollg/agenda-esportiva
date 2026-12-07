@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T04:13:31-03:00",
+  "gerado_em": "2026-12-07T19:31:15-03:00",
   "primeiro_dia": "2026-12-07",
   "fontes": [
     "Esportes na TV",
@@ -16,8 +16,7 @@
           "evento": "QF-Itálias1i7xBrasils17",
           "canais": "SPORTV2, CAZÉTV",
           "icone": "0613fffffffffcffff9ffffdfffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:00",
@@ -41,8 +40,7 @@
           "evento": "NY Islanders x Color. Avalanche",
           "canais": "ESPN2",
           "icone": "01020000240030400017000560000",
-          "fonte": "esportesnatv",
-          "dura": 150
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:15",
@@ -50,8 +48,7 @@
           "evento": "Al Hilal x AL Ain-EAU",
           "canais": "ESPN4",
           "icone": "0613ffaaffa4aefb699fa76affbcf",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:45",
