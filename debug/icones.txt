@@ -1,24 +1,14 @@
-0e021000000020000600000400020  Atletismo
-1713fffffffffffffffffffffffff  Judô
-0c023000330006000060000600003  Fórmula 2
-0e13ffffffcafff59cbf535cfdccf  Natação Piscina Curta
-0613fffffffffffffffffffffffff  Serie À Italiana
-0613ffffafffb4fffd9fffc5ffffb  Bundesliga 22 Div
-0613ffffbfffc4fffc8fffc7ffffd  Bundesliga 22 Div
-0613fffffffffffffffffffffffff  Liga
-14020004500045000425004050000  Fórmula 1
-0323ffffffeefefefeffeefefffff  SDcirc. Brasil Vôlei Praia
-17020003210106600069000740005  Rugby Sevens Series
-0613fffffffffeffffaffffffffff  Premier League
-0613fffffffffeffff9ffffffffff  Premier League
+0613fffffffffcffff9ffffdfffff  Mundial sub-17
+0613fffffffffcffffbffffdfffff  Mundial sub-17
 0613fffffffffffffffffffffffff  Serie A Italiana
-0613ffffeffff5fffe9ffff6fffff  Ligue 1 Francesa
-0613fffbbffa5aff9aaffc5afffcc  Campeonato Russo
-0313ffdbdffefeffedfffcdfffeab  Superliga Vôlei Masc
-0613fffffffffffffffffffffffff  Bundesliga
-0313fff88ffe9afffccffebdfff95  Libertadores Fut Areia
+01020000240030400017000560000  NFL
+0613ffaaffa4aefb699fa76affbcf  AFC Champ. League
+0613fffffffffffffffffffffffff  Serie A Italiana
 0613fffffffffffffffffffffffff  Liga
-0613fffccffd3cffaacffe6cfffdd  Campeonato Turco
-0613fffffffff5fffeaffff5fffff  Ligue 1 Francesa
-0613fffffffffeffffbffffffffff  Premier League
-0613fffffffffffffffffffffffff  Bundesliga
+0313fecebfefeffaddffdcfffebac  Superliga Vôlei Masc
+0113fffffffffffffffffffffffff  NBB
+0e031403016460025530400100001  Legends Futsal
+0313fecebfefeffbeeffdcfffebac  Superliga Vôlei Masc
+0113fffffffffffffffffffffffff  NBA
+0113fffffffffffffffffffffffff  NBA
+01020002040001400104003040000  NFL

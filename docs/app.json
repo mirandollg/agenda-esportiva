@@ -1,585 +1,133 @@
 {
-  "gerado_em": "2026-12-06T20:57:14-03:00",
-  "primeiro_dia": "2026-12-06",
+  "gerado_em": "2026-12-07T04:13:31-03:00",
+  "primeiro_dia": "2026-12-07",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 68,
+  "total": 14,
   "dias": [
     {
-      "data": "2026-12-06",
+      "data": "2026-12-07",
       "eventos": [
         {
-          "hora": "04:00",
-          "competicao": "Atletismo",
-          "evento": "Maratona de Valencia",
-          "canais": "BANDSPORTS",
-          "icone": "0e021000000020000600000400020",
+          "hora": "11:00",
+          "competicao": "Mundial sub-17",
+          "evento": "QF-Itálias1i7xBrasils17",
+          "canais": "SPORTV2, CAZÉTV",
+          "icone": "0613fffffffffcffff9ffffdfffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "13:00",
+          "competicao": "Mundial sub-17",
+          "evento": "QF - Espanha s17 x Argentina s17",
+          "canais": "YOUTUBE CazéTV",
+          "icone": "0613fffffffffcffffbffffdfffff",
           "fonte": "esportesnatv"
         },
         {
-          "hora": "05:00",
-          "competicao": "Judô",
-          "evento": "Grand Slam de Tóquio - finais",
-          "canais": "COMBATE, CAZÉTV",
-          "icone": "1713fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "06:15",
-          "competicao": "FÓRMULA 2",
-          "evento": "Abu Dhabi - Corrida Principal",
-          "canais": "SPORTV3, GLOBOPLAY",
-          "etapa": "Abu Dhabi",
-          "sessao": "Corrida Principal",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "07:00",
-          "competicao": "Natação Piscina Curta",
-          "evento": "Camp. Mundial - finais",
-          "canais": "SPORTV",
-          "icone": "0e13ffffffcafff59cbf535cfdccf",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "08:30",
-          "competicao": "Serie À Italiana",
-          "evento": "Genoa x Torino",
-          "canais": "ESPN",
+          "hora": "14:30",
+          "competicao": "Serie A Italiana",
+          "evento": "Venezia x Sassuolo",
+          "canais": "YOUTUBE ESPN Brasil",
           "icone": "0613fffffffffffffffffffffffff",
           "fonte": "esportesnatv"
         },
         {
-          "hora": "09:00",
-          "competicao": "Copa do Mundo T. Mesa",
-          "evento": "Final - China x Japão",
-          "canais": "YOUTUBE CazéTV",
-          "icone": "",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "09:20",
-          "competicao": "",
-          "evento": "Chapecó/SC - Corrida (Elite/Master)",
-          "canais": "YOUTUBE",
-          "etapa": "Chapecó/SC",
-          "sessao": "Corrida (Elite/Master)",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "09:30",
-          "competicao": "Bundesliga 22 Div",
-          "evento": "Wolfsburg x Magdeburg",
-          "canais": "YOUTUBE Romário TV",
-          "icone": "0613ffffafffb4fffd9fffc5ffffb",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "09:30",
-          "competicao": "Bundesliga 22 Div",
-          "evento": "Darmstadt x E. Braunschweig",
-          "canais": "YOUTUBE JP Esportes",
-          "icone": "0613ffffbfffc4fffc8fffc7ffffd",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "09:30",
-          "competicao": "YAMAHA R-SERIES",
-          "evento": "Goiânia/GO - Corrida 2 (R3 TALENT)",
-          "canais": "YOUTUBE, BANDSPORTS",
-          "etapa": "Goiânia/GO",
-          "sessao": "Corrida 2 (R3 TALENT)",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "10:00",
-          "competicao": "FÓRMULA 1",
-          "evento": "GP de Abu Dhabi - Corrida",
-          "canais": "GLOBO, SPORTV3, CLOBCPLAY PR",
-          "etapa": "GP de Abu Dhabi",
-          "sessao": "Corrida",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "10:00",
-          "competicao": "Liga",
-          "evento": "Osasuna x Elche",
-          "canais": "YOUTUBE CazéTV",
-          "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "10:00",
-          "competicao": "TCR SOUTH AMERICA",
-          "evento": "El Pinar (URU) - Corrida 1",
-          "canais": "YOUTUBE",
-          "etapa": "El Pinar (URU)",
-          "sessao": "Corrida 1",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "10:15",
-          "competicao": "YAMAHA R-SERIES",
-          "evento": "Goiânia/GO - Corrida 2 (R3 CUP)",
-          "canais": "YOUTUBE, BANDSPORTS",
-          "etapa": "Goiânia/GO",
-          "sessao": "Corrida 2 (R3 CUP)",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "10:20",
-          "competicao": "SDcirc. Brasil Vôlei Praia",
-          "evento": "Etapa de Itapema - finais",
-          "canais": "XSPORTS, SPORTV2, YOUTUBE Vôlei Brasil",
-          "icone": "0323ffffffeefefefeffeefefffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "10:45",
-          "competicao": "Rugby Sevens Series",
-          "evento": "Etapa da Cidade do Cabo - finais",
-          "canais": "ESPN3",
-          "icone": "17020003210106600069000740005",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "11:00",
-          "competicao": "Campeonato Russo",
-          "evento": "Spartak x Dynamo Moscow",
-          "canais": "BANDSPORTS",
-          "icone": "0613fffbbffa5aff9aaffc5afffcc",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "11:00",
-          "competicao": "Ligue 1 Francesa",
-          "evento": "Troyes x Lyon",
-          "canais": "YOUTUBE CazéTV",
-          "icone": "0613ffffeffff5fffe9ffff6fffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "11:00",
-          "competicao": "MBR",
-          "evento": "Chapecó/SC - Corrida (Super)",
-          "canais": "YOUTUBE",
-          "etapa": "Chapecó/SC",
-          "sessao": "Corrida (Super)",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "11:00",
-          "competicao": "Premier League",
-          "evento": "Newcastle x Sunderland",
-          "canais": "ESPN",
-          "icone": "0613fffffffffeffffaffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "11:00",
-          "competicao": "Premier League",
-          "evento": "Everton x Fulham",
+          "hora": "15:00",
+          "competicao": "NFL",
+          "evento": "NY Islanders x Color. Avalanche",
           "canais": "ESPN2",
-          "icone": "0613fffffffffeffff9ffffffffff",
-          "fonte": "esportesnatv"
+          "icone": "01020000240030400017000560000",
+          "fonte": "esportesnatv",
+          "dura": 150
         },
         {
-          "hora": "11:00",
-          "competicao": "Serie A Italiana",
-          "evento": "Lazio x Atalanta",
+          "hora": "15:15",
+          "competicao": "AFC Champ. League",
+          "evento": "Al Hilal x AL Ain-EAU",
           "canais": "ESPN4",
-          "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
+          "icone": "0613ffaaffa4aefb699fa76affbcf",
+          "fonte": "esportesnatv",
+          "dura": 120
         },
         {
-          "hora": "11:00",
-          "competicao": "Superliga Vôlei Masc",
-          "evento": "São José-SP x Monte Carmelo",
-          "canais": "YOUTUBE GETV",
-          "icone": "0313ffdbdffefeffedfffcdfffeab",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "11:05",
-          "competicao": "MOTO1000GP",
-          "evento": "Goiânia/GO - Corrida (660 CUP)",
-          "canais": "YOUTUBE",
-          "etapa": "Goiânia/GO",
-          "sessao": "Corrida (660 CUP)",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "11:30",
-          "competicao": "Bundesliga",
-          "evento": "Schalke x Borussia Dortmund",
-          "canais": "XSPORTS, SportyNet, YOUTUBE CazéTV",
-          "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "11:50",
-          "competicao": "MOTOS LATIN CUP",
-          "evento": "Goiânia/GO - Corrida 2",
-          "canais": "YOUTUBE",
-          "etapa": "Goiânia/GO",
-          "sessao": "Corrida 2",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "12:00",
-          "competicao": "FÓRMULA TRUCK",
-          "evento": "Santa Cruz do Sul - Corrida (FT)",
-          "canais": "YOUTUBE",
-          "etapa": "Santa Cruz do Sul",
-          "sessao": "Corrida (FT)",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "12:00",
-          "competicao": "Libertadores Fut Areia",
-          "evento": "Final - Vasco x Sportivo Luqueno",
-          "canais": "SPORTV, Canal GolBR",
-          "icone": "0313fff88ffe9afffccffebdfff95",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "12:15",
-          "competicao": "Liga",
-          "evento": "Athletic Bilbao x Real Madrid",
-          "canais": "YOUTUBE CazéTV",
-          "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "13:00",
-          "competicao": "Campeonato Turco",
-          "evento": "Trabzonspor x Corum",
-          "canais": "ESPN4",
-          "icone": "0613fffccffd3cffaacffe6cfffdd",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "13:00",
-          "competicao": "TCR SOUTH AMERICA",
-          "evento": "El Pinar (URU) - Corrida 2",
-          "canais": "YOUTUBE",
-          "etapa": "El Pinar (URU)",
-          "sessao": "Corrida 2",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "13:15",
-          "competicao": "Ligue 1 Francesa",
-          "evento": "Rennes x Brest",
-          "canais": "YOUTUBE CazéTV",
-          "icone": "0613fffffffff5fffeaffff5fffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "13:20",
-          "competicao": "FÓRMULA TRUCK",
-          "evento": "Santa Cruz do Sul - Corrida (GT)",
-          "canais": "YOUTUBE",
-          "etapa": "Santa Cruz do Sul",
-          "sessao": "Corrida (GT)",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "13:20",
-          "competicao": "MOTO1000GP",
-          "evento": "Goiânia/GO - Corrida (GP600)",
-          "canais": "YOUTUBE",
-          "etapa": "Goiânia/GO",
-          "sessao": "Corrida (GP600)",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "13:30",
-          "competicao": "Bundesliga",
-          "evento": "Elversbergx Stuttgart",
-          "canais": "yout. SportyNet, GOAT",
-          "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "13:30",
-          "competicao": "Moto 1000 GP",
-          "evento": "Etapa de Goiânia",
-          "canais": "BANDSPORTS, YOUTUBE",
-          "icone": "0d020004000260000800004240040",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "13:30",
-          "competicao": "Premier League",
-          "evento": "Tottenham x Arsenal",
-          "canais": "ESPN",
-          "icone": "0613fffffffffeffffbffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "14:00",
-          "competicao": "Esqui Alpino",
-          "evento": "topa do Mundo - etapa de Deaver Creek-EUA (Lucas Braathen)",
-          "canais": "YOUTUBE CazéTV",
-          "icone": "0c022200042013100020000300002",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "14:00",
-          "competicao": "LNF Silver Futsal",
-          "evento": "Final - Vasco x Chopinzinho (4x2)",
-          "canais": "XSPORTS, YOUTUBE",
-          "icone": "0d030328206347182783a24901176",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "14:00",
+          "hora": "16:45",
           "competicao": "Serie A Italiana",
-          "evento": "Juventus x Udinese",
+          "evento": "Fiorentina x Cagliari",
           "canais": "SportyNet, YOUTUBE",
           "icone": "0613fffffffffffffffffffffffff",
           "fonte": "esportesnatv"
         },
         {
-          "hora": "14:10",
-          "competicao": "MOTO 1000GP",
-          "evento": "Goiânia/GO - Corrida Principal (GP1000)",
-          "canais": "YOUTUBE, BANDSPORTS",
-          "etapa": "Goiânia/GO",
-          "sessao": "Corrida Principal (GP1000)",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "14:30",
+          "hora": "17:00",
           "competicao": "Liga",
-          "evento": "Getafe x Valencia",
+          "evento": "Sevilla x Málaga",
           "canais": "YOUTUBE CazéTV",
           "icone": "0613fffffffffffffffffffffffff",
           "fonte": "esportesnatv"
         },
         {
-          "hora": "14:55",
-          "competicao": "FÓRMULA FUSCA",
-          "evento": "Santa Cruz do Sul - Corrida 2",
-          "canais": "YOUTUBE",
-          "etapa": "Santa Cruz do Sul",
-          "sessao": "Corrida 2",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "15:00",
-          "competicao": "Golfe",
-          "evento": "World Champions Cup - dia 3",
-          "canais": "ESPN3",
-          "icone": "0603fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "15:00",
-          "competicao": "NFL",
-          "evento": "Canal Redzone",
-          "canais": "ESPN4, GLOBOPLAY",
-          "icone": "0c020015030173100590002900316",
-          "fonte": "esportesnatv",
-          "dura": 390
-        },
-        {
-          "hora": "15:00",
-          "competicao": "NFL",
-          "evento": "Chicago Bears x Jacks. Jaguars",
-          "canais": "ESPN2",
-          "icone": "0c020016020063100340003610003",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "15:00",
-          "competicao": "NFL",
-          "evento": "Clev. Browns x Cincinn. Bengals",
-          "canais": "SPORTV3",
-          "icone": "0c020125020073100141002520046",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "15:00",
-          "competicao": "TCR SOUTH AMERICA",
-          "evento": "El Pinar (URU) - Corrida 1 (VT)",
-          "canais": "BANDSPORTS",
-          "etapa": "El Pinar (URU)",
-          "sessao": "Corrida 1 (VT)",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "15:05",
-          "competicao": "MOTO 1000GP",
-          "evento": "Goiânia/GO - Corrida (GP LIGHT)",
-          "canais": "YOUTUBE",
-          "etapa": "Goiânia/GO",
-          "sessao": "Corrida (GP LIGHT)",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "16:00",
-          "competicao": "Copa do Brasil",
-          "evento": "Final - Grêmio x Palmeiras",
-          "canais": "GLOBO, SPORTV-PFC, GE TV, PRIME VIDEO",
-          "icone": "0613fffffffffafffd8ffff9fffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "16:00",
-          "competicao": "FÓRMULA TRUCK",
-          "evento": "Santa Cruz do Sul - Corrida (Speediviax)",
-          "canais": "YOUTUBE",
-          "etapa": "Santa Cruz do Sul",
-          "sessao": "Corrida (Speediviax)",
-          "fonte": "tomadadetempo"
-        },
-        {
-          "hora": "16:00",
+          "hora": "18:30",
           "competicao": "Superliga Vôlei Masc",
-          "evento": "SESI-Bauru x Goiás",
+          "evento": "Sada-Cruzeiro x Praia Clube",
           "canais": "SPORTV2",
-          "icone": "0313ffdbdffefeffedfffcdfffeab",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "16:10",
-          "competicao": "Liga Sul-Americana",
-          "evento": "3º Lugar - Brasília x Flamengo",
-          "canais": "ESPN, BasqueteTV",
-          "icone": "0113ffffeffffffffffffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "16:45",
-          "competicao": "Ligue 1 Francesa",
-          "evento": "Marseille x Nice",
-          "canais": "YOUTUBE CazéTV",
-          "icone": "0613ffffeffff4ffffaffff8fffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "16:45",
-          "competicao": "Serie A Italiana",
-          "evento": "Milan x Parma",
-          "canais": "ESPN",
-          "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "17:00",
-          "competicao": "Copa Paraíba",
-          "evento": "Final - Treze x Serra Branca (2x0)",
-          "canais": "YOUTUBE Metrópoles",
-          "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "17:00",
-          "competicao": "Liga",
-          "evento": "Atlético de Madrid x Betis",
-          "canais": "YOUTUBE CazéTV",
-          "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "17:45",
-          "competicao": "MLS - Conf. Oeste",
-          "evento": "SF - FC Dallas x St Louis City",
-          "canais": "YOUTUBE TNT Sports",
-          "icone": "0613ffffbfffc3fffd9fffd5ffffd",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "18:25",
-          "competicao": "NFL",
-          "evento": "NE Patriots x Buffalo Bills",
-          "canais": "SPORTV2, GE TV",
-          "icone": "0c020225020074100161002910138",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "18:25",
-          "competicao": "NFL",
-          "evento": "Minn. Vikings x Carol. Panthers",
-          "canais": "ESPN2",
-          "icone": "0c020004020055100181000910008",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "19:00",
-          "competicao": "Brasileiro de Futsal",
-          "evento": "Final (ida)- Traipu-AL x Atlético-PI",
-          "canais": "BANDSPORTS, CBFS TV",
-          "icone": "0d030011914280033511582400152",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "19:00",
-          "competicao": "Camp. Argentino",
-          "evento": "SF - River Plate x Independiente",
-          "canais": "ESPN3",
-          "icone": "0613fffffffff9ffff9ffffafffff",
+          "icone": "0313fecebfefeffaddffdcfffebac",
           "fonte": "esportesnatv",
           "dura": 120
         },
         {
-          "hora": "19:10",
-          "competicao": "Liga Sul-Americana",
-          "evento": "Final - Mogi x Nacional-URU",
-          "canais": "ESPN5, BasqueteTV",
-          "icone": "0113fffeeffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 110
-        },
-        {
-          "hora": "20:30",
-          "competicao": "FÓRMULA TRUCK",
-          "evento": "Santa Cruz do Sul - Corridas (VT)",
-          "canais": "BANDSPORTS",
-          "etapa": "Santa Cruz do Sul",
-          "sessao": "Corridas (VT)",
-          "fonte": "tomadadetempo",
-          "dura": 60
-        },
-        {
-          "hora": "21:00",
-          "competicao": "NBA",
-          "evento": "OKC Thunder x LA Lakers",
-          "canais": "PRIME VIDEO",
+          "hora": "19:30",
+          "competicao": "NBB",
+          "evento": "Cruzeiro x São José-SP",
+          "canais": "YOUTUBE NBB",
           "icone": "0113fffffffffffffffffffffffff",
           "fonte": "esportesnatv"
         },
         {
-          "hora": "21:30",
-          "competicao": "TCR SOUTH AMERICA",
-          "evento": "El Pinar (URU) - Corrida 2 (VT)",
-          "canais": "BANDSPORTS",
-          "etapa": "El Pinar (URU)",
-          "sessao": "Corrida 2 (VT)",
-          "fonte": "tomadadetempo",
-          "dura": 60
+          "hora": "20:00",
+          "competicao": "Legends Futsal",
+          "evento": "Brasil x Polônia",
+          "canais": "ASPUÚRIO, VFURIV, YOUTUBE GETV",
+          "icone": "0e031403016460025530400100001",
+          "fonte": "esportesnatv"
         },
         {
-          "hora": "22:00",
-          "competicao": "Camp. Argentino",
-          "evento": "SF - Rosario Centralx BocaJrs",
-          "canais": "ESPN",
-          "icone": "0613ffffeffff8ffff8ffff8fffff",
+          "hora": "21:00",
+          "competicao": "NBA",
+          "evento": "Indiana Pacers x Miami Heat",
+          "canais": "ESPN4",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 150
+        },
+        {
+          "hora": "21:00",
+          "competicao": "Superliga Vôlei Masc",
+          "evento": "Minas x Vôlei Renata",
+          "canais": "SPORTV2",
+          "icone": "0313fecebfefeffbeeffdcfffebac",
           "fonte": "esportesnatv",
           "dura": 120
         },
         {
-          "hora": "22:20",
+          "hora": "22:00",
+          "competicao": "NBA",
+          "evento": "T. Raptors x Ch. Hornets, Chic. Bulls x B. Nets, NO Pelicans x GS Warriors",
+          "canais": "YOUTUBE NBA Brasil",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "22:15",
           "competicao": "NFL",
-          "evento": "Pittsb. Steelers x Houst. Texans",
-          "canais": "SPORTV2",
-          "icone": "0d020005020033100380004a00007",
+          "evento": "Seatt. Seahawks x Dallas Cowboys",
+          "canais": "ESPN2",
+          "icone": "01020002040001400104003040000",
           "fonte": "esportesnatv",
-          "dura": 60
+          "dura": 180
         }
       ]
     }
