@@ -1,14 +1,29 @@
-0613fffffffffcffff9ffffdfffff  Mundial sub-17
-0613fffffffffcffffbffffdfffff  Mundial sub-17
-0613fffffffffffffffffffffffff  Serie A Italiana
-01020000240030400017000560000  NFL
-0613ffaaffa4aefb699fa76affbcf  AFC Champ. League
-0613fffffffffffffffffffffffff  Serie A Italiana
-0613fffffffffffffffffffffffff  Liga
-0313fecebfefeffaddffdcfffebac  Superliga Vôlei Masc
+0313feaebfbefffaffffaefffeafd  Mundial Clubes Vôlei F
+0613ffe9efe5c2facd1ff3c3ffddf  AFC Champ. League
+0313feaebfbefffaffffaefffeaed  Mundial Clubes Vôlei F
+0313fdefafaffdfbffffdfffffeeb  Champions Vôlei Masc
+0613fffb8ffa3cffabbffe6bfffda  Champions League
+0613fffcaffd5cffcacffe5afffdd  Champions League
+0e13ffffcfffffffffffffc9fffea  World Surf League
+0313fdefbfdffdfdffffbfffffceb  Champions Vôlei Masc
+0313feaebfbefffbffffaefffeadd  Mundial Clubes Vôlei F
+0613fffcaffc4cff9acffe69fffdc  Champions League
+0613fffcbffd6cffb8bffe5afffed  Champions League
+0613fffb8ffd5dffaacffd6afffdc  Champions League
+0613fffb9ffa4dffaabffe5bfffc9  Champions League
+0613fffcaffd1cffcbcffe69fffdd  Champions League
+0613fffbaffd5dffbabffd5bfffdc  Champions League
+0613fffcaffe5cff9bcffe4afffde  Champions League
+0613fffabffa87ff9b5ff994fffde  Camp. Inglês 22 Div
+0313ffebdffdfeffddfffcefffeab  Superliga Vôlei Masc
+0313ffdbdffcfeffdceffcdfffe9b  Superliga Vôlei Masc
+0313fffbdffffeffcceffcdfffeba  Superliga Vôlei Fem
+0d130103504006710081200b02120  Catarinense Futsal
 0113fffffffffffffffffffffffff  NBB
-0e031403016460025530400100001  Legends Futsal
-0313fecebfefeffbeeffdcfffebac  Superliga Vôlei Masc
-0113fffffffffffffffffffffffff  NBA
-0113fffffffffffffffffffffffff  NBA
-01020002040001400104003040000  NFL
+0113fffffffffffffffffffffffff  NCAA Basquete
+0313feaebfbefff9ffffaefffeafd  Mundial Clubes Vôlei F
+0313ffebeffefeffccdffcefffeb9  Superliga Vôlei Fem
+0613ffffafff86fffabfff97ffffc  Copinha Feminina
+0113fffffffffffffffffffffffff  NBA (Cup)
+0113fffffffffffffffffffffffff  NCAA Basquete
+0113fffffffffffffffffffffffff  NBA (Cup)

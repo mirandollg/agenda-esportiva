@@ -1,130 +1,260 @@
 {
-  "gerado_em": "2026-12-07T19:31:15-03:00",
-  "primeiro_dia": "2026-12-07",
+  "gerado_em": "2026-12-08T05:01:32-03:00",
+  "primeiro_dia": "2026-12-08",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 14,
+  "total": 29,
   "dias": [
     {
-      "data": "2026-12-07",
+      "data": "2026-12-08",
       "eventos": [
         {
-          "hora": "11:00",
-          "competicao": "Mundial sub-17",
-          "evento": "QF-Itálias1i7xBrasils17",
-          "canais": "SPORTV2, CAZÉTV",
-          "icone": "0613fffffffffcffff9ffffdfffff",
-          "fonte": "esportesnatv"
+          "hora": "10:00",
+          "competicao": "Mundial Clubes Vôlei F",
+          "evento": "Red Rockets-JAP x Eczacibasi",
+          "canais": "SPORTV2",
+          "icone": "0313feaebfbefffaffffaefffeafd",
+          "fonte": "esportesnatv",
+          "dura": 120
         },
         {
           "hora": "13:00",
-          "competicao": "Mundial sub-17",
-          "evento": "QF - Espanha s17 x Argentina s17",
-          "canais": "YOUTUBE CazéTV",
-          "icone": "0613fffffffffcffffbffffdfffff",
+          "competicao": "AFC Champ. League",
+          "evento": "AlGharafa-QAT x Al Nassr",
+          "canais": "ESPN4",
+          "icone": "0613ffe9efe5c2facd1ff3c3ffddf",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "13:30",
+          "competicao": "Mundial Clubes Vôlei F",
+          "evento": "Vakifbank x Zhetysu-CAZ",
+          "canais": "SPORTV2",
+          "icone": "0313feaebfbefffaffffaefffeaed",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "14:00",
+          "competicao": "Champions Vôlei Masc",
+          "evento": "Galatasaray x Panathinaikos",
+          "canais": "XSPORTS, YOUTUBE",
+          "icone": "0313fdefafaffdfbffffdfffffeeb",
           "fonte": "esportesnatv"
         },
         {
-          "hora": "14:30",
-          "competicao": "Serie A Italiana",
-          "evento": "Venezia x Sassuolo",
-          "canais": "YOUTUBE ESPN Brasil",
-          "icone": "0613fffffffffffffffffffffffff",
+          "hora": "14:45",
+          "competicao": "Champions League",
+          "evento": "Villarrealx Sabah Baku",
+          "canais": "TNT, HBO MAX",
+          "icone": "0613fffb8ffa3cffabbffe6bfffda",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "14:45",
+          "competicao": "Champions League",
+          "evento": "Vikingx Feyenoord",
+          "canais": "SPACE, HBO MAX",
+          "icone": "0613fffcaffd5cffcacffe5afffdd",
           "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
-          "competicao": "NFL",
-          "evento": "NY Islanders x Color. Avalanche",
-          "canais": "ESPN2",
-          "icone": "01020000240030400017000560000",
-          "fonte": "esportesnatv"
+          "competicao": "World Surf League",
+          "evento": "Etapa de Pipeline",
+          "canais": "SPORTV3, YOUTUBE",
+          "icone": "0e13ffffcfffffffffffffc9fffea",
+          "fonte": "esportesnatv",
+          "dura": 55
         },
         {
-          "hora": "15:15",
-          "competicao": "AFC Champ. League",
-          "evento": "Al Hilal x AL Ain-EAU",
-          "canais": "ESPN4",
-          "icone": "0613ffaaffa4aefb699fa76affbcf",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "16:45",
-          "competicao": "Serie A Italiana",
-          "evento": "Fiorentina x Cagliari",
-          "canais": "SportyNet, YOUTUBE",
-          "icone": "0613fffffffffffffffffffffffff",
+          "hora": "16:30",
+          "competicao": "Champions Vôlei Masc",
+          "evento": "Lube Civitanova x Trentino",
+          "canais": "XSPORTS, YOUTUBE",
+          "icone": "0313fdefbfdffdfdffffbfffffceb",
           "fonte": "esportesnatv"
         },
         {
           "hora": "17:00",
-          "competicao": "Liga",
-          "evento": "Sevilla x Málaga",
-          "canais": "YOUTUBE CazéTV",
-          "icone": "0613fffffffffffffffffffffffff",
+          "competicao": "Camp. Inglês 22 Div",
+          "evento": "West Ham x Middlesbrough",
+          "canais": "ESPN",
+          "icone": "0613fffabffa87ff9b5ff994fffde",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "17:00",
+          "competicao": "Champions League",
+          "evento": "Barcelona x Manchester City",
+          "canais": "SBT, TNT, HBO MAX",
+          "icone": "0613fffcaffc4cff9acffe69fffdc",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "17:00",
+          "competicao": "Champions League",
+          "evento": "Manchester United x RB Leipzig",
+          "canais": "SPACE, HBO MAX",
+          "icone": "0613fffcbffd6cffb8bffe5afffed",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "17:00",
+          "competicao": "Champions League",
+          "evento": "Aston Villa x PSG",
+          "canais": "YOUTUBE TNT Sports",
+          "icone": "0613fffb8ffd5dffaacffd6afffdc",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "17:00",
+          "competicao": "Champions League",
+          "evento": "Bayern x Slavia Praga",
+          "canais": "HBO MAX",
+          "icone": "0613fffb9ffa4dffaabffe5bfffc9",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "17:00",
+          "competicao": "Champions League",
+          "evento": "Roma x Sporting",
+          "canais": "HBO MAX",
+          "icone": "0613fffcaffd1cffcbcffe69fffdd",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "17:00",
+          "competicao": "Champions League",
+          "evento": "Napoli x Club Brugge",
+          "canais": "HBO MAX",
+          "icone": "0613fffbaffd5dffbabffd5bfffdc",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "17:00",
+          "competicao": "Champions League",
+          "evento": "AEK Atenas x Galatasaray",
+          "canais": "HBO MAX",
+          "icone": "0613fffcaffe5cff9bcffe4afffde",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "17:00",
+          "competicao": "Mundial Clubes Vôlei F",
+          "evento": "SESlI-Bauru x ALAhly",
+          "canais": "SPORTV2, GE TV",
+          "icone": "0313feaebfbefffbffffaefffeadd",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "18:30",
+          "competicao": "Superliga Vôlei Fem",
+          "evento": "Mackenzie x Pinheiros",
+          "canais": "YOUTUBE GETV",
+          "icone": "0313fffbdffffeffcceffcdfffeba",
           "fonte": "esportesnatv"
         },
         {
           "hora": "18:30",
           "competicao": "Superliga Vôlei Masc",
-          "evento": "Sada-Cruzeiro x Praia Clube",
-          "canais": "SPORTV2",
-          "icone": "0313fecebfefeffaddffdcfffebac",
+          "evento": "Suzano x Montes Claros",
+          "canais": "SPORTV",
+          "icone": "0313ffebdffdfeffddfffcefffeab",
           "fonte": "esportesnatv",
           "dura": 120
         },
         {
-          "hora": "19:30",
-          "competicao": "NBB",
-          "evento": "Cruzeiro x São José-SP",
-          "canais": "YOUTUBE NBB",
-          "icone": "0113fffffffffffffffffffffffff",
+          "hora": "18:30",
+          "competicao": "Superliga Vôlei Masc",
+          "evento": "Guarulhos x Norde",
+          "canais": "YOUTUBE GETV",
+          "icone": "0313ffdbdffcfeffdceffcdfffe9b",
           "fonte": "esportesnatv"
         },
         {
           "hora": "20:00",
-          "competicao": "Legends Futsal",
-          "evento": "Brasil x Polônia",
-          "canais": "ASPUÚRIO, VFURIV, YOUTUBE GETV",
-          "icone": "0e031403016460025530400100001",
+          "competicao": "Catarinense Futsal",
+          "evento": "Final - Joinville x São Lourenço",
+          "canais": "YOUTUBE NSC Esporte",
+          "icone": "0d130103504006710081200b02120",
           "fonte": "esportesnatv"
         },
         {
-          "hora": "21:00",
-          "competicao": "NBA",
-          "evento": "Indiana Pacers x Miami Heat",
-          "canais": "ESPN4",
+          "hora": "20:00",
+          "competicao": "NBB",
+          "evento": "Osasco x União Corinthians-RS",
+          "canais": "ESPN2",
           "icone": "0113fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 150
-        },
-        {
-          "hora": "21:00",
-          "competicao": "Superliga Vôlei Masc",
-          "evento": "Minas x Vôlei Renata",
-          "canais": "SPORTV2",
-          "icone": "0313fecebfefeffbeeffdcfffebac",
           "fonte": "esportesnatv",
           "dura": 120
         },
         {
-          "hora": "22:00",
-          "competicao": "NBA",
-          "evento": "T. Raptors x Ch. Hornets, Chic. Bulls x B. Nets, NO Pelicans x GS Warriors",
-          "canais": "YOUTUBE NBA Brasil",
+          "hora": "20:30",
+          "competicao": "Mundial Clubes Vôlei F",
+          "evento": "Osasco x Alianza Lima",
+          "canais": "SPORTV2, GE TV",
+          "icone": "0313feaebfbefff9ffffaefffeafd",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "20:30",
+          "competicao": "NCAA Basquete",
+          "evento": "Houston x Alabama",
+          "canais": "ESPN3",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "21:00",
+          "competicao": "Copinha Feminina",
+          "evento": "SF - Ferroviária F x Flamengo s20 F",
+          "canais": "TV BRASIL, CAZÉTV",
+          "icone": "0613ffffafff86fffabfff97ffffc",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "21:00",
+          "competicao": "NBA (Cup)",
+          "evento": "SF - Atlanta Hawks x Boston Celtics",
+          "canais": "PRIME VIDEO",
           "icone": "0113fffffffffffffffffffffffff",
           "fonte": "esportesnatv"
         },
         {
-          "hora": "22:15",
-          "competicao": "NFL",
-          "evento": "Seatt. Seahawks x Dallas Cowboys",
-          "canais": "ESPN2",
-          "icone": "01020002040001400104003040000",
+          "hora": "21:00",
+          "competicao": "Superliga Vôlei Fem",
+          "evento": "Minas x SESC-Flamengo",
+          "canais": "SPORTV",
+          "icone": "0313ffebeffefeffccdffcefffeb9",
           "fonte": "esportesnatv",
-          "dura": 180
+          "dura": 120
+        },
+        {
+          "hora": "23:00",
+          "competicao": "NCAA Basquete",
+          "evento": "Duke x Georgia",
+          "canais": "ESPN3",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "23:30",
+          "competicao": "NBA (Cup)",
+          "evento": "SF -Memph. Grizzlies xS Ant. Spurs",
+          "canais": "PRIME VIDEO",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
         }
       ]
     }
