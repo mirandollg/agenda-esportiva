@@ -1,29 +1,30 @@
-0313feaebfbefffaffffaefffeafd  Mundial Clubes Vôlei F
-0613ffe9efe5c2facd1ff3c3ffddf  AFC Champ. League
-0313feaebfbefffaffffaefffeaed  Mundial Clubes Vôlei F
-0313fdefafaffdfbffffdfffffeeb  Champions Vôlei Masc
-0613fffb8ffa3cffabbffe6bfffda  Champions League
-0613fffcaffd5cffcacffe5afffdd  Champions League
-0e13ffffcfffffffffffffc9fffea  World Surf League
-0313fdefbfdffdfdffffbfffffceb  Champions Vôlei Masc
-0313feaebfbefffbffffaefffeadd  Mundial Clubes Vôlei F
-0613fffcaffc4cff9acffe69fffdc  Champions League
-0613fffcbffd6cffb8bffe5afffed  Champions League
-0613fffb8ffd5dffaacffd6afffdc  Champions League
-0613fffb9ffa4dffaabffe5bfffc9  Champions League
-0613fffcaffd1cffcbcffe69fffdd  Champions League
-0613fffbaffd5dffbabffd5bfffdc  Champions League
-0613fffcaffe5cff9bcffe4afffde  Champions League
-0613fffabffa87ff9b5ff994fffde  Camp. Inglês 22 Div
-0313ffebdffdfeffddfffcefffeab  Superliga Vôlei Masc
-0313ffdbdffcfeffdceffcdfffe9b  Superliga Vôlei Masc
-0313fffbdffffeffcceffcdfffeba  Superliga Vôlei Fem
-0d130103504006710081200b02120  Catarinense Futsal
+01023000060000600416006660000  WTT Finals
+0413ffefffdfeedffeefcdeffffff  Mundial Clubes Vôlei F
+0e120060000502502253400260041  ATP Next Gen Finals
+0613ffffffb9edf87affacfdfffff  Copa Intercontinental
+0613fffbbffc5dffb7cffe4bfffd9  Champions League
+0613fffcaffc3dff8acffe49fffdc  Champions League
+0e13ffffdfffeffffcffffc7fffdb  World Surf League
+0d120033000120110010200321302  ATP Next Gen Finals
+0613fffffffffffffffffffffffff  Liga
+0613fffffffffffffffffffffffff  Serie B Italiana
+0d0200b2000810004000225010616  Amistoso Futsal
+0313fdefafdffdfcffffbfffffeed  Champions Vôlei Masc
+0313feaebfbefff9ffffaefffeaed  Mundial Clubes Vôlei F
+0613fffdaffc3cffb9cffe68fffdc  Champions League
+0613fffccffc5dffdacffe5bfffde  Champions League
+0613fffc8ffd5cffabcffe6afffdc  Champions League
+0613fffc9ffc2cffc9bffd4bfffca  Champions League
+0613fffffffaaefca7dff99ffffff  Champions League
+0613fffacff798ff9b8ff896fffde  Camp. Inglês 22 Div
+0313fffbeffefeffbcdffcefffeba  Superliga Vôlei Fem
+0613fffffffb8dff9a9ffaadfffff  Copinha Feminina
 0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NCAA Basquete
-0313feaebfbefff9ffffaefffeafd  Mundial Clubes Vôlei F
-0313ffebeffefeffccdffcefffeb9  Superliga Vôlei Fem
-0613ffffafff86fffabfff97ffffc  Copinha Feminina
-0113fffffffffffffffffffffffff  NBA (Cup)
-0113fffffffffffffffffffffffff  NCAA Basquete
-0113fffffffffffffffffffffffff  NBA (Cup)
+0113fffffffffffffffffffffffff  NBB
+0613fffc8ffe4bffcabfff7efffdc  Gauchão Feminino
+0613fffccffc6cffa9bffd5afffc9  Paulistão Feminino
+0313feaebfbefff8ffffacfffe8ed  Mundial Clubes Vôlei F
+0313fffbeffefeffccdffcdfffeb9  Superliga Vôlei Fem
+03020002500044000020000040010  NHL
+0113fffefffffffffffffffffffff  NCAA Basquete Fem
+0113fffffffffffffffffffffffff  BCLA
