@@ -1,30 +1,17 @@
-01023000060000600416006660000  WTT Finals
-0413ffefffdfeedffeefcdeffffff  Mundial Clubes Vôlei F
-0e120060000502502253400260041  ATP Next Gen Finals
-0613ffffffb9edf87affacfdfffff  Copa Intercontinental
-0613fffbbffc5dffb7cffe4bfffd9  Champions League
-0613fffcaffc3dff8acffe49fffdc  Champions League
-0e13ffffdfffeffffcffffc7fffdb  World Surf League
-0d120033000120110010200321302  ATP Next Gen Finals
-0613fffffffffffffffffffffffff  Liga
-0613fffffffffffffffffffffffff  Serie B Italiana
-0d0200b2000810004000225010616  Amistoso Futsal
-0313fdefafdffdfcffffbfffffeed  Champions Vôlei Masc
-0313feaebfbefff9ffffaefffeaed  Mundial Clubes Vôlei F
-0613fffdaffc3cffb9cffe68fffdc  Champions League
-0613fffccffc5dffdacffe5bfffde  Champions League
-0613fffc8ffd5cffabcffe6afffdc  Champions League
-0613fffc9ffc2cffc9bffd4bfffca  Champions League
-0613fffffffaaefca7dff99ffffff  Champions League
-0613fffacff798ff9b8ff896fffde  Camp. Inglês 22 Div
-0313fffbeffefeffbcdffcefffeba  Superliga Vôlei Fem
-0613fffffffb8dff9a9ffaadfffff  Copinha Feminina
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0613fffc8ffe4bffcabfff7efffdc  Gauchão Feminino
-0613fffccffc6cffa9bffd5afffc9  Paulistão Feminino
-0313feaebfbefff8ffffacfffe8ed  Mundial Clubes Vôlei F
-0313fffbeffefeffccdffcdfffeb9  Superliga Vôlei Fem
-03020002500044000020000040010  NHL
-0113fffefffffffffffffffffffff  NCAA Basquete Fem
-0113fffffffffffffffffffffffff  BCLA
+09020040000000600004006160036  WTT Finals
+0613fffffffffffffffffffffffff  Mundial sub-17
+0313feaebfbefffaffffaefffeafd  Mundial Clubes Vôlei F
+0d120000800004005051048040824  ATP Next Gen Finals
+0613fffffffffffffffffffffffff  Mundial sub-17
+0313feaebfbefffaffffdcfffe8fd  Mundial Clubes Vôlei F
+0613fffffffffffffffffffffffff  Camp. Saudita
+0613fffffffffffffffffffffffff  Europa League
+0613fffffffffffffffffffffffff  Europa League
+0613fffffffffafffcbffffafffff  Europa League
+0613ffddffa68cfaa98fc8a9ffccf  Conferenece League
+0e13ffffdffffffffeffffd7fffed  World Surf League
+0e021002440029100161005200031  ATP Next Gen Finals
+0113fffffffffffffffffffffffff  Euroliga
+0613ffffffffffffffcffffffffff  Europa League
+0613ffffffffffffffcffffffffff  Europa League
+0613ffffffffeafffc9fffdafffff  Europa League
