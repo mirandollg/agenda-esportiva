@@ -1,17 +1,24 @@
-09020040000000600004006160036  WTT Finals
-0613fffffffffffffffffffffffff  Mundial sub-17
-0313feaebfbefffaffffaefffeafd  Mundial Clubes Vôlei F
-0d120000800004005051048040824  ATP Next Gen Finals
-0613fffffffffffffffffffffffff  Mundial sub-17
-0313feaebfbefffaffffdcfffe8fd  Mundial Clubes Vôlei F
-0613fffffffffffffffffffffffff  Camp. Saudita
-0613fffffffffffffffffffffffff  Europa League
-0613fffffffffffffffffffffffff  Europa League
-0613fffffffffafffcbffffafffff  Europa League
-0613ffddffa68cfaa98fc8a9ffccf  Conferenece League
-0e13ffffdffffffffeffffd7fffed  World Surf League
-0e021002440029100161005200031  ATP Next Gen Finals
+0e020006110020100402001610000  WTT Finals
+0e120040000903172073211420020  Dad ATP Next Gen Finals
+0613ffffffffe8fffcbffffafffff  Camp. Saudita
+0613fffb9fffbaffffeffbddffdbc  Copa do Mundo Feminina da FIFA 2027
+0613ffffffffe9fffcbffffafffff  Camp. Saudita
+0613fffd9ffe3cffc78fff8dfffeb  Bundesliga 22 Div
+0613fffdaffe2dffc9dfff5dfffed  Bundesliga 22 Div
+0313ffebdffbefffbffffbeffffba  Superlisa Vôlei Masc
+0d13fffdfffffcffff7fffb4fffdd  World Surf League
+0e034045300622003010624103202  ATP Next Gen Finals
 0113fffffffffffffffffffffffff  Euroliga
-0613ffffffffffffffcffffffffff  Europa League
-0613ffffffffffffffcffffffffff  Europa League
-0613ffffffffeafffc9fffdafffff  Europa League
+0613fffffffffffffffffffffffff  Bundesliga
+0613fffffffffeffff9ffffffffff  Serie A Italiana
+0613ffffafffb3fffcafffd6ffffe  Ligue 1 Francesa
+0613fffffffffffffffffffffffff  Liga
+0613ffbaffc3c8fd8b6fc499ffcbf  Camp. Inglês 22 Div
+0413ffebdffbefffaffffbdffffba  Superlisa Vôlei Masc
+0613fffc9ffd4cffc9cffd4afffda  Supercopa sub-20
+0613fffffffffffffffffffffffff  NCAA Futebol
+0113fffffffffffffffffffffffff  NBB
+0313ffebdffbefffbffffceffffba  Superlisa Vôlei Masc
+0313ffebdffbefffaffffbdffffbb  Superlisa Vôlei Masc
+0113fffffffffffffffffffffffff  NBA Cup - Final
+0613fffffffffffffffffffffffff  NCAA Futebol

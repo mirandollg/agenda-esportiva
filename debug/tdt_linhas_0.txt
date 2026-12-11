@@ -1,25 +1,16 @@
-https://cdn1.telesco.pe/file/l8k2GJUBfhemTBjkykKBS5usvWnPtkAvwjKdrgBsnXodTXaM-clQuhT2q3KPsFcnCmXZxo4T2kdtJw0r6-aFH7SGRn990QnhmOemsPYqF2_zjzbLzmTlMZEPqmDIo2LSUGeY6UGYSpQhOfVerSkBycxCCcVNIResctG31BLqkUWvP5pojKINSucBIdYaQzS_n7FuZENYIrotxAl8cqeiUiIP1M54XPZbdzsqCd00Fbk7xAKkszufbVtXJdLPB_pdSssp70ZB0J6gSVnx0p0cnNIhxtyP5fYNNOFrvuYz7QraE1BokEGnbrLss112v5JfLlHIxYaj2Wb4OIxd8NIlsg.jpg
-data: 2026-12-06
-colunas: [(5, 35), (42, 167), (213, 330), (337, 453), (476, 619)]
+https://cdn1.telesco.pe/file/qBS6Y2a9REt-K9eaeIeb0Ubd33CnjiJs4hpROwWL-AaIPKJfMoI7cNCy0KM8wyqc3mQX7w-bfQ16DMO7D_v_ED3vdIh1COhd6c2DFY0zqDLWZUZQ9xnPZK5AF2RUtIO8BtTjxF4efvdkDdnhZvMPANhIJelnaOlw9iArVQqE0cYTe8SmX-D0IvUj5_Ol5aK4JpzdMliAMvzOvduBCYLorefnlLVbe-TJv-9r-lak6uqfyUHBmY2zBpp8xwvYXICfmENEcbzYqVJMncPHZprdcH9_sZ96mResBdG7ees7jzOa7XPX3dxTAJOkDz94DkCL45L64_ef7J0-UWhMzeypaw.jpg
+data: 2026-12-11
+colunas: [(5, 35), (43, 202), (213, 330), (337, 449), (476, 594)]
 
 y=118-129 | O) || CATEGORIA || ETAPA / PROGRAMA || SESSÃO || TRANSMISSÃO
-y=136-150 | 06:15 || FÓRMULA 2 || Abu Dhabi || Corrida Principal || SPORTV3 | GLOBOPLAY PR
-y=156-169 | 09:20 ||  || Chapecó/SC || Corrida (Elite/Master) || YOUTUBE
-y=175-187 | 09:30 || YAMAHA R-SERIES || Goiânia/GO || Corrida 2 (R3 TALENT) || YOUTUBE | BANDSPORTS
-y=191-204 | 10:00 || FÓRMULA 1 || GP de Abu Dhabi || Corrida || GLOBO | SPORTV3 | CLOBCPLAY PR
-y=212-223 | 10:00 || TCR SOUTH AMERICA || El Pinar (URU) || Corrida 1 || YOUTUBE
-y=230-242 | 10:15 || YAMAHA R-SERIES || Goiânia/GO || Corrida 2 (R3 CUP) || YOUTUBE | BANDSPORTS
-y=249-261 | 11:00 || MBR || Chapecó/SC || Corrida (Super) || YOUTUBE
-y=267-279 | 11:05 || MOTO1000GP || Goiânia/GO || Corrida (660 CUP) || YOUTUBE
-y=286-296 | 11:50 || MOTOS LATIN CUP || Goiânia/GO || Corrida 2 || YOUTUBE
-y=302-316 | 12:00 || FÓRMULA TRUCK || Santa Cruz do Sul || Corrida (FT) || YOUTUBE
-y=323-334 | 13:00 || TCR SOUTH AMERICA || El Pinar (URU) || Corrida 2 || YOUTUBE
-y=339-353 | 13:20 || FÓRMULA TRUCK || Santa Cruz do Sul || Corrida (GT) || YOUTUBE
-y=359-371 | 13:20 || MOTO1000GP || Goiânia/GO || Corrida (GP600) || YOUTUBE
-y=378-390 | 14:10 || MOTO 1000GP || Goiânia/GO || Corrida Principal (GP1000) || YOUTUBE | BANDSPORTS
-y=394-406 | 14:55 || FÓRMULA FUSCA || Santa Cruz do Sul || Corrida 2 || YOUTUBE
-y=415-427 | 15:00 || TCR SOUTH AMERICA || El Pinar (URU) || Corrida 1 (VT) || BANDSPORTS
-y=434-445 | 15:05 || MOTO 1000GP || Goiânia/GO || Corrida (GP LIGHT) || YOUTUBE
-y=450-464 | 16:00 || FÓRMULA TRUCK || Santa Cruz do Sul || Corrida (Speediviax) || YOUTUBE
-y=468-482 | 20:30 || FÓRMULA TRUCK || Santa Cruz do Sul || Corridas (VT) || BANDSPORTS
-y=489-501 | 21:30 || TCR SOUTH AMERICA || El Pinar (URU) || Corrida 2 (VT) || BANDSPORTS
+y=136-148 | 08:30 || F4 ARÁBIA SAUDITA || Losail || Treinos Livres 2 (Etapa 5) || YOUTUBE
+y=156-169 | 09:00 || COPA SP LIGHT DE KART || Interlagos || Classificação || YOUTUBE
+y=175-187 | 10:35 || STOCK CAR || Interlagos || Treino livre 1 || LIVE TIMING
+y=193-206 | 11:00 || COPA SP LIGHT DE KART || Interlagos || Provas (Sexta-Feira) || YOUTUBE
+y=210-222 | 11:00 || F4 ARÁBIA SAUDITA || Losail || Classificação 2 (Etapa 5) || YOUTUBE
+y=228-242 | 14:00 || F4 ARÁBIA SAUDITA || Losail || Corrida 2 (Etapa 5) || YOUTUBE
+y=249-261 | 14:15 || STOCK CAR || Interlagos || Treino livre 2 || LIVE TIMING
+y=266-280 | 22:00 || FORMULA TROPHY MALASIA || Sepang || Classificação || YOUTUBE
+y=283-298 | 22:00 || FÓRMULA 200 || Goiânia/GO || Classificação 1 || YOUTUBE
+y=304-317 | 22:45 || SEPANG 12H || Sepang || Treinos Livres || YOUTUBE
+y=320-334 | 23:00 || FÓRMULA 200 || Goiânia/GO || Corrida 1 || YOUTUBE
