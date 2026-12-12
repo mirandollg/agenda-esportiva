@@ -1,24 +1,18 @@
-0e020006110020100402001610000  WTT Finals
-0e120040000903172073211420020  Dad ATP Next Gen Finals
-0613ffffffffe8fffcbffffafffff  Camp. Saudita
-0613fffb9fffbaffffeffbddffdbc  Copa do Mundo Feminina da FIFA 2027
-0613ffffffffe9fffcbffffafffff  Camp. Saudita
-0613fffd9ffe3cffc78fff8dfffeb  Bundesliga 22 Div
-0613fffdaffe2dffc9dfff5dfffed  Bundesliga 22 Div
-0313ffebdffbefffbffffbeffffba  Superlisa Vôlei Masc
-0d13fffdfffffcffff7fffb4fffdd  World Surf League
-0e034045300622003010624103202  ATP Next Gen Finals
-0113fffffffffffffffffffffffff  Euroliga
-0613fffffffffffffffffffffffff  Bundesliga
-0613fffffffffeffff9ffffffffff  Serie A Italiana
-0613ffffafffb3fffcafffd6ffffe  Ligue 1 Francesa
+0302a0005a0005a0005a0005a000a  Triatlo
+02030000030000200023000110001  EsquiAlpino
+02020100040000400096002311021  WTT Finals
+0d03050612a1231904a4651805040  Espanholde Futsal
+0613ffffafffa1fffc9fffd6ffffe  Bundesliga 22 Div
+0613fff9aff787ff8b7ff994fffad  Camp. Inglês 22 Div
+0613fffffffffffffffffffffffff  Camp. Saudita
+0613fffeafff6dffdaefff6cfffec  Camp. Inglês Fem
 0613fffffffffffffffffffffffff  Liga
-0613ffbaffc3c8fd8b6fc499ffcbf  Camp. Inglês 22 Div
-0413ffebdffbefffaffffbdffffba  Superlisa Vôlei Masc
-0613fffc9ffd4cffc9cffd4afffda  Supercopa sub-20
-0613fffffffffffffffffffffffff  NCAA Futebol
-0113fffffffffffffffffffffffff  NBB
-0313ffebdffbefffbffffceffffba  Superlisa Vôlei Masc
-0313ffebdffbefffaffffbdffffbb  Superlisa Vôlei Masc
-0113fffffffffffffffffffffffff  NBA Cup - Final
-0613fffffffffffffffffffffffff  NCAA Futebol
+0e020100004201034024132120011  UTS Gotemburgo
+16021004010140000000000300006  Skate Street
+0613fffbaffd5cffbacffe6afffdb  Paulistão Feminino
+0613fffffffffffffffffffffffff  Serie A Italiana
+0613fffffffffffffffffffffffff  Bundesliga
+0613fffffffffffffffffffffffff  Bundesliga
+0613fffffffffffffffffffffffff  Bundesliga
+0613fffffffff8ffff8ffff9fffff  Premier League
+0613fffffffffeffff9ffffffffff  Premier League
