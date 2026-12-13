@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-12T11:14:35-03:00",
+  "gerado_em": "2026-12-12T21:54:34-03:00",
   "primeiro_dia": "2026-12-12",
   "fontes": [
     "Esportes na TV",
@@ -110,8 +110,7 @@
           "evento": "Stoke x West Bromwich",
           "canais": "ESPN",
           "icone": "0613fff9aff787ff8b7ff994fffad",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:30",
@@ -151,8 +150,7 @@
           "evento": "Griekspoor x Humbert, 11h Nakashima x Rublev, 12h Auger-Aliassime x Borg 13h Rune x Blockx",
           "canais": "SPORTV3, GE TV",
           "icone": "0e020100004201034024132120011",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -160,8 +158,7 @@
           "evento": "SF - Ferroviária F x Red Bull F (1x0)",
           "canais": "SPORTV, CAZÉTV",
           "icone": "0613fffbaffd5cffbacffe6afffdb",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -169,8 +166,7 @@
           "evento": "Cagliari x Venezia",
           "canais": "ESPN2",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -178,8 +174,7 @@
           "evento": "SLS - São Paulo - eliminatórias",
           "canais": "SPORTV2",
           "icone": "16021004010140000000000300006",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:30",
@@ -211,8 +206,7 @@
           "evento": "Liverpool x Leeds",
           "canais": "ESPN",
           "icone": "0613fffffffff8ffff8ffff9fffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "12:00",
@@ -220,8 +214,7 @@
           "evento": "Fulham x Brentford",
           "canais": "ESPN4",
           "icone": "0613fffffffffeffff9ffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 115
+          "fonte": "esportesnatv"
         },
         {
           "hora": "12:00",
@@ -246,8 +239,7 @@
           "canais": "BANDSPORTS, YOUTUBE Stock Car, YOUTUBE, BAND",
           "etapa": "Interlagos",
           "sessao": "Corrida Sprint",
-          "fonte": "tomadadetempo",
-          "dura": 35
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "13:00",
@@ -255,8 +247,7 @@
           "evento": "Eyupspor x Galatasaray",
           "canais": "ESPN3",
           "icone": "0613fffcaffd5cffb8bffe4afffcd",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:15",
@@ -280,8 +271,7 @@
           "evento": "SF - Palmeiras x Mamelodi",
           "canais": "GLOBO, SPORTV, GE TV, CAZÉTV",
           "icone": "0613ffffffaafdfa7adfbcedfffff",
-          "fonte": "esportesnatv",
-          "dura": 10
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -289,8 +279,7 @@
           "evento": "Glory Collision 10",
           "canais": "COMBATE",
           "icone": "0013fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 235
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -298,8 +287,7 @@
           "evento": "SC State x Prairie View A&M",
           "canais": "ESPN2",
           "icone": "03020015010040500012000152000",
-          "fonte": "esportesnatv",
-          "dura": 180
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -307,8 +295,7 @@
           "evento": "Lecce x Sassuolo",
           "canais": "ESPN4",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:08",
@@ -317,8 +304,7 @@
           "canais": "YOUTUBE, BANDSPORTS",
           "etapa": "Interlagos",
           "sessao": "Corrida 1",
-          "fonte": "tomadadetempo",
-          "dura": 37
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "14:30",
@@ -334,8 +320,7 @@
           "evento": "Al Nassr x AlShabab",
           "canais": "BAND, SPORTV, YOUTUBE Canal GOAT",
           "icone": "0613fffffffffafffcbffff9fffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:30",
@@ -351,8 +336,7 @@
           "evento": "Manchester City x Chelsea",
           "canais": "ESPN",
           "icone": "0613fffffffff8fffd9ffff6fffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -360,8 +344,7 @@
           "evento": "Semifinais",
           "canais": "ESPN3",
           "icone": "0e120300000300424384200241020",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:08",
@@ -370,8 +353,7 @@
           "canais": "YOUTUBE, BANDSPORTS",
           "etapa": "Interlagos",
           "sessao": "Corrida (Endurance)",
-          "fonte": "tomadadetempo",
-          "dura": 112
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "16:00",
@@ -379,8 +361,7 @@
           "evento": "SF - Eczacibasi x SESI-Bauru",
           "canais": "SPORTV2, GE TV",
           "icone": "0313feaebfbefffbffffacfffe8fd",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:00",
@@ -412,8 +393,7 @@
           "evento": "Cruzeiro Mast. x Flamengo Master",
           "canais": "BANDSPORTS, YOUTUBE",
           "icone": "0613ffffbfffb2fffb8fffd4ffffb",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:00",
@@ -421,8 +401,7 @@
           "evento": "Final - Fluminense F x Ferroviária F",
           "canais": "TV BRASIL, REC.NEWS, YOUTUBE CazéTV",
           "icone": "0613fffffffcaeffabaffbaefffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:00",
@@ -446,8 +425,7 @@
           "evento": "Gil Vicente x Sporting",
           "canais": "ESPN4",
           "icone": "0613ffffefffe4fffdaffff5ffffd",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "18:30",
@@ -463,8 +441,7 @@
           "evento": "Guarulhos x São José-SP",
           "canais": "SPORTV",
           "icone": "0313ffdbdffefeffedfffcdfffe8b",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "19:00",
@@ -472,8 +449,7 @@
           "evento": "Final -Rosario Central x River Plate",
           "canais": "ESPN",
           "icone": "0613ffffeffffaffff9ffff7fffff",
-          "fonte": "esportesnatv",
-          "dura": 30
+          "fonte": "esportesnatv"
         },
         {
           "hora": "19:00",
@@ -481,8 +457,7 @@
           "evento": "Memph. Grizzlies x Milw. Bucks",
           "canais": "ESPN2",
           "icone": "0113fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 150
+          "fonte": "esportesnatv"
         },
         {
           "hora": "19:00",
@@ -498,8 +473,7 @@
           "evento": "Final - Atlético-Pl x Traipu-AL (3x4)",
           "canais": "BANDSPORTS, CBFS TV",
           "icone": "0d030c05557409272554c57800039",
-          "fonte": "esportesnatv",
-          "dura": 105
+          "fonte": "esportesnatv"
         },
         {
           "hora": "20:00",
