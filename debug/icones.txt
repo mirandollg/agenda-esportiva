@@ -1,18 +1,29 @@
-0302a0005a0005a0005a0005a000a  Triatlo
-02030000030000200023000110001  EsquiAlpino
-02020100040000400096002311021  WTT Finals
-0d03050612a1231904a4651805040  Espanholde Futsal
-0613ffffafffa1fffc9fffd6ffffe  Bundesliga 22 Div
-0613fff9aff787ff8b7ff994fffad  Camp. Inglês 22 Div
-0613fffffffffffffffffffffffff  Camp. Saudita
-0613fffeafff6dffdaefff6cfffec  Camp. Inglês Fem
-0613fffffffffffffffffffffffff  Liga
-0e020100004201034024132120011  UTS Gotemburgo
-16021004010140000000000300006  Skate Street
-0613fffbaffd5cffbacffe6afffdb  Paulistão Feminino
+02021000000000600214006910020  WTT Finals
+02020000030000100023000110001  EsquiAlpino
+10023000330006300063000300003  Fórmula 4 Brasil
 0613fffffffffffffffffffffffff  Serie A Italiana
-0613fffffffffffffffffffffffff  Bundesliga
-0613fffffffffffffffffffffffff  Bundesliga
-0613fffffffffffffffffffffffff  Bundesliga
-0613fffffffff8ffff8ffff9fffff  Premier League
+0613fffe8fff59ffcacfff6afffed  Camp. Inglês Fem
+0323ffefffdfbfefffefefeefeeff  Circ. Mundial Vôlei Praia
+0e120051000890021b06006150010  UTS Gotemburgo
+0613ffffbfffc2fffc9fffd5ffffc  Bundesliga 22 Div
+0613fffffffffffffffffffffffff  Liga
+0613fffd9ffe3cffc8dfff5cfffea  Gauchão Feminino
+02020200030010500094004230001  wITT Finals
+0613fffffffff8ffffbffff8fffff  Camp. Holandês
+0613ffffffffcafffabfffbbfffff  Premier League
 0613fffffffffeffff9ffffffffff  Premier League
+0613fffffffffeffff9ffffffffff  Premier League
+0613fffffffffffffffffffffffff  Serie A Italiana
+0613ffffeffff8fffd8ffff5fffff  Ligue 1 Francesa
+0113fffffffffffffffffffffffff  NBB
+0113fffffffffffffffffffffffff  NBB
+11020102000500001000000020002  Skate Street
+0613fffffffffffffffffffffffff  Bundesliga
+0613fff9bff587ff9c7ff7b4fffbf  Copa Liga Escocesa
+0613fffa8ff85bff9caffc77fffdd  Campeonato Grego
+0613fffffffffffffffffffffffff  Liga
+02021000300003000020010410201  cus Stock Car
+0e030204500013110300065301743  ATP Next GenFinals
+0613fffbbffd6dffaacffe4afffdc  Campeonato Turco
+0613fffffffffffffffffffffffff  Mundial sub-17
+0613fffffffff6fffeaffff5ffffe  Ligue 1 Francesa
