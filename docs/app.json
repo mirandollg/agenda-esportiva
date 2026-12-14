@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-13T09:35:30-03:00",
+  "gerado_em": "2026-12-13T21:34:15-03:00",
   "primeiro_dia": "2026-12-13",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 68,
+  "total": 81,
   "dias": [
     {
       "data": "2026-12-13",
@@ -58,8 +58,7 @@
           "evento": "Lazio x Roma",
           "canais": "ESPN",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:00",
@@ -75,8 +74,7 @@
           "evento": "Etapa de Itapema - semifinais",
           "canais": "SPORTV2",
           "icone": "0323ffefffdfbfefffefefeefeeff",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:30",
@@ -92,8 +90,7 @@
           "evento": "Semifinais e Final",
           "canais": "SPORTV3, GE TV",
           "icone": "0e120051000890021b06006150010",
-          "fonte": "esportesnatv",
-          "dura": 25
+          "fonte": "esportesnatv"
         },
         {
           "hora": "10:00",
@@ -125,8 +122,7 @@
           "evento": "Groningen x Feyenoord",
           "canais": "ESPN2",
           "icone": "0613fffffffff8ffffbffff8fffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -166,8 +162,7 @@
           "evento": "Brighton x Everton",
           "canais": "ESPN",
           "icone": "0613fffffffffeffff9ffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -175,8 +170,7 @@
           "evento": "Sunderland x Nott. Forest",
           "canais": "ESPN4",
           "icone": "0613fffffffffeffff9ffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 115
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -201,8 +195,7 @@
           "evento": "SLS Super Crown São Paulo final fem. (Rayssa Leal)",
           "canais": "GLOBO, SPORTV, YOUTUBE GETV",
           "icone": "11020102000500001000000020002",
-          "fonte": "esportesnatv",
-          "dura": 75
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:30",
@@ -243,8 +236,7 @@
           "canais": "BANDSPORTS, YOUTUBE Stock Car, YOUTUBE, BAND",
           "etapa": "Interlagos",
           "sessao": "Corrida Principal",
-          "fonte": "tomadadetempo",
-          "dura": 75
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "13:00",
@@ -252,8 +244,7 @@
           "evento": "Final - Landaluce x Blanch",
           "canais": "ESPN3",
           "icone": "0e030204500013110300065301743",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:00",
@@ -261,8 +252,7 @@
           "evento": "Fenerbahçe x Trabzonspor",
           "canais": "ESPN4",
           "icone": "0613fffbbffd6dffaacffe4afffdc",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:00",
@@ -270,8 +260,7 @@
           "evento": "Final - Espanha s17 x Itália s17",
           "canais": "SPORTV, CAZÉTV",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:15",
@@ -295,8 +284,7 @@
           "evento": "Coventry x Aston Villa",
           "canais": "ESPN",
           "icone": "0613fffffffffeffffbffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:58",
@@ -321,8 +309,7 @@
           "evento": "SLS Super Crown - finalmasc",
           "canais": "SPORTV2, GE TV",
           "icone": "01024004030330404000000000001",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:30",
@@ -356,8 +343,7 @@
           "canais": "YOUTUBE, BANDSPORTS",
           "etapa": "Interlagos",
           "sessao": "Corrida 3",
-          "fonte": "tomadadetempo",
-          "dura": 37
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "15:00",
@@ -365,8 +351,7 @@
           "evento": "Etapa de Itapema - 3º lugar",
           "canais": "SPORTV2",
           "icone": "0323ffefffffcfdfffffefdefeeff",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -374,8 +359,7 @@
           "evento": "Canal Redzone",
           "canais": "ESPN4, GLOBOPLAY",
           "icone": "0d020004010052100370002920002",
-          "fonte": "esportesnatv",
-          "dura": 390
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -383,8 +367,7 @@
           "evento": "W. Commanders x Houst. Texans",
           "canais": "ESPN2",
           "icone": "0d02022502017410019000291012a",
-          "fonte": "esportesnatv",
-          "dura": 180
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -392,8 +375,7 @@
           "evento": "Cincinnati Bengals x KC Chiefs",
           "canais": "SPORTV3",
           "icone": "0d021004020054100380000910108",
-          "fonte": "esportesnatv",
-          "dura": 30
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:30",
@@ -409,8 +391,7 @@
           "evento": "Etapa de Interlagos - corrida 3",
           "canais": "BANDSPORTS, YOUTUBE",
           "icone": "09026000660006000060000600006",
-          "fonte": "esportesnatv",
-          "dura": 45
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:43",
@@ -419,8 +400,7 @@
           "canais": "BANDSPORTS, YOUTUBE",
           "etapa": "Interlagos",
           "sessao": "Corrida 3",
-          "fonte": "tomadadetempo",
-          "dura": 32
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "16:00",
@@ -428,8 +408,7 @@
           "evento": "Flamengo x Seleção do Mundo",
           "canais": "BAND, YOUTUBE",
           "icone": "0613ffffbfffa6fffabfffa8ffffd",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:00",
@@ -437,8 +416,7 @@
           "evento": "3º Lugar - SES|I-Bauru x Osasco",
           "canais": "SPORTV2, GE TV",
           "icone": "0313feaebfbefffbffffaefffeafd",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:00",
@@ -446,8 +424,7 @@
           "evento": "SF - Palmeiras F x São Paulo F (0x1)",
           "canais": "RECORD NEWS, SPORTV, CAZÉTV, HBO MAX",
           "icone": "0613fffffffabefc96bffabffffff",
-          "fonte": "esportesnatv",
-          "dura": 140
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:00",
@@ -471,8 +448,7 @@
           "evento": "Napoli x Milan",
           "canais": "ESPN",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:00",
@@ -480,8 +456,7 @@
           "evento": "Etapa de Itapema - finais",
           "canais": "SPORTV2",
           "icone": "0323ffefffefcfffffffdfeffeeff",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:00",
@@ -505,8 +480,7 @@
           "evento": "EUA x Jamaica",
           "canais": "ESPN3",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:30",
@@ -522,8 +496,7 @@
           "evento": "Seattle Seahawks x NY Giants",
           "canais": "SPORTV, GE TV",
           "icone": "0c020005020052100370002920009",
-          "fonte": "esportesnatv",
-          "dura": 35
+          "fonte": "esportesnatv"
         },
         {
           "hora": "18:25",
@@ -531,8 +504,7 @@
           "evento": "San Francisco 49ers x LA Rams",
           "canais": "ESPN2",
           "icone": "0d020025020164100290000810006",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "19:00",
@@ -599,6 +571,117 @@
           "etapa": "Losail",
           "sessao": "Corrida 2 (Etapa 6)",
           "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "14:30",
+          "competicao": "Serie A Italiana",
+          "evento": "Atalanta x Genoa",
+          "canais": "SportyNet, YOUTUBE",
+          "icone": "0613fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "15:00",
+          "competicao": "World Surf League",
+          "evento": "Etapa de Pipeline",
+          "canais": "SPORTV3, YOUTUBE",
+          "icone": "0e13ffffafffffffffffffc5fffed",
+          "fonte": "esportesnatv",
+          "dura": 55
+        },
+        {
+          "hora": "16:45",
+          "competicao": "Serie A Italiana",
+          "evento": "Juventus x Monza",
+          "canais": "CAZÉTV, DISNEY+",
+          "icone": "0613fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "17:00",
+          "competicao": "Liga",
+          "evento": "Espanyolx Celta",
+          "canais": "YOUTUBE CazéTV",
+          "icone": "0613fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "17:00",
+          "competicao": "Premier League",
+          "evento": "Hull City x Tottenham",
+          "canais": "ESPN",
+          "icone": "0613fffffffffdffff9ffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "17:15",
+          "competicao": "Camp. Português",
+          "evento": "Benfica x Braga",
+          "canais": "ESPN4",
+          "icone": "0613ffffdfffe4fffdbffff5ffffe",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "18:30",
+          "competicao": "Superliga Vôlei Fem",
+          "evento": "Fluminense x Brasília",
+          "canais": "YOUTUBE GETV",
+          "icone": "0413fffbeffefeffbcdffcefffeb9",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "19:30",
+          "competicao": "NBB",
+          "evento": "Caxias do Sul x União Corinthians",
+          "canais": "YOUTUBE NBB",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "21:00",
+          "competicao": "NBA",
+          "evento": "Orlando Magic x Philad. 76ers",
+          "canais": "ESPN4",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 150
+        },
+        {
+          "hora": "21:00",
+          "competicao": "NCAA Futebol",
+          "evento": "Final - Marshall x Oregon State",
+          "canais": "ESPN3",
+          "icone": "0613fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "21:00",
+          "competicao": "Superliga Vôlei Fem",
+          "evento": "SESC-Flamengo x Praia Clube",
+          "canais": "SPORTV2",
+          "icone": "0413ffebeffefeffbdeffcefffeba",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "21:30",
+          "competicao": "NBA",
+          "evento": "CrunchTime - Simulcast",
+          "canais": "YOUTUBE NBA Brasil",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "22:15",
+          "competicao": "NFL",
+          "evento": "Jacks. Jaguars x Pittsb. Steelers",
+          "canais": "ESPN2",
+          "icone": "0b021202000171001670014500023",
+          "fonte": "esportesnatv",
+          "dura": 180
         }
       ]
     }
