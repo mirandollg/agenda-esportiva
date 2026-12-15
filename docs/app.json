@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-15T03:10:43-03:00",
+  "gerado_em": "2026-12-15T16:02:01-03:00",
   "primeiro_dia": "2026-12-15",
   "fontes": [
     "Esportes na TV",
@@ -32,8 +32,7 @@
           "evento": "Vôlei Renata x Ziraat Bankasi-TUR",
           "canais": "SPORTV2",
           "icone": "0413ffdefffbffffefeffbfffffae",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:00",
@@ -75,8 +74,7 @@
           "evento": "Etapa de Pipeline",
           "canais": "SPORTV3, YOUTUBE",
           "icone": "0d13ffffcfffffffffffffb9fffea",
-          "fonte": "esportesnatv",
-          "dura": 55
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:30",
