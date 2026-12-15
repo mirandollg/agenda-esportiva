@@ -1,13 +1,21 @@
-0613fffffffffffffffffffffffff  Serie A Italiana
-0e13ffffafffffffffffffc5fffed  World Surf League
-0613fffffffffffffffffffffffff  Serie A Italiana
-0613fffffffffdffff9ffffffffff  Premier League
-0613fffffffffffffffffffffffff  Liga
-0613ffffdfffe4fffdbffff5ffffe  Camp. Português
-0413fffbeffefeffbcdffcefffeb9  Superliga Vôlei Fem
+0613fffffffffffffffffffffffff  Camp. Saudita
+0413ffdefffbffffefeffbfffffae  Mundial Clubes Vôlei M
+0313ffaebfdcfffdffffecffffbab  Champions Vôlei Fem
+0613fffffffffffffffffffffffff  Camp. Saudita
+0613fffffffffffffffffffffffff  Copa do Rei
+0d030015605511085482a47600054  Espanholde Futsal
+0d13ffffcfffffffffffffb9fffea  World Surf League
+0413ffeefffeffffeffffdffffece  Mundial Clubes Vôlei M
+0113fffffffffffffffffffffffff  Euroliga
+0613fffffffffffffffffffffffff  Copa do Rei
+0613ffe9efe1b4fbbd1ff5b2fffbf  Copa da Liga Inglesa
+0613fffffffffffffffffffffffff  Copa Itália
+0313fffbeffefeffcddffcdfffeb9  Superliga Vôlei Fem
+0d020005000161600203013141700  NCAA Fut. Americano
+0613ffffafff69fffabfff7affffa  Supercopa sub-17
 0113fffffffffffffffffffffffff  NBB
-0413ffebeffefeffbdeffcefffeba  Superliga Vôlei Fem
-0613fffffffffffffffffffffffff  NCAA Futebol
+0113fffffffffffffffffffffffff  NBB
 0113fffffffffffffffffffffffff  NBA
+0113fffffffffffffffffffffffff  NCAA Basquete
+10020000850004600004001440010  NCAA Fut. Americano
 0113fffffffffffffffffffffffff  NBA
-0b021202000171001670014500023  NFL
