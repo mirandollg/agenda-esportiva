@@ -1,21 +1,24 @@
-0613fffffffffffffffffffffffff  Camp. Saudita
-0413ffdefffbffffefeffbfffffae  Mundial Clubes Vôlei M
-0313ffaebfdcfffdffffecffffbab  Champions Vôlei Fem
-0613fffffffffffffffffffffffff  Camp. Saudita
+0313ffdefffdffffeffffdffffece  Mundial Clubes Vôlei M
+0313ffdefffbffffefeffdfffffcf  Mundial Clubes Vôlei M
+0613ffffffa9eef789cfbcfdfffff  Copa Intercontinental
+0613fffffffff9fffcaffff9fffff  Camp. Saudita
+0613fffb9ffa5aff9a9ffc68fffbb  Campeonato Grego
+0d13ffffbfffffffffffffd8fffec  World Surf League
+0313ffaebfddfffdffffdcffffbbb  Champions Vôlei Fem
+0d030705507512086585523115135  Espanholde Futsal
+0613fffffffffffffffffffffffff  Copa ltália
+0613ffecefe6b5fcbc3ff2d5ffecf  Copa da Liga Inglesa
 0613fffffffffffffffffffffffff  Copa do Rei
-0d030015605511085482a47600054  Espanholde Futsal
-0d13ffffcfffffffffffffb9fffea  World Surf League
-0413ffeefffeffffeffffdffffece  Mundial Clubes Vôlei M
-0113fffffffffffffffffffffffff  Euroliga
-0613fffffffffffffffffffffffff  Copa do Rei
-0613ffe9efe1b4fbbd1ff5b2fffbf  Copa da Liga Inglesa
-0613fffffffffffffffffffffffff  Copa Itália
-0313fffbeffefeffcddffcdfffeb9  Superliga Vôlei Fem
-0d020005000161600203013141700  NCAA Fut. Americano
-0613ffffafff69fffabfff7affffa  Supercopa sub-17
+0613ffedffd28ffe9a8fc76effdef  Champ. League (Fem.)
+0613ffccffc48cfd8abfb65effcdf  Champ. League (Fem.)
+0613ffedffd39eff9b9fc88effcef  Champ. League (Fem.)
+0613fffffffff9ffffbffffafffff  Taça de Portugal
+0313ffdbdffdfeffdefffcdfffeab  Superliga Vôlei Masc
 0113fffffffffffffffffffffffff  NBB
 0113fffffffffffffffffffffffff  NBB
+0113fffffffffffffffffffffffff  NBB
+0613fffffffabefc96bffaaefffff  Paulistão Feminino
+0313ffebeffefeffcceffddfffdca  Superliga Vôlei Fem
 0113fffffffffffffffffffffffff  NBA
-0113fffffffffffffffffffffffff  NCAA Basquete
-10020000850004600004001440010  NCAA Fut. Americano
+0113fffffffffffffffffffffffff  NBA
 0113fffffffffffffffffffffffff  NBA
