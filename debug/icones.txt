@@ -1,24 +1,25 @@
-0313ffdefffdffffeffffdffffece  Mundial Clubes Vôlei M
-0313ffdefffbffffefeffdfffffcf  Mundial Clubes Vôlei M
-0613ffffffa9eef789cfbcfdfffff  Copa Intercontinental
-0613fffffffff9fffcaffff9fffff  Camp. Saudita
-0613fffb9ffa5aff9a9ffc68fffbb  Campeonato Grego
-0d13ffffbfffffffffffffd8fffec  World Surf League
-0313ffaebfddfffdffffdcffffbbb  Champions Vôlei Fem
-0d030705507512086585523115135  Espanholde Futsal
-0613fffffffffffffffffffffffff  Copa ltália
-0613ffecefe6b5fcbc3ff2d5ffecf  Copa da Liga Inglesa
+0613fffffffffffffffffffffffff  Camp. Saudita
+0613fffffffffffffffffffffffff  Libertadores
+0613fffffffff9fffc9ffffafffff  Camp. Saudita
+0413ffdefffbffffeeeffdffffece  Mundial Clubes Vôlei M
+0d13ffffbfffffffffffffe8fffed  World Surf League
+0313ffdeffffffffeffffdffffece  Mundial Clubes Vôlei M
+0313ffadbfddfffdffffccffffbab  Champions Vôlei Fem
 0613fffffffffffffffffffffffff  Copa do Rei
-0613ffedffd28ffe9a8fc76effdef  Champ. League (Fem.)
-0613ffccffc48cfd8abfb65effcdf  Champ. League (Fem.)
-0613ffedffd39eff9b9fc88effcef  Champ. League (Fem.)
-0613fffffffff9ffffbffffafffff  Taça de Portugal
-0313ffdbdffdfeffdefffcdfffeab  Superliga Vôlei Masc
+0613ffeaefe2c4fabc3ff3c5ffecf  Copa da Liga Inglesa
+0613fffa9ffa4aff988ffb88fffda  Conference League
+0613fffbaffc58ff8abffb69fffdc  Conference League
+0613fffa9ffb6affb9affb57fffdc  Conference League
+0613ffffffe9befca8bfebbefffff  Conference League
+0413ffdbdffefeffeceffddfffeab  Superliga Vôlei Masc
+0313ffebdffefeffedfffddfffe9b  Superliga Vôlei Masc
+0302005000005200083201a360131  Liga Nacional Hand F
 0113fffffffffffffffffffffffff  NBB
 0113fffffffffffffffffffffffff  NBB
 0113fffffffffffffffffffffffff  NBB
-0613fffffffabefc96bffaaefffff  Paulistão Feminino
-0313ffebeffefeffcceffddfffdca  Superliga Vôlei Fem
-0113fffffffffffffffffffffffff  NBA
-0113fffffffffffffffffffffffff  NBA
+0d031128102945018463333300042  Paulista de Futsal
+020200200000090010b0000e22005  Liga Nacional Hand F
+0313ffdbdffefefffceffddfffeab  Superliga Vôlei Masc
+03020000400045000440000140000  NHL
+0c021015020174100290014a20303  NFL
 0113fffffffffffffffffffffffff  NBA
