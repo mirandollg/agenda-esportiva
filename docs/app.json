@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T02:14:51-03:00",
+  "gerado_em": "2026-12-17T12:38:24-03:00",
   "primeiro_dia": "2026-12-17",
   "fontes": [
     "Esportes na TV",
@@ -34,7 +34,7 @@
           "canais": "XSPORTS, BANDSPORTS, YOUTUBE Canal GOAT",
           "icone": "0613fffffffff9fffc9ffffafffff",
           "fonte": "esportesnatv",
-          "dura": 45
+          "dura": 120
         },
         {
           "hora": "13:00",
@@ -159,8 +159,7 @@
           "evento": "Flamengo x Paulistano",
           "canais": "SPORTV3",
           "icone": "0113fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 55
+          "fonte": "esportesnatv"
         },
         {
           "hora": "20:00",
@@ -211,8 +210,7 @@
           "evento": "LA Chargers xS Francisco 49ers",
           "canais": "SPORTV3, GE TV",
           "icone": "0c021015020174100290014a20303",
-          "fonte": "esportesnatv",
-          "dura": 75
+          "fonte": "esportesnatv"
         },
         {
           "hora": "23:00",
