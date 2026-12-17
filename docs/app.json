@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T12:38:24-03:00",
+  "gerado_em": "2026-12-17T17:18:38-03:00",
   "primeiro_dia": "2026-12-17",
   "fontes": [
     "Esportes na TV",
@@ -24,8 +24,7 @@
           "evento": "Sorteio Pré-Libertadores 2027",
           "canais": "ESPN, SPORTV, GE TV",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:00",
@@ -33,8 +32,7 @@
           "evento": "Al Hilalx Abha",
           "canais": "XSPORTS, BANDSPORTS, YOUTUBE Canal GOAT",
           "icone": "0613fffffffff9fffc9ffffafffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:00",
@@ -42,8 +40,7 @@
           "evento": "Al Ahly x Sada-Cruzeiro",
           "canais": "SPORTV2",
           "icone": "0413ffdefffbffffeeeffdffffece",
-          "fonte": "esportesnatv",
-          "dura": 135
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
