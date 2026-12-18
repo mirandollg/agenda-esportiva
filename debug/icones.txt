@@ -1,25 +1,26 @@
+1713fffffffffffffffffffffffff  Judô
+0613ffedffd18ffc8b9fc69effcef  Champ. League (Fem.)
 0613fffffffffffffffffffffffff  Camp. Saudita
-0613fffffffffffffffffffffffff  Libertadores
-0613fffffffff9fffc9ffffafffff  Camp. Saudita
-0413ffdefffbffffeeeffdffffece  Mundial Clubes Vôlei M
-0d13ffffbfffffffffffffe8fffed  World Surf League
-0313ffdeffffffffeffffdffffece  Mundial Clubes Vôlei M
-0313ffadbfddfffdffffccffffbab  Champions Vôlei Fem
-0613fffffffffffffffffffffffff  Copa do Rei
-0613ffeaefe2c4fabc3ff3c5ffecf  Copa da Liga Inglesa
-0613fffa9ffa4aff988ffb88fffda  Conference League
-0613fffbaffc58ff8abffb69fffdc  Conference League
-0613fffa9ffb6affb9affb57fffdc  Conference League
-0613ffffffe9befca8bfebbefffff  Conference League
-0413ffdbdffefeffeceffddfffeab  Superliga Vôlei Masc
-0313ffebdffefeffedfffddfffe9b  Superliga Vôlei Masc
-0302005000005200083201a360131  Liga Nacional Hand F
+01020100400001600055000160000  NcAA
+0613fffc8ffa3cffabbffe6bfffd9  Campeonato Turco
+0613fffffffffffffffffffffffff  Serie A Italiana
+0613ffffafffc4fffd9fffc5ffffb  Bundesliga 22 Div
+0613ffffcfffc5fffc8fffc7ffffd  Bundesliga 22 Div
+09020750021451150a60107640006  NHL na Alemanha
+0d13ffffafffffffffffffc3fffec  World Surf League
+01020204050021400204001031000  NcAA
+0613fffffffffffffffffffffffff  Bundesliga
+0613fffffffffffffffffffffffff  Serie B Italiana
+0613fffffffffffffffffffffffff  Serie A Italiana
+0613fffacff768ffaa7ff995fffce  Camp. Inglês 22 Div
+0d030118428509084183232103250  Espanholde Futsal
 0113fffffffffffffffffffffffff  NBB
 0113fffffffffffffffffffffffff  NBB
 0113fffffffffffffffffffffffff  NBB
-0d031128102945018463333300042  Paulista de Futsal
-020200200000090010b0000e22005  Liga Nacional Hand F
-0313ffdbdffefefffceffddfffeab  Superliga Vôlei Masc
-03020000400045000440000140000  NHL
-0c021015020174100290014a20303  NFL
+0113fffffffffffffffffffffffff  NBB
+0313fffbeffefeffccdffcdfffeb9  Superliga Vôlei Fem
 0113fffffffffffffffffffffffff  NBA
+01020000450001500005000060000  NcAA - Playoffs
+0613fffffffffffffffffffffffff  MLS Cup - Final
+0013fffffffffffffffffffffffff  MMA
+1713fffffffffffffffffffffffff  MMA
