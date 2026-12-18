@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-18T01:41:58-03:00",
+  "gerado_em": "2026-12-18T12:37:01-03:00",
   "primeiro_dia": "2026-12-18",
   "fontes": [
     "Esportes na TV",
@@ -16,8 +16,7 @@
           "evento": "Sorteio dos Playoffs",
           "canais": "ESPN",
           "icone": "0613ffedffd18ffc8b9fc69effcef",
-          "fonte": "esportesnatv",
-          "dura": 30
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:00",
@@ -25,8 +24,7 @@
           "evento": "World Masters - finais",
           "canais": "SPORTV, CAZÉTV",
           "icone": "1713fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:45",
