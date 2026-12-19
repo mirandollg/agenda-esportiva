@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T01:34:17-03:00",
+  "gerado_em": "2026-12-19T11:52:47-03:00",
   "primeiro_dia": "2026-12-19",
   "fontes": [
     "Esportes na TV",
@@ -68,8 +68,7 @@
           "evento": "World Masters - finais",
           "canais": "SPORTV, CAZÉTV",
           "icone": "1713fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:30",
@@ -77,8 +76,7 @@
           "evento": "Birmingham x West Ham",
           "canais": "ESPN4",
           "icone": "0613fffaaff787ff8c5ff9a4fffac",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:30",
@@ -86,8 +84,7 @@
           "evento": "Brentford x Newcastle",
           "canais": "ESPN",
           "icone": "0613fffffffffdffffaffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:35",
@@ -504,7 +501,7 @@
           "canais": "SPORTV",
           "icone": "0d020004020054300390000600308",
           "fonte": "esportesnatv",
-          "dura": 150
+          "dura": 180
         },
         {
           "hora": "19:05",
@@ -592,7 +589,7 @@
           "canais": "SPORTV",
           "icone": "0c020005020075100380000910108",
           "fonte": "esportesnatv",
-          "dura": 160
+          "dura": 180
         },
         {
           "hora": "22:30",
