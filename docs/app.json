@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T11:52:47-03:00",
+  "gerado_em": "2026-12-19T16:00:10-03:00",
   "primeiro_dia": "2026-12-19",
   "fontes": [
     "Esportes na TV",
@@ -135,8 +135,7 @@
           "evento": "SF - Zawiercie-POL x ALAhly",
           "canais": "SPORTV2",
           "icone": "0413ffdefffeffffeffffdffffece",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:30",
@@ -144,8 +143,7 @@
           "evento": "Bayer Leverkusen x E. Frankfurt",
           "canais": "SPORTV, SportyNet, YOUTUBE SportyNet",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:30",
@@ -187,8 +185,7 @@
           "evento": "Bournemouth x Coventry",
           "canais": "ESPN",
           "icone": "0613fffffffffeffff9ffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "12:00",
@@ -196,8 +193,7 @@
           "evento": "Leeds x Fulham",
           "canais": "ESPN4",
           "icone": "0613fffffffffdffffaffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "12:15",
@@ -222,8 +218,7 @@
           "evento": "Galatasaray x Alanyaspor",
           "canais": "ESPN2",
           "icone": "0613fffc8ffd2cffcacffe6afffdd",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:00",
@@ -240,8 +235,7 @@
           "evento": "SF - Al Qadisiya x ALAhli",
           "canais": "BANDSPORTS, SPORTV3, GOAT",
           "icone": "0613fffffff99ffd89cff9aefffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:20",
@@ -267,8 +261,7 @@
           "evento": "Tennessee x lowa",
           "canais": "ESPN3",
           "icone": "01020210430002500026000460000",
-          "fonte": "esportesnatv",
-          "dura": 10
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
