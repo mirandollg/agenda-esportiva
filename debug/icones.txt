@@ -1,26 +1,22 @@
 1713fffffffffffffffffffffffff  Judô
-0613ffedffd18ffc8b9fc69effcef  Champ. League (Fem.)
-0613fffffffffffffffffffffffff  Camp. Saudita
-01020100400001600055000160000  NcAA
-0613fffc8ffa3cffabbffe6bfffd9  Campeonato Turco
-0613fffffffffffffffffffffffff  Serie A Italiana
-0613ffffafffc4fffd9fffc5ffffb  Bundesliga 22 Div
-0613ffffcfffc5fffc8fffc7ffffd  Bundesliga 22 Div
-09020750021451150a60107640006  NHL na Alemanha
-0d13ffffafffffffffffffc3fffec  World Surf League
-01020204050021400204001031000  NcAA
+0613ffffbfffc4fffa8fffd5ffffd  Bundesliga 22 Div
+0613ffffbfffb3fffc9fffb5ffffc  Bundesliga 22 Div
+0613fffffffffdffffaffffffffff  Premier League
+0613fffaaff787ff8c5ff9a4fffac  Camp. Inglês 22 Div
+0613fffebfff5cffcacfff6efffec  Camp. Inglês Fem
+0613fffffffffffffffffffffffff  Liga
+0413ffdefffeffffeffffdffffece  Mundial Clubes Vôlei M
 0613fffffffffffffffffffffffff  Bundesliga
-0613fffffffffffffffffffffffff  Serie B Italiana
+0613fffffffffffffffffffffffff  Bundesliga
+0613fffffffffeffff9ffffffffff  Premier League
+0613fffffffffeffff9ffffffffff  Premier League
+0613fffffffffdffffaffffffffff  Premier League
+0613fffffffffffffffffffffffff  Liga
+0613fffffff99ffd89cff9aefffff  Supercopa Saudita
+0613fffc8ffd2cffcacffe6afffdd  Campeonato Turco
+01020210430002500026000460000  NcAA - Playoffs
 0613fffffffffffffffffffffffff  Serie A Italiana
-0613fffacff768ffaa7ff995fffce  Camp. Inglês 22 Div
-0d030118428509084183232103250  Espanholde Futsal
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0313fffbeffefeffccdffcdfffeb9  Superliga Vôlei Fem
-0113fffffffffffffffffffffffff  NBA
-01020000450001500005000060000  NcAA - Playoffs
-0613fffffffffffffffffffffffff  MLS Cup - Final
-0013fffffffffffffffffffffffff  MMA
-1713fffffffffffffffffffffffff  MMA
+0613fffffffffeffff9ffffffffff  Premier League
+0613fffffffffffffffffffffffff  Bundesliga
+0613fffffffffffffffffffffffff  Liga
+0613fffb9ffb6aff999ffc67fffac  Campeonato Grego

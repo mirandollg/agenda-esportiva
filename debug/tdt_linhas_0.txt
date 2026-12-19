@@ -1,16 +1,34 @@
-https://cdn1.telesco.pe/file/qBS6Y2a9REt-K9eaeIeb0Ubd33CnjiJs4hpROwWL-AaIPKJfMoI7cNCy0KM8wyqc3mQX7w-bfQ16DMO7D_v_ED3vdIh1COhd6c2DFY0zqDLWZUZQ9xnPZK5AF2RUtIO8BtTjxF4efvdkDdnhZvMPANhIJelnaOlw9iArVQqE0cYTe8SmX-D0IvUj5_Ol5aK4JpzdMliAMvzOvduBCYLorefnlLVbe-TJv-9r-lak6uqfyUHBmY2zBpp8xwvYXICfmENEcbzYqVJMncPHZprdcH9_sZ96mResBdG7ees7jzOa7XPX3dxTAJOkDz94DkCL45L64_ef7J0-UWhMzeypaw.jpg
-data: 2026-12-11
-colunas: [(5, 35), (43, 202), (213, 330), (337, 449), (476, 594)]
+https://cdn1.telesco.pe/file/VyyNogR2CF_8b-MD4Dwtu4iIoM4x4-bXpTKDBlDiimi4iFYnF6qXVG4v5aJaGdBhSe1onjonf_QECDKC8rtyoas9mDB-xG9a7jq7uDzlm9WbUqDS9g0RXSOEMo4iJKBNpoRGwUVDcUA0bv8hj1M1EtWbvoKAWa3QH3sqXWQqysAqtwRpc-XJasKWUQ3fpKMEEck1bsB_gv1uqhUkvHllSZlnBCxRrivqwoV83vF9965T4NmHDAMOhp61vyXYz4GGt2UmIQ73xpTmZuimnLckktmMzXgcwhCVCk76Z8krBaok4R1EeL13KK4kd73a2Px6l8w4dbwZcVreTpgeTE96ug.jpg
+data: 2026-12-19
+colunas: [(5, 35), (42, 195), (213, 330), (337, 446), (476, 594)]
 
-y=118-129 | O) || CATEGORIA || ETAPA / PROGRAMA || SESSÃO || TRANSMISSÃO
-y=136-148 | 08:30 || F4 ARÁBIA SAUDITA || Losail || Treinos Livres 2 (Etapa 5) || YOUTUBE
-y=156-169 | 09:00 || COPA SP LIGHT DE KART || Interlagos || Classificação || YOUTUBE
-y=175-187 | 10:35 || STOCK CAR || Interlagos || Treino livre 1 || LIVE TIMING
-y=193-206 | 11:00 || COPA SP LIGHT DE KART || Interlagos || Provas (Sexta-Feira) || YOUTUBE
-y=210-222 | 11:00 || F4 ARÁBIA SAUDITA || Losail || Classificação 2 (Etapa 5) || YOUTUBE
-y=228-242 | 14:00 || F4 ARÁBIA SAUDITA || Losail || Corrida 2 (Etapa 5) || YOUTUBE
-y=249-261 | 14:15 || STOCK CAR || Interlagos || Treino livre 2 || LIVE TIMING
-y=266-280 | 22:00 || FORMULA TROPHY MALASIA || Sepang || Classificação || YOUTUBE
-y=283-298 | 22:00 || FÓRMULA 200 || Goiânia/GO || Classificação 1 || YOUTUBE
-y=304-317 | 22:45 || SEPANG 12H || Sepang || Treinos Livres || YOUTUBE
-y=320-334 | 23:00 || FÓRMULA 200 || Goiânia/GO || Corrida 1 || YOUTUBE
+y=118-129 | Q || CATEGORIA || ETAPA / PROGRAMA || SESSÃO || TRANSMISSÃO
+y=136-150 | 07:30 || FÓRMULA 1600 || Interlagos || 1º Prova || YOUTUBE
+y=156-166 | 07:55 || FESTIVAL CATARINENSE KART || Balneário Camboriú || Provas || YOUTUBE
+y=173-187 | 08:05 || FÓRMULA EVO || Interlagos || Classificação || YOUTUBE
+y=193-206 | 08:25 || AMG CUP || Interlagos || 1º Treino || YOUTUBE
+y=212-224 | 09:35 || GT SERIES CUP || Interlagos || Classificação || YOUTUBE
+y=228-243 | 10:10 || FÓRMULA VEE || Interlagos || 1º Prova || YOUTUBE
+y=249-261 | 10:55 || MARCAS E PILOTOS GO || Goiânia/GO || Corrida 1 (Etapa 4) || YOUTUBE
+y=267-280 | 10:55 || MARCAS E PILOTOS SP || Interlagos || 1º Prova || YOUTUBE
+y=286-298 | 11:40 || MARCAS E PILOTOS GO || Goiânia/GO || Corrida 2 (Etapa 4) || YOUTUBE
+y=302-317 | 11:40 || FÓRMULA EVO || Interlagos || 1º Prova || YOUTUBE
+y=320-335 | 12:25 || FÓRMULA DELTA || Interlagos || 1º Prova || YOUTUBE
+y=341-354 | 13:00 || HB20 COMFORT || Interlagos || Classificação || YOUTUBE
+y=360-372 | 13:20 || AMG CUP || Interlagos || 2º Treino || YOUTUBE
+y=376-389 | 14:00 || FÓRMULA MILLENIUM || Goiânia/GO || Corrida 1 || YOUTUBE
+y=397-409 | 14:40 || GT SERIES CUP || Interlagos || 1º Prova || YOUTUBE
+y=415-427 | 15:30 || MARCAS E PILOTOS GO || Goiânia/GO || Corrida 3 (Etapa 4) || YOUTUBE
+y=434-446 | 15:55 || COPA JOY || Interlagos || 1º Prova || YOUTUBE
+y=452-464 | 16:10 || MARCAS E PILOTOS GO || Goiânia/GO || Corrida 4 (Etapa 4) || YOUTUBE
+y=471-483 | 17:00 || AMG CUP || Interlagos || Classificação || YOUTUBE
+y=489-501 | 17:55 || COPA FUSCA || Interlagos || 1º Prova || YOUTUBE
+y=508-517 | 18:00 || CLASSIC CHALLENGE || Tarumã || Bateria 1 || YOUTUBE
+y=526-538 | 18:30 || HB20 COMFORT || Interlagos || 1º Prova || YOUTUBE
+y=544-557 | 19:05 || ROAD TO 1000 MILHAS || Interlagos || Classificação || YOUTUBE
+y=563-572 | 19:30 || CLASSIC CHALLENGE || Tarumã || Bateria 2 || YOUTUBE
+y=582-594 | 20:25 || OLD STOCK RACE || Interlagos || 23 Prova || YOUTUBE
+y=600-612 | 21:10 || ROAD TO 1000 MILHAS || Interlagos || Prova || YOUTUBE
+y=617-628 | 22:30 || 12 HORAS DE TARUMA || Tarumã || Abertura da transmissão || YOUTUBE
+y=637-646 | 23:59 || CLASSIC CHALLENGE || Tarumã || Bateria 3 || VOUTUBE
+y=654-667 | 23:59 || 12 HORAS DE TARUMA || Tarumã || Corrida (Parte 1) || YOUTUBE

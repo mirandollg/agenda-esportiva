@@ -1,21 +1,65 @@
 {
-  "gerado_em": "2026-12-18T20:49:19-03:00",
-  "primeiro_dia": "2026-12-18",
+  "gerado_em": "2026-12-19T01:34:17-03:00",
+  "primeiro_dia": "2026-12-19",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 27,
+  "total": 95,
   "dias": [
     {
-      "data": "2026-12-18",
+      "data": "2026-12-19",
       "eventos": [
         {
+          "hora": "07:30",
+          "competicao": "FÓRMULA 1600",
+          "evento": "Interlagos - 1º Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "1º Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "07:55",
+          "competicao": "FESTIVAL CATARINENSE KART",
+          "evento": "Balneário Camboriú - Provas",
+          "canais": "YOUTUBE",
+          "etapa": "Balneário Camboriú",
+          "sessao": "Provas",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "08:05",
+          "competicao": "FÓRMULA EVO",
+          "evento": "Interlagos - Classificação",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "Classificação",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "08:25",
+          "competicao": "AMG CUP",
+          "evento": "Interlagos - 1º Treino",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "1º Treino",
+          "fonte": "tomadadetempo"
+        },
+        {
           "hora": "09:00",
-          "competicao": "Champ. League (Fem.)",
-          "evento": "Sorteio dos Playoffs",
-          "canais": "ESPN",
-          "icone": "0613ffedffd18ffc8b9fc69effcef",
+          "competicao": "Bundesliga 22 Div",
+          "evento": "St Pauli x Hertha Berlin",
+          "canais": "YOUTUBE Romário TV",
+          "icone": "0613ffffbfffc4fffa8fffd5ffffd",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "09:00",
+          "competicao": "Bundesliga 22 Div",
+          "evento": "Wolfsburg x Arminia Bielefeld",
+          "canais": "YOUTUBE JP Esportes",
+          "icone": "0613ffffbfffb3fffc9fffb5ffffc",
           "fonte": "esportesnatv"
         },
         {
@@ -24,213 +68,794 @@
           "evento": "World Masters - finais",
           "canais": "SPORTV, CAZÉTV",
           "icone": "1713fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "09:30",
+          "competicao": "Camp. Inglês 22 Div",
+          "evento": "Birmingham x West Ham",
+          "canais": "ESPN4",
+          "icone": "0613fffaaff787ff8c5ff9a4fffac",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "09:30",
+          "competicao": "Premier League",
+          "evento": "Brentford x Newcastle",
+          "canais": "ESPN",
+          "icone": "0613fffffffffdffffaffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "09:35",
+          "competicao": "GT SERIES CUP",
+          "evento": "Interlagos - Classificação",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "Classificação",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "09:45",
+          "competicao": "Camp. Inglês Fem",
+          "evento": "Aston Villa F x London City",
+          "canais": "XSPORTS, GOAT",
+          "icone": "0613fffebfff5cffcacfff6efffec",
           "fonte": "esportesnatv"
         },
         {
-          "hora": "11:45",
-          "competicao": "Camp. Saudita",
-          "evento": "AlTaawon x Al Faysaly",
-          "canais": "BANDSPORTS",
+          "hora": "10:00",
+          "competicao": "Liga",
+          "evento": "Sevilla x Racing Santander",
+          "canais": "YOUTUBE CazéTV",
           "icone": "0613fffffffffffffffffffffffff",
           "fonte": "esportesnatv"
+        },
+        {
+          "hora": "10:10",
+          "competicao": "FÓRMULA VEE",
+          "evento": "Interlagos - 1º Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "1º Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "10:55",
+          "competicao": "MARCAS E PILOTOS GO",
+          "evento": "Goiânia/GO - Corrida 1 (Etapa 4)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 1 (Etapa 4)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "11:00",
+          "competicao": "Mundial Clubes Vôlei M",
+          "evento": "SF - Zawiercie-POL x ALAhly",
+          "canais": "SPORTV2",
+          "icone": "0413ffdefffeffffeffffdffffece",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "11:30",
+          "competicao": "Bundesliga",
+          "evento": "Bayer Leverkusen x E. Frankfurt",
+          "canais": "SPORTV, SportyNet, YOUTUBE SportyNet",
+          "icone": "0613fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "11:30",
+          "competicao": "Bundesliga",
+          "evento": "Elversbergx Hamburgo",
+          "canais": "YOUTUBE Canal GOAT",
+          "icone": "0613fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "11:40",
+          "competicao": "FÓRMULA EVO",
+          "evento": "Interlagos - 1º Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "1º Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "11:40",
+          "competicao": "MARCAS E PILOTOS GO",
+          "evento": "Goiânia/GO - Corrida 2 (Etapa 4)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 2 (Etapa 4)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "12:00",
+          "competicao": "Premier League",
+          "evento": "Manchester City x Hull City",
+          "canais": "CAZÉTV, DISNEY+",
+          "icone": "0613fffffffffeffff9ffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "12:00",
+          "competicao": "Premier League",
+          "evento": "Bournemouth x Coventry",
+          "canais": "ESPN",
+          "icone": "0613fffffffffeffff9ffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "12:00",
+          "competicao": "Premier League",
+          "evento": "Leeds x Fulham",
+          "canais": "ESPN4",
+          "icone": "0613fffffffffdffffaffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "12:15",
+          "competicao": "Liga",
+          "evento": "Valencia x Espanyol",
+          "canais": "YOUTUBE CazéTV",
+          "icone": "0613fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "12:25",
+          "competicao": "FÓRMULA DELTA",
+          "evento": "Interlagos - 1º Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "1º Prova",
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "13:00",
-          "competicao": "NcAA",
-          "evento": "Florida Atlantic x UConn",
-          "canais": "ESPN3",
-          "icone": "01020100400001600055000160000",
-          "fonte": "esportesnatv"
+          "competicao": "Campeonato Turco",
+          "evento": "Galatasaray x Alanyaspor",
+          "canais": "ESPN2",
+          "icone": "0613fffc8ffd2cffcacffe6afffdd",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "13:00",
+          "competicao": "HB20 COMFORT",
+          "evento": "Interlagos - Classificação",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "Classificação",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "13:00",
+          "competicao": "Supercopa Saudita",
+          "evento": "SF - Al Qadisiya x ALAhli",
+          "canais": "BANDSPORTS, SPORTV3, GOAT",
+          "icone": "0613fffffff99ffd89cff9aefffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "13:20",
+          "competicao": "AMG CUP",
+          "evento": "Interlagos - 2º Treino",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "2º Treino",
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "14:00",
-          "competicao": "Campeonato Turco",
-          "evento": "Kasimpasa x Fenerbahçe",
-          "canais": "ESPN4",
-          "icone": "0613fffc8ffa3cffabbffe6bfffd9",
-          "fonte": "esportesnatv"
+          "competicao": "FÓRMULA MILLENIUM",
+          "evento": "Goiânia/GO - Corrida 1",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 1",
+          "fonte": "tomadadetempo"
         },
         {
-          "hora": "14:30",
-          "competicao": "Bundesliga 22 Div",
-          "evento": "Núrnberg x Osnabriick",
-          "canais": "YOUTUBE Romário TV",
-          "icone": "0613ffffafffc4fffd9fffc5ffffb",
-          "fonte": "esportesnatv"
+          "hora": "14:00",
+          "competicao": "NcAA - Playoffs",
+          "evento": "Tennessee x lowa",
+          "canais": "ESPN3",
+          "icone": "01020210430002500026000460000",
+          "fonte": "esportesnatv",
+          "dura": 10
         },
         {
-          "hora": "14:30",
-          "competicao": "Bundesliga 22 Div",
-          "evento": "Energie Cottbus x Holstein Kiel",
-          "canais": "YOUTUBE JP Esportes",
-          "icone": "0613ffffcfffc5fffc8fffc7ffffd",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "14:30",
+          "hora": "14:00",
           "competicao": "Serie A Italiana",
-          "evento": "Frosinone x Lazio",
-          "canais": "ESPN",
+          "evento": "Milan x Como",
+          "canais": "CAZÉTV, DISNEY+",
           "icone": "0613fffffffffffffffffffffffff",
           "fonte": "esportesnatv"
         },
         {
-          "hora": "15:00",
-          "competicao": "NHL na Alemanha",
-          "evento": "Ottaw. Senators x Chicago B'hawks",
-          "canais": "ESPN2",
-          "icone": "09020750021451150a60107640006",
+          "hora": "14:30",
+          "competicao": "Bundesliga",
+          "evento": "RB Leipzig x Borussia Dortmund",
+          "canais": "XSPORTS, SportyNet, YOUTUBE Romário TV",
+          "icone": "0613fffffffffffffffffffffffff",
           "fonte": "esportesnatv"
         },
         {
-          "hora": "15:00",
+          "hora": "14:30",
+          "competicao": "Campeonato Grego",
+          "evento": "Asteras x PAOK",
+          "canais": "YOUTUBE SportyNet",
+          "icone": "0613fffb9ffb6aff999ffc67fffac",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "14:30",
+          "competicao": "Liga",
+          "evento": "Osasuna x Villarreal",
+          "canais": "YOUTUBE SportyNet",
+          "icone": "0613fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "14:30",
+          "competicao": "Mundial Clubes Vôlei M",
+          "evento": "SF - Perugia x Sirjan-IRA",
+          "canais": "SPORTV2, GE TV",
+          "icone": "0313fffbbffbffffdefffdffffddd",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "14:30",
+          "competicao": "Premier League",
+          "evento": "Liverpool x Tottenham",
+          "canais": "ESPN",
+          "icone": "0613fffffffffeffff9ffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "14:30",
           "competicao": "World Surf League",
           "evento": "Etapa de Pipeline - finais",
           "canais": "SPORTV3, GE TV",
-          "icone": "0d13ffffafffffffffffffc3fffec",
+          "icone": "0d13ffffaffffdffffffffc3fffee",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "14:40",
+          "competicao": "GT SERIES CUP",
+          "evento": "Interlagos - 1º Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "1º Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "15:00",
+          "competicao": "Copa da Rainha Fem",
+          "evento": "OF - Argual F x Real Madrid",
+          "canais": "ESPN4",
+          "icone": "0613ffdbffc3dafc9b3fd5b7ffecf",
           "fonte": "esportesnatv",
-          "dura": 510
+          "dura": 120
         },
         {
-          "hora": "16:30",
-          "competicao": "Bundesliga",
-          "evento": "Bayern x Werder Bremen",
-          "canais": "XSPORTS, SPORTV, YOUTUBE CazéTV",
-          "icone": "0613fffffffffffffffffffffffff",
+          "hora": "15:30",
+          "competicao": "Liga Nacional Handeb",
+          "evento": "3º Lugar - Fem: Criciúma x Cascavel 17h15 Masc: Taubaté x Cascavel",
+          "canais": "YOUTUBE CazéTV",
+          "icone": "03020100000000030040400600104",
           "fonte": "esportesnatv"
         },
         {
-          "hora": "16:30",
-          "competicao": "NcAA",
-          "evento": "Alabama x Cincinnati",
-          "canais": "ESPN3",
-          "icone": "01020204050021400204001031000",
-          "fonte": "esportesnatv"
+          "hora": "15:30",
+          "competicao": "MARCAS E PILOTOS GO",
+          "evento": "Goiânia/GO - Corrida 3 (Etapa 4)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 3 (Etapa 4)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "15:55",
+          "competicao": "COPA JOY",
+          "evento": "Interlagos - 1º Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "1º Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "16:00",
+          "competicao": "Tênis - Exibição",
+          "evento": "Despedida de Stan Wawrinka",
+          "canais": "ESPN2",
+          "icone": "0e120020720107402100032000600",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "16:10",
+          "competicao": "MARCAS E PILOTOS GO",
+          "evento": "Goiânia/GO - Corrida 4 (Etapa 4)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 4 (Etapa 4)",
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "16:30",
-          "competicao": "Serie B Italiana",
-          "evento": "Verona x Cremonese",
-          "canais": "SportyNet, YOUTUBE",
-          "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
+          "competicao": "Superliga Vôlei Fem",
+          "evento": "Mackenzie x Fluminense",
+          "canais": "SPORTV2",
+          "icone": "0313fffbeffefeffccdffcdfffeb9",
+          "fonte": "esportesnatv",
+          "dura": 120
         },
         {
           "hora": "16:45",
           "competicao": "Serie A Italiana",
-          "evento": "Lecce x Inter de Milão",
+          "evento": "Roma x Juventus",
           "canais": "ESPN",
+          "icone": "0613fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "17:00",
+          "competicao": "AMG CUP",
+          "evento": "Interlagos - Classificação",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "Classificação",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "17:00",
+          "competicao": "Liga",
+          "evento": "Barcelona x Real Sociedad",
+          "canais": "YOUTUBE CazéTV",
           "icone": "0613fffffffffffffffffffffffff",
           "fonte": "esportesnatv"
         },
         {
           "hora": "17:00",
-          "competicao": "Camp. Inglês 22 Div",
-          "evento": "West Brom x Sheffield United",
+          "competicao": "MMA",
+          "evento": "PFL Lyon",
           "canais": "ESPN4",
-          "icone": "0613fffacff768ffaa7ff995fffce",
+          "icone": "1713fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 180
+        },
+        {
+          "hora": "17:00",
+          "competicao": "NBB",
+          "evento": "Caxias do Sul x São José-SP",
+          "canais": "YOUTUBE NBB",
+          "icone": "0113fffffffffffffffffffffffff",
           "fonte": "esportesnatv"
         },
         {
-          "hora": "17:15",
-          "competicao": "Espanholde Futsal",
-          "evento": "Inter x O'Parrulo",
-          "canais": "YOUTUBE Canal GolBR",
-          "icone": "0d030118428509084183232103250",
+          "hora": "17:30",
+          "competicao": "NcAA - Playoffs",
+          "evento": "Texas x Boise State",
+          "canais": "ESPN3",
+          "icone": "16020011500000400055000130000",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "17:55",
+          "competicao": "COPA FUSCA",
+          "evento": "Interlagos - 1º Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "1º Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "18:00",
+          "competicao": "CLASSIC CHALLENGE",
+          "evento": "Tarumã - Bateria 1",
+          "canais": "YOUTUBE",
+          "etapa": "Tarumã",
+          "sessao": "Bateria 1",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "18:30",
+          "competicao": "HB20 COMFORT",
+          "evento": "Interlagos - 1º Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "1º Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "18:30",
+          "competicao": "Superliga Vôlei Fem",
+          "evento": "Brusque x SESC-Flamengo",
+          "canais": "SPORTV2",
+          "icone": "0413fffbeffefeffbdeffcdfffeba",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "19:00",
+          "competicao": "Liga Nacional Handeb",
+          "evento": "Finais - Fem: Pinheiros x Português-PE 20h40 Masc: Pinheiros x Português-PE",
+          "canais": "YOUTUBE CazéTV",
+          "icone": "02020100000000030040400600104",
           "fonte": "esportesnatv"
         },
         {
           "hora": "19:00",
-          "competicao": "NBB",
-          "evento": "Minas x Mogi",
-          "canais": "ESPN2",
-          "icone": "0113fffffffffffffffffffffffff",
+          "competicao": "NFL",
+          "evento": "Philad. Eagles x Seatt. Seahawks",
+          "canais": "SPORTV",
+          "icone": "0d020004020054300390000600308",
+          "fonte": "esportesnatv",
+          "dura": 150
+        },
+        {
+          "hora": "19:05",
+          "competicao": "ROAD TO 1000 MILHAS",
+          "evento": "Interlagos - Classificação",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "Classificação",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "19:30",
+          "competicao": "CLASSIC CHALLENGE",
+          "evento": "Tarumã - Bateria 2",
+          "canais": "YOUTUBE",
+          "etapa": "Tarumã",
+          "sessao": "Bateria 2",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "19:30",
+          "competicao": "Troféu dos Campeões",
+          "evento": "Final - River Plate x Belgrano",
+          "canais": "ESPN",
+          "icone": "0613ffcaffc39cfe6c7fc398ffedf",
           "fonte": "esportesnatv",
           "dura": 120
         },
         {
-          "hora": "19:30",
-          "competicao": "Hipismo",
-          "evento": "Concurso de Salto Nacional",
-          "canais": "BANDSPORTS",
-          "icone": "",
-          "fonte": "esportesnatv",
-          "dura": 120
-        },
-        {
-          "hora": "19:30",
-          "competicao": "NBB",
-          "evento": "Franca x Unifacisa",
-          "canais": "YOUTUBE NBB",
-          "icone": "0113fffffffffffffffffffffffff",
+          "hora": "20:00",
+          "competicao": "MMA Nacional",
+          "evento": "Jungle Fight 159",
+          "canais": "SPORTV3-COMBATE, (00h30 na GLOBO)",
+          "icone": "1713ffffffffffffffeffffdfffff",
           "fonte": "esportesnatv"
         },
         {
-          "hora": "19:30",
-          "competicao": "NBB",
-          "evento": "Bauru x Basquete Cearense",
-          "canais": "YOUTUBE NBB",
-          "icone": "0113fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "20:15",
-          "competicao": "NBB",
-          "evento": "Brasília x Pinheiros",
-          "canais": "XSPORTS, YOUTUBE",
-          "icone": "0113fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
+          "hora": "20:25",
+          "competicao": "OLD STOCK RACE",
+          "evento": "Interlagos - 23 Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "23 Prova",
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "21:00",
           "competicao": "NBA",
-          "evento": "Toronto Raptors x GS Warriors",
-          "canais": "PRIME VIDEO",
+          "evento": "CrunchTime - Simulcast",
+          "canais": "YOUTUBE NBA Brasil",
           "icone": "0113fffffffffffffffffffffffff",
           "fonte": "esportesnatv"
         },
         {
           "hora": "21:00",
           "competicao": "Superliga Vôlei Fem",
-          "evento": "Brasília x SESI-Bauru",
-          "canais": "YOUTUBE GETV",
-          "icone": "0313fffbeffefeffccdffcdfffeb9",
-          "fonte": "esportesnatv"
+          "evento": "Barueri x Osasco",
+          "canais": "SPORTV2",
+          "icone": "0313ffebeffdfeffcdeffcdfffdba",
+          "fonte": "esportesnatv",
+          "dura": 120
         },
         {
-          "hora": "22:00",
+          "hora": "21:10",
+          "competicao": "ROAD TO 1000 MILHAS",
+          "evento": "Interlagos - Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "21:30",
           "competicao": "NcAA - Playoffs",
-          "evento": "OF - BYUx Indiana",
-          "canais": "ESPN2",
-          "icone": "01020000450001500005000060000",
+          "evento": "Miami x Texas Tech",
+          "canais": "ESPN3",
+          "icone": "03020010440040600045000060000",
           "fonte": "esportesnatv",
           "dura": 10
         },
         {
-          "hora": "23:00",
-          "competicao": "MLS Cup - Final",
-          "evento": "Vanc. Whitecaps x NE Revolution",
-          "canais": "APPLE TV+",
-          "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "23:00",
-          "competicao": "MMA",
-          "evento": "LFA 248",
-          "canais": "ESPN4",
-          "icone": "0013fffffffffffffffffffffffff",
+          "hora": "22:20",
+          "competicao": "NFL",
+          "evento": "Buffalo Bills x Chicago Bears",
+          "canais": "SPORTV",
+          "icone": "0c020005020075100380000910108",
           "fonte": "esportesnatv",
-          "dura": 180
+          "dura": 160
+        },
+        {
+          "hora": "22:30",
+          "competicao": "12 HORAS DE TARUMA",
+          "evento": "Tarumã - Abertura da transmissão",
+          "canais": "YOUTUBE",
+          "etapa": "Tarumã",
+          "sessao": "Abertura da transmissão",
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "23:00",
-          "competicao": "MMA",
-          "evento": "One Fight Night 50",
-          "canais": "COMBATE",
+          "competicao": "Boxe",
+          "evento": "Adrian Curiel x Pedro Guevara",
+          "canais": "ESPN4",
           "icone": "1713fffffffffffffffffffffffff",
           "fonte": "esportesnatv",
-          "dura": 235
+          "dura": 60
+        },
+        {
+          "hora": "23:00",
+          "competicao": "NBA",
+          "evento": "Denver Nuggets x LA Lakers",
+          "canais": "ESPN2",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 150
+        },
+        {
+          "hora": "23:59",
+          "competicao": "12 HORAS DE TARUMA",
+          "evento": "Tarumã - Corrida (Parte 1)",
+          "canais": "YOUTUBE",
+          "etapa": "Tarumã",
+          "sessao": "Corrida (Parte 1)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "23:59",
+          "competicao": "CLASSIC CHALLENGE",
+          "evento": "Tarumã - Bateria 3",
+          "canais": "YOUTUBE",
+          "etapa": "Tarumã",
+          "sessao": "Bateria 3",
+          "fonte": "tomadadetempo"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-20",
+      "eventos": [
+        {
+          "hora": "05:30",
+          "competicao": "12 HORAS DE TARUMÁ",
+          "evento": "Tarumã - Corrida (Parte 2)",
+          "canais": "YOUTUBE",
+          "etapa": "Tarumã",
+          "sessao": "Corrida (Parte 2)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "07:20",
+          "competicao": "FÓRMULA EVO",
+          "evento": "Interlagos - 22 Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "22 Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "08:05",
+          "competicao": "FÓRMULA 1600",
+          "evento": "Interlagos - 2º Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "2º Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "08:50",
+          "competicao": "FÓRMULA DELTA",
+          "evento": "Interlagos - 22 Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "22 Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "09:35",
+          "competicao": "HB20 COMFORT",
+          "evento": "Interlagos - 2º Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "2º Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "10:10",
+          "competicao": "COPA JOY",
+          "evento": "Interlagos - Classificação",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "Classificação",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "10:40",
+          "competicao": "AMG CUP",
+          "evento": "Interlagos - 1º Prova",
+          "canais": "YOUTUBE, BANDSPORTS",
+          "etapa": "Interlagos",
+          "sessao": "1º Prova",
+          "fonte": "tomadadetempo",
+          "dura": 50
+        },
+        {
+          "hora": "11:50",
+          "competicao": "MARCAS E PILOTOS GO",
+          "evento": "Goiânia/GO - Corrida 1 (Etapa 5)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 1 (Etapa 5)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "12:10",
+          "competicao": "GT SERIES CUP",
+          "evento": "Interlagos - 22 Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "22 Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "12:30",
+          "competicao": "MARCAS E PILOTOS GO",
+          "evento": "Goiânia/GO - Corrida 2 (Etapa 5)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 2 (Etapa 5)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "13:25",
+          "competicao": "RALLYE CLÁSSICOS DE COMP",
+          "evento": "Interlagos - Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "14:10",
+          "competicao": "AMG CUP",
+          "evento": "Interlagos - 2º Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "2º Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "14:15",
+          "competicao": "FÓRMULA MILLENIUM",
+          "evento": "Goiânia/GO - Corrida 2",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 2",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "14:55",
+          "competicao": "COPA JOY",
+          "evento": "Interlagos - 2º Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "2º Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "15:50",
+          "competicao": "MARCAS E PILOTOS GO",
+          "evento": "Goiânia/GO - Corrida 3 (Etapa 5)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 3 (Etapa 5)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "16:10",
+          "competicao": "MARCAS E PILOTOS SP",
+          "evento": "Interlagos - 2º Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "2º Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "16:30",
+          "competicao": "MARCAS E PILOTOS GO",
+          "evento": "Goiânia/GO - Corrida 4 (Etapa 5)",
+          "canais": "YOUTUBE",
+          "etapa": "Goiânia/GO",
+          "sessao": "Corrida 4 (Etapa 5)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "16:55",
+          "competicao": "FÓRMULA VEE",
+          "evento": "Interlagos - 23 Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "23 Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "17:40",
+          "competicao": "COPA FUSCA",
+          "evento": "Interlagos - 2º Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "2º Prova",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "17:55",
+          "competicao": "MÉXICO RACING CUP (24H)",
+          "evento": "Cidade do México - Corrida (Parte 1)",
+          "canais": "YOUTUBE",
+          "etapa": "Cidade do México",
+          "sessao": "Corrida (Parte 1)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "18:25",
+          "competicao": "OLD STOCK RACE",
+          "evento": "Interlagos - Reposição de Prova",
+          "canais": "YOUTUBE",
+          "etapa": "Interlagos",
+          "sessao": "Reposição de Prova",
+          "fonte": "tomadadetempo"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-21",
+      "eventos": [
+        {
+          "hora": "04:00",
+          "competicao": "MÉXICO RACING CUP (24H)",
+          "evento": "Cidade do México - Corrida (Parte 2)",
+          "canais": "YOUTUBE",
+          "etapa": "Cidade do México",
+          "sessao": "Corrida (Parte 2)",
+          "fonte": "tomadadetempo"
+        },
+        {
+          "hora": "10:00",
+          "competicao": "MÉXICO RACING CUP (24H)",
+          "evento": "Cidade do México - Corrida (Parte 3)",
+          "canais": "YOUTUBE",
+          "etapa": "Cidade do México",
+          "sessao": "Corrida (Parte 3)",
+          "fonte": "tomadadetempo"
         }
       ]
     }
