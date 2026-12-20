@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-20T01:20:47-03:00",
+  "gerado_em": "2026-12-20T12:04:07-03:00",
   "primeiro_dia": "2026-12-20",
   "fontes": [
     "Esportes na TV",
@@ -84,8 +84,7 @@
           "evento": "World Masters - finais",
           "canais": "SPORTV, CAZÉTV",
           "icone": "0013fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 30
+          "fonte": "esportesnatv"
         },
         {
           "hora": "09:35",
@@ -120,8 +119,7 @@
           "canais": "BANDSPORTS, YOUTUBE",
           "etapa": "Interlagos",
           "sessao": "1º Prova",
-          "fonte": "tomadadetempo",
-          "dura": 50
+          "fonte": "tomadadetempo"
         },
         {
           "hora": "11:00",
