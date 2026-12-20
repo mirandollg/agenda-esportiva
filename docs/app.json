@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-20T12:04:07-03:00",
+  "gerado_em": "2026-12-20T16:27:43-03:00",
   "primeiro_dia": "2026-12-20",
   "fontes": [
     "Esportes na TV",
@@ -135,8 +135,7 @@
           "evento": "Brighton x Ipswich",
           "canais": "ESPN",
           "icone": "0613fffffffffeffff8ffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -144,8 +143,7 @@
           "evento": "Nottingham Forest x Everton",
           "canais": "ESPN4",
           "icone": "0613fffffffffeffff9ffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 115
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -220,8 +218,7 @@
           "evento": "Go Ahead Eagles x Ajax",
           "canais": "ESPN3",
           "icone": "0613fffffffff6ffffbffff8fffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:00",
@@ -229,8 +226,7 @@
           "evento": "Besiktas x Rizespor",
           "canais": "ESPN4",
           "icone": "0613fffcaffc2cffc9cffd3bfffde",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:00",
@@ -238,8 +234,7 @@
           "evento": "SF - AlNassrx AlKholood",
           "canais": "BAND, BANDSPORTS, XSPORTS, SPORTV, GOAT",
           "icone": "0613fffffff9affd9abff9aefffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:25",
@@ -264,8 +259,7 @@
           "evento": "Arsenal x Manchester United",
           "canais": "ESPN",
           "icone": "0613fffffffffeffff9ffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -273,8 +267,7 @@
           "evento": "Final - Zawiercie-POLx Perugia",
           "canais": "SPORTV2, GE TV",
           "icone": "0313ffdefffeffffeffffdffffece",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -333,8 +326,7 @@
           "evento": "Canal Redzone",
           "canais": "ESPN4, GLOBOPLAY",
           "icone": "0c020015000152200362002610004",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
