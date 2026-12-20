@@ -1,22 +1,22 @@
-1713fffffffffffffffffffffffff  Judô
-0613ffffbfffc4fffa8fffd5ffffd  Bundesliga 22 Div
-0613ffffbfffb3fffc9fffb5ffffc  Bundesliga 22 Div
-0613fffffffffdffffaffffffffff  Premier League
-0613fffaaff787ff8c5ff9a4fffac  Camp. Inglês 22 Div
-0613fffebfff5cffcacfff6efffec  Camp. Inglês Fem
-0613fffffffffffffffffffffffff  Liga
-0413ffdefffeffffeffffdffffece  Mundial Clubes Vôlei M
-0613fffffffffffffffffffffffff  Bundesliga
-0613fffffffffffffffffffffffff  Bundesliga
-0613fffffffffeffff9ffffffffff  Premier League
-0613fffffffffeffff9ffffffffff  Premier League
-0613fffffffffdffffaffffffffff  Premier League
-0613fffffffffffffffffffffffff  Liga
-0613fffffff99ffd89cff9aefffff  Supercopa Saudita
-0613fffc8ffd2cffcacffe6afffdd  Campeonato Turco
-01020210430002500026000460000  NcAA - Playoffs
 0613fffffffffffffffffffffffff  Serie A Italiana
+0613fffffffffffffffffffffffff  Camp. Escocês
+0613fffeafff5dffcaefff6dffff9  Camp. Inglês Fem
+0013fffffffffffffffffffffffff  Judô
+0613fffffffffffffffffffffffff  Liga
+0102410061000043008010094000a  AMG Cup Brasil
+0313ffebeffdfeffbdeffcdfffeba  Superliga Vôlei Fem
+0113fffffffffffffffffffffffff  NBB
+0613fffffffffeffff8ffffffffff  Premier League
+0613fffffffffeffff9ffffffffff  Premier League
 0613fffffffffeffff9ffffffffff  Premier League
 0613fffffffffffffffffffffffff  Bundesliga
+0613fffffffffffffffffffffffff  Camp. Escocês
 0613fffffffffffffffffffffffff  Liga
-0613fffb9ffb6aff999ffc67fffac  Campeonato Grego
+0613fffffffff6ffffbffff8fffff  Camp. Holandês
+0613fffffff9affd9abff9aefffff  Supercopa Saudita
+0613fffcaffc2cffc9cffd3bfffde  Campeonato Turco
+0613fffffffffeffff9ffffffffff  Premier League
+0613fffffffffffffffffffffffff  Bundesliga
+0313ffdefffeffffeffffdffffece  Mundial Clubes Vôlei M
+0613fffffffffffffffffffffffff  Serie A Italiana
+0613fffffffffffffffffffffffff  Liga
