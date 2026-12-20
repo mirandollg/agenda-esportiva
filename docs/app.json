@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T18:59:23-03:00",
+  "gerado_em": "2026-12-19T21:43:09-03:00",
   "primeiro_dia": "2026-12-19",
   "fontes": [
     "Esportes na TV",
@@ -418,8 +418,7 @@
           "evento": "PFL Lyon",
           "canais": "ESPN4",
           "icone": "1713fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 180
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:00",
@@ -470,8 +469,7 @@
           "evento": "Brusque x SESC-Flamengo",
           "canais": "SPORTV2",
           "icone": "0413fffbeffefeffbdeffcdfffeba",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "19:00",
@@ -514,8 +512,7 @@
           "evento": "Final - River Plate x Belgrano",
           "canais": "ESPN",
           "icone": "0613ffcaffc39cfe6c7fc398ffedf",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "20:00",
@@ -566,8 +563,7 @@
           "evento": "Miami x Texas Tech",
           "canais": "ESPN3",
           "icone": "03020010440040600045000060000",
-          "fonte": "esportesnatv",
-          "dura": 10
+          "fonte": "esportesnatv"
         },
         {
           "hora": "22:20",
