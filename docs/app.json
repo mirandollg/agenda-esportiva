@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-21T15:38:55-03:00",
+  "gerado_em": "2026-12-21T22:12:09-03:00",
   "primeiro_dia": "2026-12-21",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 2,
+  "total": 3,
   "dias": [
     {
       "data": "2026-12-21",
@@ -27,6 +27,20 @@
           "etapa": "Cidade do México",
           "sessao": "Corrida (Parte 3)",
           "fonte": "tomadadetempo"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-22",
+      "eventos": [
+        {
+          "hora": "19:30",
+          "competicao": "NBB",
+          "evento": "Unifacisa x Pato",
+          "canais": "ESPN2",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
         }
       ]
     }
