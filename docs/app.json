@@ -1,25 +1,12 @@
 {
-  "gerado_em": "2026-12-22T22:57:49-03:00",
-  "primeiro_dia": "2026-12-22",
+  "gerado_em": "2026-12-23T02:27:21-03:00",
+  "primeiro_dia": "2026-12-23",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 20,
+  "total": 19,
   "dias": [
-    {
-      "data": "2026-12-22",
-      "eventos": [
-        {
-          "hora": "19:30",
-          "competicao": "NBB",
-          "evento": "Unifacisa x Pato",
-          "canais": "ESPN2",
-          "icone": "0113fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
-        }
-      ]
-    },
     {
       "data": "2026-12-23",
       "eventos": [
