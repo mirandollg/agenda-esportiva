@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24T13:09:36-03:00",
+  "gerado_em": "2026-12-24T18:23:45-03:00",
   "primeiro_dia": "2026-12-24",
   "fontes": [
     "Esportes na TV",
@@ -24,8 +24,7 @@
           "evento": "licks x San Antonio Spurs",
           "canais": "ESPN2",
           "icone": "0113fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 90
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -41,8 +40,7 @@
           "evento": "on Celtics x Miami Heat",
           "canais": "ESPN2",
           "icone": "0113fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:30",
@@ -50,8 +48,7 @@
           "evento": "Tulane x Wyoming",
           "canais": "ESPN2",
           "icone": "0b021014020054100380000910108",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "18:30",
