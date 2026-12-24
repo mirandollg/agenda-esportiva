@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-23T18:26:21-03:00",
+  "gerado_em": "2026-12-23T22:43:03-03:00",
   "primeiro_dia": "2026-12-23",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 19,
+  "total": 30,
   "dias": [
     {
       "data": "2026-12-23",
@@ -80,8 +80,7 @@
           "evento": "São José-SP x Suzano",
           "canais": "SPORTV2",
           "icone": "0413ffbdcfdffefeecffecefffc9d",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "18:30",
@@ -113,8 +112,7 @@
           "evento": "Air Force x UTSA",
           "canais": "ESPN3",
           "icone": "01020033150030300303001040000",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "20:00",
@@ -130,8 +128,7 @@
           "evento": "Corinthians x Minas",
           "canais": "ESPN2",
           "icone": "0113fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "20:00",
@@ -166,6 +163,108 @@
           "icone": "00020000400010800026000280000",
           "fonte": "esportesnatv",
           "dura": 60
+        }
+      ]
+    },
+    {
+      "data": "2026-12-24",
+      "eventos": [
+        {
+          "hora": "00:30",
+          "competicao": "NBA GSV",
+          "evento": "'arriors x Denver Nuggets",
+          "canais": "ESPN2",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "14:00",
+          "competicao": "NBA NYKi",
+          "evento": "licks x San Antonio Spurs",
+          "canais": "ESPN2",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 90
+        },
+        {
+          "hora": "15:00",
+          "competicao": "NFL Chi",
+          "evento": "ago Bears x GB Packers",
+          "canais": "NETFLIX",
+          "icone": "01020010140010400203001050000",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "16:30",
+          "competicao": "NBA Bos",
+          "evento": "on Celtics x Miami Heat",
+          "canais": "ESPN2",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "16:30",
+          "competicao": "NcAA",
+          "evento": "Tulane x Wyoming",
+          "canais": "ESPN2",
+          "icone": "0b021014020054100380000910108",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "18:30",
+          "competicao": "NFL Denr",
+          "evento": "er Broncos x Buffalo Bills",
+          "canais": "NETFLIX",
+          "icone": "02020001120040600044000060000",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "19:00",
+          "competicao": "NBA LA",
+          "evento": "Lakers x Philad. 76ers",
+          "canais": "ESPN2",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "21:00",
+          "competicao": "NcAA U",
+          "evento": "NLV x San Diego State",
+          "canais": "ESPN3",
+          "icone": "0d020015010053100243004511004",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "22:00",
+          "competicao": "NBA Minn",
+          "evento": "T'wolves x OKC Thunder",
+          "canais": "ESPN2",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "22:15",
+          "competicao": "NFL Philac",
+          "evento": "Eagles x Houston Texans",
+          "canais": "SPORTV, GE TV",
+          "icone": "01022000540000800054000461100",
+          "fonte": "esportesnatv",
+          "dura": 180
+        },
+        {
+          "hora": "22:15",
+          "competicao": "NFL Sea:",
+          "evento": "tle Seahawks x LA Rams",
+          "canais": "SPORTV",
+          "icone": "02020100250011700025000181100",
+          "fonte": "esportesnatv",
+          "dura": 180
         }
       ]
     }
