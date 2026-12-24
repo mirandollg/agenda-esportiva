@@ -1,19 +1,11 @@
-0613fffffff9cefcb9dfe9bdfffff  Supercopa Saudita
-0113fffffffffffffffffffffffff  Euroliga
-03020000010200203023010020000  EsquiAlpino
-0613fff9bff798ff9b9ff7a3fffce  Campeonato Grego
-0613ffffffa9eef789dfbdfdfffff  Copa Maria Bonita (F)
-01020002020000400103000051000  NcAA
-01021000020000401044000000001  EsquiAlpino
-0413ffbdcfdffefeecffecefffc9d  Superliga Vôlei Masc
-0313ffbdbfdffefdedffecffffc9c  Superliga Vôlei Masc
-01020033150030300303001040000  NcAA
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBA
-00020000400010800026000280000  NcAA
-0113fffffffffffffffffffffffff  NBA
+0b021014020054100380000910108  NcAA
+0d020015010053100243004511004  NcAA U
+01022000540000800054000461100  NFL Philac
+0113fffffffffffffffffffffffff  NBA NYKi
+01020010140010400203001050000  NFL Chi
+0113fffffffffffffffffffffffff  NBA Bos
+02020001120040600044000060000  NFL Denr
+0113fffffffffffffffffffffffff  NBA LA
+0113fffffffffffffffffffffffff  NBA Minn
+02020100250011700025000181100  NFL Sea:
+0113fffffffffffffffffffffffff  NBA GSV
