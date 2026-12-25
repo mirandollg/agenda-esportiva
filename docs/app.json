@@ -1,10 +1,192 @@
 {
-  "gerado_em": "2026-12-25T13:15:17-03:00",
+  "gerado_em": "2026-12-25T18:26:24-03:00",
   "primeiro_dia": "2026-12-25",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 0,
-  "dias": []
+  "total": 20,
+  "dias": [
+    {
+      "data": "2026-12-26",
+      "eventos": [
+        {
+          "hora": "00:30",
+          "competicao": "NBA",
+          "evento": "LA Clippers x Memphis Grizzlies",
+          "canais": "ESPN2",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 150
+        },
+        {
+          "hora": "09:30",
+          "competicao": "Camp. Inglês 22 Div",
+          "evento": "Sheffield Utd x Middlesbrough",
+          "canais": "ESPN4",
+          "icone": "0613ffddffd38ffc8aafb56effcef",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "09:30",
+          "competicao": "Premier League",
+          "evento": "Aston Villa x Leeds",
+          "canais": "ESPN",
+          "icone": "0613ffffbfffb3fffc8fffd7ffffb",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "12:00",
+          "competicao": "Camp. Inglês 22 Div",
+          "evento": "Blackburn x Birmingham",
+          "canais": "ESPN2",
+          "icone": "0613ffdcffc57fffbbafc56effddf",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "12:00",
+          "competicao": "Premier League",
+          "evento": "Tottenham x Bournemouth",
+          "canais": "DISNEY+",
+          "icone": "0613ffffbfffb3fffc8fffb5ffffc",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "12:00",
+          "competicao": "Premier League",
+          "evento": "Fulham x Brighton",
+          "canais": "ESPN",
+          "icone": "0613ffffafffa1fffc8fffd5ffffd",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "12:00",
+          "competicao": "Premier League",
+          "evento": "Ipswich x Brentford",
+          "canais": "ESPN4",
+          "icone": "0613ffffbfffb3fffcafffd5ffffe",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "12:00",
+          "competicao": "Premier League",
+          "evento": "Everton x Sunderland",
+          "canais": "YOUTUBE ESPN Brasil",
+          "icone": "0613ffffcfffc3fffcbfffd3ffffe",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "14:00",
+          "competicao": "NcAA",
+          "evento": "Northwestern x Virginia",
+          "canais": "ESPN3",
+          "icone": "0d020004020052500580000a12007",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "14:30",
+          "competicao": "Premier League",
+          "evento": "Hull City x Liverpool",
+          "canais": "ESPN",
+          "icone": "0613ffffbfffb3fffb8fffc6ffffd",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "14:45",
+          "competicao": "Camp. Escocês",
+          "evento": "Kilmarnock x Rangers",
+          "canais": "YOUTUBE Canal GolBR",
+          "icone": "0613ffffbfffd5fffb8fffd6ffffd",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "16:00",
+          "competicao": "NcAA",
+          "evento": "Pittsburgh x James Madison",
+          "canais": "ESPN4",
+          "icone": "0d021025230068000080000b00105",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "17:00",
+          "competicao": "Premier League",
+          "evento": "Newcastle x Manchester City",
+          "canais": "ESPN",
+          "icone": "0613ffffbfffa2fffc8fffc6ffffe",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "17:30",
+          "competicao": "NcAA",
+          "evento": "North Carolina x Iliinois",
+          "canais": "ESPN3",
+          "icone": "0d020006000171000760003700026",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "18:30",
+          "competicao": "NFL",
+          "evento": "Indianap. Colts x Cinc. Bengals",
+          "canais": "SPORTV",
+          "icone": "00020000400010600034000260100",
+          "fonte": "esportesnatv",
+          "dura": 180
+        },
+        {
+          "hora": "19:00",
+          "competicao": "NBA",
+          "evento": "Utah Jazz x Indiana Pacers",
+          "canais": "ESPN2",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 150
+        },
+        {
+          "hora": "21:00",
+          "competicao": "NBA",
+          "evento": "CrunchTime - Simulcast",
+          "canais": "YOUTUBE NBA Brasil",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "21:30",
+          "competicao": "NcAA",
+          "evento": "UCF x Minnesota",
+          "canais": "ESPN3",
+          "icone": "0d020005000053200380000900008",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "22:00",
+          "competicao": "NBA",
+          "evento": "Chicago Bulls x Detroit Pistons",
+          "canais": "ESPN2",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 150
+        },
+        {
+          "hora": "22:00",
+          "competicao": "NFL",
+          "evento": "Minn. Vikings x W. Commanders",
+          "canais": "SPORTV",
+          "icone": "00020003040020400205001040000",
+          "fonte": "esportesnatv",
+          "dura": 180
+        }
+      ]
+    }
+  ]
 }

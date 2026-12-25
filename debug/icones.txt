@@ -1,11 +1,20 @@
-0b021014020054100380000910108  NcAA
-0d020015010053100243004511004  NcAA U
-01022000540000800054000461100  NFL Philac
-0113fffffffffffffffffffffffff  NBA NYKi
-01020010140010400203001050000  NFL Chi
-0113fffffffffffffffffffffffff  NBA Bos
-02020001120040600044000060000  NFL Denr
-0113fffffffffffffffffffffffff  NBA LA
-0113fffffffffffffffffffffffff  NBA Minn
-02020100250011700025000181100  NFL Sea:
-0113fffffffffffffffffffffffff  NBA GSV
+0613ffffbfffb3fffc8fffd7ffffb  Premier League
+0613ffddffd38ffc8aafb56effcef  Camp. Inglês 22 Div
+0613ffffbfffb3fffc8fffb5ffffc  Premier League
+0613ffffafffa1fffc8fffd5ffffd  Premier League
+0613ffffbfffb3fffcafffd5ffffe  Premier League
+0613ffffcfffc3fffcbfffd3ffffe  Premier League
+0613ffdcffc57fffbbafc56effddf  Camp. Inglês 22 Div
+0d020004020052500580000a12007  NcAA
+0613ffffbfffb3fffb8fffc6ffffd  Premier League
+0613ffffbfffd5fffb8fffd6ffffd  Camp. Escocês
+0d021025230068000080000b00105  NcAA
+0613ffffbfffa2fffc8fffc6ffffe  Premier League
+0d020006000171000760003700026  NcAA
+00020000400010600034000260100  NFL
+0113fffffffffffffffffffffffff  NBA
+0113fffffffffffffffffffffffff  NBA
+0d020005000053200380000900008  NcAA
+0113fffffffffffffffffffffffff  NBA
+00020003040020400205001040000  NFL
+0113fffffffffffffffffffffffff  NBA
