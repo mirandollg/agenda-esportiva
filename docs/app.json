@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24T18:23:45-03:00",
+  "gerado_em": "2026-12-24T22:32:51-03:00",
   "primeiro_dia": "2026-12-24",
   "fontes": [
     "Esportes na TV",
@@ -64,8 +64,7 @@
           "evento": "Lakers x Philad. 76ers",
           "canais": "ESPN2",
           "icone": "0113fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "21:00",
@@ -73,8 +72,7 @@
           "evento": "NLV x San Diego State",
           "canais": "ESPN3",
           "icone": "0d020015010053100243004511004",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "22:00",
