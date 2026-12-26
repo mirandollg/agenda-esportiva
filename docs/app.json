@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-26T16:56:28-03:00",
+  "gerado_em": "2026-12-26T20:26:51-03:00",
   "primeiro_dia": "2026-12-26",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 20,
+  "total": 44,
   "dias": [
     {
       "data": "2026-12-26",
@@ -104,8 +104,7 @@
           "evento": "Pittsburgh x James Madison",
           "canais": "ESPN4",
           "icone": "0d021025230068000080000b00105",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:00",
@@ -113,8 +112,7 @@
           "evento": "Newcastle x Manchester City",
           "canais": "ESPN",
           "icone": "0613ffffbfffa2fffc8fffc6ffffe",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:30",
@@ -122,8 +120,7 @@
           "evento": "North Carolina x Iliinois",
           "canais": "ESPN3",
           "icone": "0d020006000171000760003700026",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "18:30",
@@ -177,6 +174,217 @@
           "icone": "00020003040020400205001040000",
           "fonte": "esportesnatv",
           "dura": 180
+        }
+      ]
+    },
+    {
+      "data": "2026-12-27",
+      "eventos": [
+        {
+          "hora": "08:30",
+          "competicao": "Serie B Italiana",
+          "evento": "Modena x Palermo",
+          "canais": "SportyNet, YOUTUBE",
+          "icone": "0613fffffffffeffffbffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "09:00",
+          "competicao": "Camp. Escocês",
+          "evento": "Hearts x Hibernian",
+          "canais": "YOUTUBE Canal Gol BR",
+          "icone": "0613fffffffff8ffffbffffafffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "11:00",
+          "competicao": "NBB",
+          "evento": "Corinthians x Un. Corinthians-RS",
+          "canais": "ESPN2",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "11:00",
+          "competicao": "NBB",
+          "evento": "Cruzeiro x Botafogo",
+          "canais": "SPORTV2",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "11:00",
+          "competicao": "NBB",
+          "evento": "Osasco x Franca, Pinheiros x Bauru Paulistano x Caxias, S.José x Brasília",
+          "canais": "YOUTUBE NBB",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "11:00",
+          "competicao": "Premier League",
+          "evento": "Coventry x Chelsea",
+          "canais": "ESPN",
+          "icone": "0613fffffffff5ffffbffff9fffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "12:30",
+          "competicao": "Camp. Português",
+          "evento": "Santa Clara x Estrela Amadora",
+          "canais": "YOUTUBE ESPN Brasil",
+          "icone": "0613fffebfff65fff9dfff87ffffc",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "13:00",
+          "competicao": "AFC Champ. League",
+          "evento": "Al Nassr x AlLWasl-EAU",
+          "canais": "ESPN4",
+          "icone": "0613ffccffb38effbb9fa58cffcdf",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "13:30",
+          "competicao": "Premier League",
+          "evento": "Manchester Utd x Nott. Forest",
+          "canais": "ESPN",
+          "icone": "0613fffffffff7ffffbffff8fffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "14:00",
+          "competicao": "Espanhol de Futsal",
+          "evento": "Barcelona «x Inter",
+          "canais": "YOUTUBE Canal GolBR",
+          "icone": "0d030015262509317284262801555",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "15:00",
+          "competicao": "NFL",
+          "evento": "Canal Redzone",
+          "canais": "ESPN4, GLOBOPLAY",
+          "icone": "01020010520042600024000380000",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "15:00",
+          "competicao": "NFL",
+          "evento": "Baltim. Ravens x Clev. Browns",
+          "canais": "ESPN2",
+          "icone": "01020300020021400004005040010",
+          "fonte": "esportesnatv",
+          "dura": 180
+        },
+        {
+          "hora": "15:00",
+          "competicao": "NFL",
+          "evento": "Pittsb. Steelers x Carol. Panthers",
+          "canais": "SPORTV2",
+          "icone": "01025002040000500054000050000",
+          "fonte": "esportesnatv",
+          "dura": 180
+        },
+        {
+          "hora": "16:00",
+          "competicao": "Amistoso",
+          "evento": "Jogo dos Artistas (Zico)",
+          "canais": "SPORTV, GE TV",
+          "icone": "0613fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "16:00",
+          "competicao": "Premier League",
+          "evento": "Crystal Palace x Arsenal",
+          "canais": "CAZÉTV, DISNEY+",
+          "icone": "0613fffffffff8ffff9ffffafffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "17:00",
+          "competicao": "NBB",
+          "evento": "Minas x Flamengo",
+          "canais": "XSPORTS, YOUTUBE",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "17:00",
+          "competicao": "NBB",
+          "evento": "Mogi x Pato",
+          "canais": "YOUTUBE NBB",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "18:00",
+          "competicao": "Amistoso",
+          "evento": "Jogo das Estrelas (Zico)",
+          "canais": "SPORTV, GE TV",
+          "icone": "0613fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "18:05",
+          "competicao": "NFL",
+          "evento": "LV Raiders x Tennessee Titans",
+          "canais": "SPORTV2, GE TV",
+          "icone": "01020000440022600054000280000",
+          "fonte": "esportesnatv",
+          "dura": 180
+        },
+        {
+          "hora": "18:25",
+          "competicao": "NFL",
+          "evento": "KC Chiefs x San Francisco 49ers",
+          "canais": "ESPN2",
+          "icone": "01022000420020600004000050010",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "20:00",
+          "competicao": "NBA",
+          "evento": "CrunchTime - Simulcast",
+          "canais": "YOUTUBE NBA Brasil",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "21:00",
+          "competicao": "NHL",
+          "evento": "NJ Devils x Boston Bruins",
+          "canais": "ESPN3",
+          "icone": "01020000400024000440001150000",
+          "fonte": "esportesnatv",
+          "dura": 150
+        },
+        {
+          "hora": "22:20",
+          "competicao": "NFL",
+          "evento": "Dallas Cowboys x Jacks. Jaguars",
+          "canais": "SPORTV2",
+          "icone": "01020010140000500044000480100",
+          "fonte": "esportesnatv",
+          "dura": 10
+        },
+        {
+          "hora": "22:30",
+          "competicao": "NBA",
+          "evento": "GS Warriors x Minn. T'wolves",
+          "canais": "PRIME VIDEO",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
         }
       ]
     }
