@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-27T12:52:42-03:00",
+  "gerado_em": "2026-12-27T17:23:24-03:00",
   "primeiro_dia": "2026-12-27",
   "fontes": [
     "Esportes na TV",
@@ -32,8 +32,7 @@
           "evento": "Corinthians x Un. Corinthians-RS",
           "canais": "ESPN2",
           "icone": "0113fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -41,8 +40,7 @@
           "evento": "Cruzeiro x Botafogo",
           "canais": "SPORTV2",
           "icone": "0113fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "11:00",
@@ -58,8 +56,7 @@
           "evento": "Coventry x Chelsea",
           "canais": "ESPN",
           "icone": "0613fffffffff5ffffbffff9fffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "12:30",
@@ -75,8 +72,7 @@
           "evento": "Al Nassr x AlLWasl-EAU",
           "canais": "ESPN4",
           "icone": "0613ffccffb38effbb9fa58cffcdf",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:30",
@@ -84,8 +80,7 @@
           "evento": "Manchester Utd x Nott. Forest",
           "canais": "ESPN",
           "icone": "0613fffffffff7ffffbffff8fffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -101,8 +96,7 @@
           "evento": "Canal Redzone",
           "canais": "ESPN4, GLOBOPLAY",
           "icone": "01020010520042600024000380000",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
