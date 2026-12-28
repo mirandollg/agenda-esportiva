@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-28T02:32:44-03:00",
+  "gerado_em": "2026-12-28T16:47:12-03:00",
   "primeiro_dia": "2026-12-28",
   "fontes": [
     "Esportes na TV",
@@ -32,8 +32,7 @@
           "evento": "Marítimo x Braga",
           "canais": "ESPN4",
           "icone": "0613ffceffa56efe85cfa84effcef",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
