@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-27T17:23:24-03:00",
+  "gerado_em": "2026-12-27T21:07:46-03:00",
   "primeiro_dia": "2026-12-27",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 24,
+  "total": 34,
   "dias": [
     {
       "data": "2026-12-27",
@@ -104,8 +104,7 @@
           "evento": "Baltim. Ravens x Clev. Browns",
           "canais": "ESPN2",
           "icone": "01020300020021400004005040010",
-          "fonte": "esportesnatv",
-          "dura": 180
+          "fonte": "esportesnatv"
         },
         {
           "hora": "15:00",
@@ -113,8 +112,7 @@
           "evento": "Pittsb. Steelers x Carol. Panthers",
           "canais": "SPORTV2",
           "icone": "01025002040000500054000050000",
-          "fonte": "esportesnatv",
-          "dura": 180
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:00",
@@ -122,8 +120,7 @@
           "evento": "Jogo dos Artistas (Zico)",
           "canais": "SPORTV, GE TV",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:00",
@@ -155,8 +152,7 @@
           "evento": "Jogo das Estrelas (Zico)",
           "canais": "SPORTV, GE TV",
           "icone": "0613fffffffffffffffffffffffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "18:05",
@@ -164,8 +160,7 @@
           "evento": "LV Raiders x Tennessee Titans",
           "canais": "SPORTV2, GE TV",
           "icone": "01020000440022600054000280000",
-          "fonte": "esportesnatv",
-          "dura": 180
+          "fonte": "esportesnatv"
         },
         {
           "hora": "18:25",
@@ -173,8 +168,7 @@
           "evento": "KC Chiefs x San Francisco 49ers",
           "canais": "ESPN2",
           "icone": "01022000420020600004000050010",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "20:00",
@@ -209,6 +203,98 @@
           "canais": "PRIME VIDEO",
           "icone": "0113fffffffffffffffffffffffff",
           "fonte": "esportesnatv"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-28",
+      "eventos": [
+        {
+          "hora": "00:30",
+          "competicao": "NBA",
+          "evento": "Denver Nuggets x Minn. T'wolves",
+          "canais": "ESPN4",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 90
+        },
+        {
+          "hora": "13:30",
+          "competicao": "Six Kings Slam",
+          "evento": "SF - Alcaraz x Musetti",
+          "canais": "NETFLIX",
+          "icone": "0e020006600042050391100007007",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "15:00",
+          "competicao": "Camp. Português",
+          "evento": "Marítimo x Braga",
+          "canais": "ESPN4",
+          "icone": "0613ffceffa56efe85cfa84effcef",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "15:00",
+          "competicao": "Six Kings Slam",
+          "evento": "SF - Djokovic x Zverev",
+          "canais": "NETFLIX",
+          "icone": "0e020040000422404021002142004",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "16:00",
+          "competicao": "NcAA",
+          "evento": "Virginia Tech x Army",
+          "canais": "ESPN4",
+          "icone": "02020201550012800024000082000",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "16:00",
+          "competicao": "NHL",
+          "evento": "Minn. Wild x Vegas G. Knights",
+          "canais": "ESPN3",
+          "icone": "02020000400025000240000020000",
+          "fonte": "esportesnatv",
+          "dura": 150
+        },
+        {
+          "hora": "17:45",
+          "competicao": "Camp. Português",
+          "evento": "Porto x Nacional",
+          "canais": "ESPN",
+          "icone": "0613ffceff875efdb5cfa78fffcef",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "19:30",
+          "competicao": "NBB",
+          "evento": "Unifacisa x Basqg. Cearense",
+          "canais": "YOUTUBE NBB",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "22:00",
+          "competicao": "NBA",
+          "evento": "Boston Celtics x Clev. Cavaliers",
+          "canais": "ESPN4",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 150
+        },
+        {
+          "hora": "22:15",
+          "competicao": "NFL",
+          "evento": "Detroit Lions x NY Giants",
+          "canais": "ESPN2",
+          "icone": "0d020004000061200290000a10107",
+          "fonte": "esportesnatv",
+          "dura": 180
         }
       ]
     }
