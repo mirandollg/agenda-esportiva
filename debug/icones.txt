@@ -1,24 +1,10 @@
-0613fffffffffeffffbffffffffff  Serie B Italiana
-0613fffffffff8ffffbffffafffff  Camp. Escocês
-0613fffffffff5ffffbffff9fffff  Premier League
+0e020006600042050391100007007  Six Kings Slam
+0613ffceffa56efe85cfa84effcef  Camp. Português
+0e020040000422404021002142004  Six Kings Slam
+02020000400025000240000020000  NHL
+02020201550012800024000082000  NcAA
+0613ffceff875efdb5cfa78fffcef  Camp. Português
 0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0613fffebfff65fff9dfff87ffffc  Camp. Português
-0613ffccffb38effbb9fa58cffcdf  AFC Champ. League
-0613fffffffff7ffffbffff8fffff  Premier League
-0d030015262509317284262801555  Espanhol de Futsal
-01020010520042600024000380000  NFL
-01020300020021400004005040010  NFL
-01025002040000500054000050000  NFL
-0613fffffffff8ffff9ffffafffff  Premier League
-0613fffffffffffffffffffffffff  Amistoso
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0613fffffffffffffffffffffffff  Amistoso
-01020000440022600054000280000  NFL
-01022000420020600004000050010  NFL
 0113fffffffffffffffffffffffff  NBA
-01020000400024000440001150000  NHL
-01020010140000500044000480100  NFL
+0d020004000061200290000a10107  NFL
 0113fffffffffffffffffffffffff  NBA
