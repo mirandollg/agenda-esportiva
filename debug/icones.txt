@@ -1,10 +1,17 @@
-0e020006600042050391100007007  Six Kings Slam
-0613ffceffa56efe85cfa84effcef  Camp. Português
-0e020040000422404021002142004  Six Kings Slam
-02020000400025000240000020000  NHL
-02020201550012800024000082000  NcAA
-0613ffceff875efdb5cfa78fffcef  Camp. Português
 0113fffffffffffffffffffffffff  NBB
+0113fffffffffffffffffffffffff  Euroliga
+0613ffacffa5a8fcaa6fc599ffcdf  Camp. Inglês 22 Div
+1713fffffffffffffffffffffffff  MMA
+0613fffffffff5fffe9ffff5fffff  Premier League
+0613ffffeffff5fffeaffff5fffff  Premier League
+0113fffffffffffffffffffffffff  Euroliga
+0613fffffffff7fffd8ffff4ffffe  Premier League
+0613ffff9fff68fffa9fff99ffffe  Camp. Português
+0113fffffffffffffffffffffffff  NBB
+0113fffffffffffffffffffffffff  NBB
+0113fffffffffffffffffffffffff  NBB
+0113fffffffffffffffffffffffff  NBB
+01020000200020200024000350000  NcAA
 0113fffffffffffffffffffffffff  NBA
-0d020004000061200290000a10107  NFL
+00020021200000700046000560000  NcAA
 0113fffffffffffffffffffffffff  NBA
