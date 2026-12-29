@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-29T13:57:34-03:00",
+  "gerado_em": "2026-12-29T19:38:05-03:00",
   "primeiro_dia": "2026-12-29",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 17,
+  "total": 33,
   "dias": [
     {
       "data": "2026-12-29",
@@ -40,8 +40,7 @@
           "evento": "Wrexham x Blackburn",
           "canais": "ESPN",
           "icone": "0613ffacffa5a8fcaa6fc599ffcdf",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:00",
@@ -58,8 +57,7 @@
           "evento": "Tottenham x Brighton",
           "canais": "ESPN4",
           "icone": "0613fffffffff5fffe9ffff5fffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:30",
@@ -83,8 +81,7 @@
           "evento": "Everton x Manchester City",
           "canais": "ESPN",
           "icone": "0613fffffffff7fffd8ffff4ffffe",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:45",
@@ -153,6 +150,146 @@
           "icone": "00020021200000700046000560000",
           "fonte": "esportesnatv",
           "dura": 60
+        }
+      ]
+    },
+    {
+      "data": "2026-12-30",
+      "eventos": [
+        {
+          "hora": "13:30",
+          "competicao": "NcAA",
+          "evento": "Auburn x Louisville",
+          "canais": "ESPN3",
+          "icone": "02020414010031400203204041010",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "13:30",
+          "competicao": "Six Kings Slam",
+          "evento": "3º Lugar - Alcaraz x Zverev",
+          "canais": "NETFLIX",
+          "icone": "0e030000000000028003210141000",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "15:00",
+          "competicao": "Dad Six Kings Slam",
+          "evento": "Final - Musetti x Djokovic",
+          "canais": "NETFLIX",
+          "icone": "0e030004b01020040410062045400",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "16:30",
+          "competicao": "Espanholde Futsal",
+          "evento": "Santa Coloma x Barcelona",
+          "canais": "YOUTUBE Canal GolBR",
+          "icone": "0d03050a411104095258a45417215",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "16:30",
+          "competicao": "Premier League",
+          "evento": "Fulham x Arsenal",
+          "canais": "ESPN",
+          "icone": "0613ffffafff67fffaafffa8ffffa",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "16:30",
+          "competicao": "Premier League",
+          "evento": "Manchester Utd x Sunderland",
+          "canais": "ESPN2",
+          "icone": "0613ffffbfffa6fffabfffa9ffffd",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "16:30",
+          "competicao": "Premier League",
+          "evento": "Crystal Palace x Bournemouth",
+          "canais": "YOUTUBE ESPN Brasil",
+          "icone": "0613ffff9fff88fffa9fffa8ffffc",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "16:30",
+          "competicao": "Premier League",
+          "evento": "Newcastle x Nottingham Forest",
+          "canais": "DISNEY+",
+          "icone": "0613ffffbfff96fffbbfff98ffffc",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "16:30",
+          "competicao": "Premier League",
+          "evento": "Coventry x Brentford",
+          "canais": "DISNEY+",
+          "icone": "0613ffff9fffb8fffa9fffb7ffffa",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "16:45",
+          "competicao": "Camp. Escocês",
+          "evento": "Dundee United x Celtic",
+          "canais": "YOUTUBE Canal GolBR",
+          "icone": "0613ffffcfffc3fffa9fffc5ffffd",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "17:00",
+          "competicao": "NcAA",
+          "evento": "Kentucky x Penn State",
+          "canais": "ESPN3",
+          "icone": "01020003030010500205001051000",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "17:15",
+          "competicao": "Premier League",
+          "evento": "Aston Villa x Liverpool",
+          "canais": "ESPN4",
+          "icone": "0613ffff9fff95fffb8fffa6ffffd",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "17:15",
+          "competicao": "Premier League",
+          "evento": "Ipswich x Chelsea",
+          "canais": "CAZÉTV, DISNEY+",
+          "icone": "0613ffff8fff95fffaafffa7ffffa",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "21:30",
+          "competicao": "NBA",
+          "evento": "CrunchTime - Simulcast",
+          "canais": "YOUTUBE NBA Brasil",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "21:30",
+          "competicao": "NcAA - Playoffs",
+          "evento": "QF - Utah x Miami",
+          "canais": "ESPN3",
+          "icone": "02020400530000500024000260000",
+          "fonte": "esportesnatv",
+          "dura": 10
+        },
+        {
+          "hora": "23:00",
+          "competicao": "NBA",
+          "evento": "Phoenix Suns x Philad. 76ers",
+          "canais": "ESPN2",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv",
+          "dura": 150
         }
       ]
     }
