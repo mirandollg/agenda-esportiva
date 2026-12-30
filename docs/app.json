@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-30T13:50:38-03:00",
+  "gerado_em": "2026-12-30T19:40:56-03:00",
   "primeiro_dia": "2026-12-30",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 16,
+  "total": 24,
   "dias": [
     {
       "data": "2026-12-30",
@@ -16,8 +16,7 @@
           "evento": "Auburn x Louisville",
           "canais": "ESPN3",
           "icone": "02020414010031400203204041010",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "13:30",
@@ -49,8 +48,7 @@
           "evento": "Fulham x Arsenal",
           "canais": "ESPN",
           "icone": "0613ffffafff67fffaafffa8ffffa",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:30",
@@ -58,8 +56,7 @@
           "evento": "Manchester Utd x Sunderland",
           "canais": "ESPN2",
           "icone": "0613ffffbfffa6fffabfffa9ffffd",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "16:30",
@@ -99,8 +96,7 @@
           "evento": "Kentucky x Penn State",
           "canais": "ESPN3",
           "icone": "01020003030010500205001051000",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:15",
@@ -108,8 +104,7 @@
           "evento": "Aston Villa x Liverpool",
           "canais": "ESPN4",
           "icone": "0613ffff9fff95fffb8fffa6ffffd",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:15",
@@ -144,6 +139,80 @@
           "icone": "0113fffffffffffffffffffffffff",
           "fonte": "esportesnatv",
           "dura": 150
+        }
+      ]
+    },
+    {
+      "data": "2026-12-31",
+      "eventos": [
+        {
+          "hora": "05:50",
+          "competicao": "Atletismo",
+          "evento": "Corrida de São Silvestre",
+          "canais": "GLOBO, GAZETA",
+          "icone": "0e024000020410000000031200114",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "10:10",
+          "competicao": "Camp. Saudita",
+          "evento": "Al Ettifaq x AlFayha",
+          "canais": "YOUTUBE GOAT",
+          "icone": "0613fffcfff998fd9d6ff798fffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "14:00",
+          "competicao": "Camp. Saudita",
+          "evento": "Allttihad xAlTaawon",
+          "canais": "SPORTV, GOAT",
+          "icone": "0613fffdfff698fd9c4ff796fffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "14:00",
+          "competicao": "NcAA",
+          "evento": "Nebraska x Florida",
+          "canais": "ESPN2",
+          "icone": "00020000200010600026000280000",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "17:45",
+          "competicao": "NcAA",
+          "evento": "Ole Miss x USC",
+          "canais": "ESPN3",
+          "icone": "02020101020100400202000040000",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "18:00",
+          "competicao": "NBA",
+          "evento": "Minn. T'wolves x Denv. Nuggets",
+          "canais": "PRIME VIDEO",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "21:30",
+          "competicao": "NcAA",
+          "evento": "Missouri x Baylor",
+          "canais": "ESPN3",
+          "icone": "01020003020000500403002050000",
+          "fonte": "esportesnatv",
+          "dura": 60
+        },
+        {
+          "hora": "22:15",
+          "competicao": "NFL",
+          "evento": "Cinc. Bengals x Baltim. Ravens",
+          "canais": "SPORTV, GE TV",
+          "icone": "0d020021000050100a10043400226",
+          "fonte": "esportesnatv",
+          "dura": 195
         }
       ]
     }
