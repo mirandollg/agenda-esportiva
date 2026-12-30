@@ -1,17 +1,16 @@
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  Euroliga
-0613ffacffa5a8fcaa6fc599ffcdf  Camp. Inglês 22 Div
-1713fffffffffffffffffffffffff  MMA
-0613fffffffff5fffe9ffff5fffff  Premier League
-0613ffffeffff5fffeaffff5fffff  Premier League
-0113fffffffffffffffffffffffff  Euroliga
-0613fffffffff7fffd8ffff4ffffe  Premier League
-0613ffff9fff68fffa9fff99ffffe  Camp. Português
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-0113fffffffffffffffffffffffff  NBB
-01020000200020200024000350000  NcAA
+02020414010031400203204041010  NcAA
+0e030000000000028003210141000  Six Kings Slam
+0e030004b01020040410062045400  Dad Six Kings Slam
+0d03050a411104095258a45417215  Espanholde Futsal
+0613ffffafff67fffaafffa8ffffa  Premier League
+0613ffffbfffa6fffabfffa9ffffd  Premier League
+0613ffff9fff88fffa9fffa8ffffc  Premier League
+0613ffffbfff96fffbbfff98ffffc  Premier League
+0613ffff9fffb8fffa9fffb7ffffa  Premier League
+0613ffffcfffc3fffa9fffc5ffffd  Camp. Escocês
+01020003030010500205001051000  NcAA
+0613ffff9fff95fffb8fffa6ffffd  Premier League
+0613ffff8fff95fffaafffa7ffffa  Premier League
 0113fffffffffffffffffffffffff  NBA
-00020021200000700046000560000  NcAA
+02020400530000500024000260000  NcAA - Playoffs
 0113fffffffffffffffffffffffff  NBA
