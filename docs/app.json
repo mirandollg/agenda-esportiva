@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-31T13:59:07-03:00",
+  "gerado_em": "2026-12-31T19:35:54-03:00",
   "primeiro_dia": "2026-12-31",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 8,
+  "total": 18,
   "dias": [
     {
       "data": "2026-12-31",
@@ -32,8 +32,7 @@
           "evento": "Allttihad xAlTaawon",
           "canais": "SPORTV, GOAT",
           "icone": "0613fffdfff698fd9c4ff796fffff",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "14:00",
@@ -41,8 +40,7 @@
           "evento": "Nebraska x Florida",
           "canais": "ESPN2",
           "icone": "00020000200010600026000280000",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "17:45",
@@ -50,8 +48,7 @@
           "evento": "Ole Miss x USC",
           "canais": "ESPN3",
           "icone": "02020101020100400202000040000",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "18:00",
@@ -78,6 +75,99 @@
           "icone": "0d020021000050100a10043400226",
           "fonte": "esportesnatv",
           "dura": 195
+        }
+      ]
+    },
+    {
+      "data": "2027-01-01",
+      "eventos": [
+        {
+          "hora": "11:00",
+          "competicao": "Camp. Saudita",
+          "evento": "Neom x ALAhli",
+          "canais": "XSPORTS, BANDSPORTS, GOAT",
+          "icone": "0613ffffffffaaffd69fff9afffff",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "13:30",
+          "competicao": "Camp. Saudita",
+          "evento": "Al Nassr x Al Hilal",
+          "canais": "BAND, XSPORTS, BANDSPORTS, GOAT",
+          "icone": "0613ffffffff9affd69fffaafffff",
+          "fonte": "esportesnatv",
+          "dura": 130
+        },
+        {
+          "hora": "14:00",
+          "competicao": "NcAA - Playoffs",
+          "evento": "QF - Notre Dame x lowa",
+          "canais": "ESPN2",
+          "icone": "01020500220002400134000150000",
+          "fonte": "esportesnatv",
+          "dura": 10
+        },
+        {
+          "hora": "14:30",
+          "competicao": "Camp. Inglês 22 Div",
+          "evento": "Burnley x Sheffield United",
+          "canais": "ESPN",
+          "icone": "0613ffddffd28ffc8a9fb56effcef",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "17:00",
+          "competicao": "Premier League",
+          "evento": "Leeds x Everton",
+          "canais": "ESPN",
+          "icone": "0613ffffbfffb3fffc9fffb5ffffc",
+          "fonte": "esportesnatv",
+          "dura": 120
+        },
+        {
+          "hora": "18:00",
+          "competicao": "NcAA - Playoffs",
+          "evento": "QF- Georgia x BYU",
+          "canais": "ESPN3",
+          "icone": "01020030450000600034000270000",
+          "fonte": "esportesnatv",
+          "dura": 10
+        },
+        {
+          "hora": "19:00",
+          "competicao": "NBA",
+          "evento": "Wash. Wizards xS Ant. Spurs",
+          "canais": "YOUTUBE NBA Brasil",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "21:30",
+          "competicao": "NBA",
+          "evento": "CrunchTime - Simulcast",
+          "canais": "YOUTUBE NBA Brasil",
+          "icone": "0113fffffffffffffffffffffffff",
+          "fonte": "esportesnatv"
+        },
+        {
+          "hora": "22:00",
+          "competicao": "NcAA - Playoffs",
+          "evento": "QF - Wake Forest x Texas",
+          "canais": "ESPN3",
+          "icone": "01020400530002500026100260000",
+          "fonte": "esportesnatv",
+          "dura": 10
+        },
+        {
+          "hora": "23:00",
+          "competicao": "United Cup",
+          "evento": "Itália x Dinamarca",
+          "canais": "ESPN2",
+          "icone": "0e120001001062410531020504100",
+          "fonte": "esportesnatv",
+          "dura": 60
         }
       ]
     }
