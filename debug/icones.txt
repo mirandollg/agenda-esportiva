@@ -1,16 +1,8 @@
-02020414010031400203204041010  NcAA
-0e030000000000028003210141000  Six Kings Slam
-0e030004b01020040410062045400  Dad Six Kings Slam
-0d03050a411104095258a45417215  Espanholde Futsal
-0613ffffafff67fffaafffa8ffffa  Premier League
-0613ffffbfffa6fffabfffa9ffffd  Premier League
-0613ffff9fff88fffa9fffa8ffffc  Premier League
-0613ffffbfff96fffbbfff98ffffc  Premier League
-0613ffff9fffb8fffa9fffb7ffffa  Premier League
-0613ffffcfffc3fffa9fffc5ffffd  Camp. Escocês
-01020003030010500205001051000  NcAA
-0613ffff9fff95fffb8fffa6ffffd  Premier League
-0613ffff8fff95fffaafffa7ffffa  Premier League
+0e024000020410000000031200114  Atletismo
+0613fffcfff998fd9d6ff798fffff  Camp. Saudita
+0613fffdfff698fd9c4ff796fffff  Camp. Saudita
+00020000200010600026000280000  NcAA
+02020101020100400202000040000  NcAA
 0113fffffffffffffffffffffffff  NBA
-02020400530000500024000260000  NcAA - Playoffs
-0113fffffffffffffffffffffffff  NBA
+01020003020000500403002050000  NcAA
+0d020021000050100a10043400226  NFL
