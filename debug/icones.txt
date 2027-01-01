@@ -1,8 +1,10 @@
-0e024000020410000000031200114  Atletismo
-0613fffcfff998fd9d6ff798fffff  Camp. Saudita
-0613fffdfff698fd9c4ff796fffff  Camp. Saudita
-00020000200010600026000280000  NcAA
-02020101020100400202000040000  NcAA
+0613ffffffffaaffd69fff9afffff  Camp. Saudita
+0613ffffffff9affd69fffaafffff  Camp. Saudita
+01020500220002400134000150000  NcAA - Playoffs
+0613ffddffd28ffc8a9fb56effcef  Camp. Inglês 22 Div
+0613ffffbfffb3fffc9fffb5ffffc  Premier League
+01020030450000600034000270000  NcAA - Playoffs
 0113fffffffffffffffffffffffff  NBA
-01020003020000500403002050000  NcAA
-0d020021000050100a10043400226  NFL
+0113fffffffffffffffffffffffff  NBA
+01020400530002500026100260000  NcAA - Playoffs
+0e120001001062410531020504100  United Cup

@@ -1,83 +1,12 @@
 {
-  "gerado_em": "2026-12-31T19:35:54-03:00",
-  "primeiro_dia": "2026-12-31",
+  "gerado_em": "2027-01-01T00:32:11-03:00",
+  "primeiro_dia": "2027-01-01",
   "fontes": [
     "Esportes na TV",
     "Tomada de Tempo"
   ],
-  "total": 18,
+  "total": 10,
   "dias": [
-    {
-      "data": "2026-12-31",
-      "eventos": [
-        {
-          "hora": "05:50",
-          "competicao": "Atletismo",
-          "evento": "Corrida de São Silvestre",
-          "canais": "GLOBO, GAZETA",
-          "icone": "0e024000020410000000031200114",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "10:10",
-          "competicao": "Camp. Saudita",
-          "evento": "Al Ettifaq x AlFayha",
-          "canais": "YOUTUBE GOAT",
-          "icone": "0613fffcfff998fd9d6ff798fffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "14:00",
-          "competicao": "Camp. Saudita",
-          "evento": "Allttihad xAlTaawon",
-          "canais": "SPORTV, GOAT",
-          "icone": "0613fffdfff698fd9c4ff796fffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "14:00",
-          "competicao": "NcAA",
-          "evento": "Nebraska x Florida",
-          "canais": "ESPN2",
-          "icone": "00020000200010600026000280000",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "17:45",
-          "competicao": "NcAA",
-          "evento": "Ole Miss x USC",
-          "canais": "ESPN3",
-          "icone": "02020101020100400202000040000",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "18:00",
-          "competicao": "NBA",
-          "evento": "Minn. T'wolves x Denv. Nuggets",
-          "canais": "PRIME VIDEO",
-          "icone": "0113fffffffffffffffffffffffff",
-          "fonte": "esportesnatv"
-        },
-        {
-          "hora": "21:30",
-          "competicao": "NcAA",
-          "evento": "Missouri x Baylor",
-          "canais": "ESPN3",
-          "icone": "01020003020000500403002050000",
-          "fonte": "esportesnatv",
-          "dura": 60
-        },
-        {
-          "hora": "22:15",
-          "competicao": "NFL",
-          "evento": "Cinc. Bengals x Baltim. Ravens",
-          "canais": "SPORTV, GE TV",
-          "icone": "0d020021000050100a10043400226",
-          "fonte": "esportesnatv",
-          "dura": 195
-        }
-      ]
-    },
     {
       "data": "2027-01-01",
       "eventos": [
