@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2027-01-02T02:30:06-03:00",
+  "gerado_em": "2027-01-02T12:59:00-03:00",
   "primeiro_dia": "2027-01-02",
   "fontes": [
     "Esportes na TV",
@@ -24,8 +24,7 @@
           "evento": "EUA x Cazaquistão",
           "canais": "ESPN2",
           "icone": "0e020001300022012100040010400",
-          "fonte": "esportesnatv",
-          "dura": 60
+          "fonte": "esportesnatv"
         },
         {
           "hora": "08:45",
@@ -41,8 +40,7 @@
           "evento": "Brighton x Manchester United",
           "canais": "ESPN",
           "icone": "0613fffe9fff5effcaefff6bffffb",
-          "fonte": "esportesnatv",
-          "dura": 120
+          "fonte": "esportesnatv"
         },
         {
           "hora": "10:00",
