@@ -1,10 +1,18 @@
-0613ffffffffaaffd69fff9afffff  Camp. Saudita
-0613ffffffff9affd69fffaafffff  Camp. Saudita
-01020500220002400134000150000  NcAA - Playoffs
-0613ffddffd28ffc8a9fb56effcef  Camp. Inglês 22 Div
-0613ffffbfffb3fffc9fffb5ffffc  Premier League
-01020030450000600034000270000  NcAA - Playoffs
-0113fffffffffffffffffffffffff  NBA
-0113fffffffffffffffffffffffff  NBA
-01020400530002500026100260000  NcAA - Playoffs
-0e120001001062410531020504100  United Cup
+0e020001300022012100040010400  United Cup
+02020000000000210002000501000  Esqui Alpino
+0613fffffffffffffffffffffffff  Copinha
+0613fffe9fff5effcaefff6bffffb  Premier League
+0613fffffffffffffffffffffffff  Liga
+0613ffffbfffd1fffabfffd4ffffe  Serie A Italiana
+0613ffffcfffc0fffabfffe6ffffe  Serie A Italiana
+0613ffffcfffd1fffaafffe4ffffe  Camp. Saudita
+0613ffffcfff39ffaadfff5bfffeb  Premier League
+0613fffdafff4affcacfff6afffed  Premier League
+0613fffeafff3effeacfff5dffffa  Premier League
+0613fffeafff4cffcadfff6dfffec  Premier League
+0613fffffffffffffffffffffffff  Liga
+0613fffacff887ff9c8ff985fffcd  Ligue 1 Francesa
+0613fffffffd9cffbb9ffdacfffff  Camp. Saudita
+00020100420012500054000450220  NcAA
+0613ffffcfffd3fffbafffe5ffffe  Serie A Italiana
+0613fffeafff3cffcaefff6cfffeb  Premier League
